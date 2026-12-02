@@ -2,19 +2,19 @@
    다시 가져오기 = 수집 후 조립기 재실행(자동 실행기가 함). 빼고 싶은 게시물은 1-1-6…/제외목록.json 에 코드를 넣는다
    (이 파일을 직접 고치면 다음 갱신 때 다시 덮인다). slides[].t = 미리보기용 작은 사진(긴 변 480px) */
 window.MAYDLY_IG = {
- "updated": "자동기록_261130_0008",
- "fetched": "2026-11-30",
+ "updated": "자동기록_261202_2138",
+ "fetched": "2026-12-02",
  "source": "instagram @maydly_s · @maydly_f 최근 게시물",
  "hero": [
+  "Dgcdi1ZGFu0",
   "Df_7-DBmADt",
   "Dfmb7DDGIZC",
-  "De_dKysGBmV",
-  "De6aP2jGP1f"
+  "De_dKysGBmV"
  ],
  "landing": [
+  "De6aP2jGP1f",
   "DeeAPpwGHnt",
-  "DebbbMKGIuB",
-  "DeY_5s4GHAU"
+  "DebbbMKGIuB"
  ],
  "kinds": [
   {
@@ -35,6 +35,88 @@ window.MAYDLY_IG = {
   }
  ],
  "posts": [
+  {
+   "code": "Dgcdi1ZGFu0",
+   "acct": "studio",
+   "kind": "post",
+   "time": "2026-12-02",
+   "title": "BLUE ON BLUE.",
+   "body": "BLUE ON BLUE.",
+   "cover": {
+    "src": "ig/t/Dgcdi1ZGFu0.jpg",
+    "w": 720,
+    "h": 900
+   },
+   "slides": [
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_01.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dgcdi1ZGFu0_01.jpg"
+    },
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_02.jpg",
+     "w": 1152,
+     "h": 1440,
+     "t": "ig/s/Dgcdi1ZGFu0_02.jpg"
+    },
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_03.jpg",
+     "w": 1152,
+     "h": 1440,
+     "t": "ig/s/Dgcdi1ZGFu0_03.jpg"
+    },
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_04.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dgcdi1ZGFu0_04.jpg"
+    },
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_05.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dgcdi1ZGFu0_05.jpg"
+    },
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_06.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dgcdi1ZGFu0_06.jpg"
+    },
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_07.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dgcdi1ZGFu0_07.jpg"
+    },
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_08.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dgcdi1ZGFu0_08.jpg"
+    },
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_09.jpg",
+     "w": 1152,
+     "h": 1440,
+     "t": "ig/s/Dgcdi1ZGFu0_09.jpg"
+    },
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_10.jpg",
+     "w": 1152,
+     "h": 1440,
+     "t": "ig/s/Dgcdi1ZGFu0_10.jpg"
+    },
+    {
+     "src": "ig/g/Dgcdi1ZGFu0_11.jpg",
+     "w": 1152,
+     "h": 1440,
+     "t": "ig/s/Dgcdi1ZGFu0_11.jpg"
+    }
+   ],
+   "url": "https://www.instagram.com/p/Dgcdi1ZGFu0/"
+  },
   {
    "code": "Df_7-DBmADt",
    "acct": "studio",
