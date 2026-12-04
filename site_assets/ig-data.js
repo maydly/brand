@@ -2,19 +2,19 @@
    다시 가져오기 = 수집 후 조립기 재실행(자동 실행기가 함). 빼고 싶은 게시물은 1-1-6…/제외목록.json 에 코드를 넣는다
    (이 파일을 직접 고치면 다음 갱신 때 다시 덮인다). slides[].t = 미리보기용 작은 사진(긴 변 480px) */
 window.MAYDLY_IG = {
- "updated": "자동기록_261202_2138",
- "fetched": "2026-12-02",
+ "updated": "자동기록_261204_1305",
+ "fetched": "2026-12-04",
  "source": "instagram @maydly_s · @maydly_f 최근 게시물",
  "hero": [
+  "Dge0EphmGDT",
   "Dgcdi1ZGFu0",
   "Df_7-DBmADt",
-  "Dfmb7DDGIZC",
-  "De_dKysGBmV"
+  "Dfmb7DDGIZC"
  ],
  "landing": [
+  "De_dKysGBmV",
   "De6aP2jGP1f",
-  "DeeAPpwGHnt",
-  "DebbbMKGIuB"
+  "DeeAPpwGHnt"
  ],
  "kinds": [
   {
@@ -35,6 +35,70 @@ window.MAYDLY_IG = {
   }
  ],
  "posts": [
+  {
+   "code": "Dge0EphmGDT",
+   "acct": "studio",
+   "kind": "post",
+   "time": "2026-12-03",
+   "title": "BAD NEWS, GOOD LOOKS.",
+   "body": "BAD NEWS, GOOD LOOKS.",
+   "cover": {
+    "src": "ig/t/Dge0EphmGDT.jpg",
+    "w": 720,
+    "h": 900
+   },
+   "slides": [
+    {
+     "src": "ig/g/Dge0EphmGDT_01.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dge0EphmGDT_01.jpg"
+    },
+    {
+     "src": "ig/g/Dge0EphmGDT_02.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dge0EphmGDT_02.jpg"
+    },
+    {
+     "src": "ig/g/Dge0EphmGDT_03.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dge0EphmGDT_03.jpg"
+    },
+    {
+     "src": "ig/g/Dge0EphmGDT_04.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dge0EphmGDT_04.jpg"
+    },
+    {
+     "src": "ig/g/Dge0EphmGDT_05.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dge0EphmGDT_05.jpg"
+    },
+    {
+     "src": "ig/g/Dge0EphmGDT_06.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dge0EphmGDT_06.jpg"
+    },
+    {
+     "src": "ig/g/Dge0EphmGDT_07.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dge0EphmGDT_07.jpg"
+    },
+    {
+     "src": "ig/g/Dge0EphmGDT_08.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": "ig/s/Dge0EphmGDT_08.jpg"
+    }
+   ],
+   "url": "https://www.instagram.com/p/Dge0EphmGDT/"
+  },
   {
    "code": "Dgcdi1ZGFu0",
    "acct": "studio",
