@@ -109,7 +109,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/DgkPKsXmLnq_10.jpg"
     }
    ],
-   "url": "https://www.instagram.com/p/DgkPKsXmLnq/"
+   "url": "https://www.instagram.com/p/DgkPKsXmLnq/",
+   "hb": 2
   },
   {
    "code": "Dge0EphmGDT",
@@ -173,7 +174,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/Dge0EphmGDT_08.jpg"
     }
    ],
-   "url": "https://www.instagram.com/p/Dge0EphmGDT/"
+   "url": "https://www.instagram.com/p/Dge0EphmGDT/",
+   "hb": 2
   },
   {
    "code": "Dgcdi1ZGFu0",
@@ -255,7 +257,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/Dgcdi1ZGFu0_11.jpg"
     }
    ],
-   "url": "https://www.instagram.com/p/Dgcdi1ZGFu0/"
+   "url": "https://www.instagram.com/p/Dgcdi1ZGFu0/",
+   "hb": 2
   },
   {
    "code": "Df_7-DBmADt",
@@ -355,7 +358,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/Df_7-DBmADt_14.jpg"
     }
    ],
-   "url": "https://www.instagram.com/p/Df_7-DBmADt/"
+   "url": "https://www.instagram.com/p/Df_7-DBmADt/",
+   "hb": 2
   },
   {
    "code": "Dfv9TaHunTv",
@@ -723,7 +727,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DebbbMKGIuB/",
-   "work": "editorial"
+   "work": "editorial",
+   "hb": 2
   },
   {
    "code": "DeY_5s4GHAU",
@@ -841,7 +846,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DeWgusMmIm6/",
-   "work": "portrait"
+   "work": "portrait",
+   "hb": 2
   },
   {
    "code": "DeMJQuZmHwl",
@@ -912,7 +918,16 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DeMJQuZmHwl/",
-   "work": "fashion"
+   "work": "fashion",
+   "hb": 2,
+   "hq": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+   ]
   },
   {
    "code": "DeJgwL9GBaQ",
@@ -1241,7 +1256,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/Da-cL6WmGT1/",
-   "work": "editorial"
+   "work": "editorial",
+   "hb": 2
   },
   {
    "code": "DasN6JaGD8k",
@@ -1330,7 +1346,16 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DasN6JaGD8k/",
-   "work": "fashion"
+   "work": "fashion",
+   "hb": 2,
+   "hq": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
   },
   {
    "code": "DaSZFTCmBit",
@@ -1383,7 +1408,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DaSZFTCmBit/",
-   "work": "editorial"
+   "work": "editorial",
+   "hb": 2
   },
   {
    "code": "DaHi_5cGDZc",
@@ -1460,7 +1486,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DaHi_5cGDZc/",
-   "work": "portrait"
+   "work": "portrait",
+   "hb": 2
   },
   {
    "code": "DaFbJ3WGB4W",
@@ -1549,7 +1576,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DaFbJ3WGB4W/",
-   "work": "fashion"
+   "work": "fashion",
+   "hb": 2
   },
   {
    "code": "DaDYq25GJBr",
@@ -1662,7 +1690,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DaDYq25GJBr/",
-   "work": "snap"
+   "work": "snap",
+   "hb": 2
   },
   {
    "code": "DaAbT3HGGEJ",
@@ -1858,7 +1887,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DZ9450umC1-/",
-   "work": "editorial"
+   "work": "editorial",
+   "hb": 2
   },
   {
    "code": "DZ6z_DrGJcs",
@@ -2012,7 +2042,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DZ2a8RamCQj/",
-   "work": "editorial"
+   "work": "editorial",
+   "hb": 2
   },
   {
    "code": "DZe4PsEGMor",
@@ -2213,7 +2244,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DYzVrxamA9h/",
-   "work": "snap"
+   "work": "snap",
+   "hb": 2
   },
   {
    "code": "DYtLrrrGFPm",
@@ -2331,7 +2363,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DYMOzpZGDX3/",
-   "work": "portrait"
+   "work": "portrait",
+   "hb": 2
   },
   {
    "code": "DYKJFgRmMm7",
@@ -2390,7 +2423,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DYKJFgRmMm7/",
-   "work": "editorial"
+   "work": "editorial",
+   "hb": 2
   },
   {
    "code": "x17959302032946100",
@@ -2454,7 +2488,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17959302032946100_08.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x17871945993406126",
@@ -2518,7 +2553,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17871945993406126_08.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x17922451233215620",
@@ -2570,7 +2606,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17922451233215620_06.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x17970277979991820",
@@ -2616,7 +2653,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17970277979991820_05.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x18364846696090841",
@@ -2680,7 +2718,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x18364846696090841_08.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x18087048604989318",
@@ -2732,7 +2771,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x18087048604989318_06.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "DQ8zeaoEQMe",
@@ -2851,7 +2891,8 @@ window.MAYDLY_IG = {
     }
    ],
    "url": "https://www.instagram.com/p/DQ8zeaoEQMe/",
-   "work": "snap"
+   "work": "snap",
+   "hb": 2
   },
   {
    "code": "x181294572104867654",
@@ -2925,7 +2966,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17859314706509397_06.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x18129025873469915",
@@ -2971,7 +3013,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x18129025873469915_05.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x18080149735991075",
@@ -3347,7 +3390,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x18079827103789389_05.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x17911266909206560",
@@ -3411,7 +3455,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17911266909206560_08.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x18050544941555398",
@@ -3575,7 +3620,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17968351394794242_12.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x180918795916656964",
@@ -3719,7 +3765,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/DOLkybUEbbZ_10.jpg"
     }
    ],
-   "url": "https://www.instagram.com/p/DOLkybUEbbZ/"
+   "url": "https://www.instagram.com/p/DOLkybUEbbZ/",
+   "hb": 2
   },
   {
    "code": "x18038089580446533",
@@ -4923,7 +4970,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x18043277132160554_09.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x17988133307652904",
@@ -4987,7 +5035,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17988133307652904_08.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x17861125491390581",
@@ -5057,7 +5106,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17861125491390581_09.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x180524989612402954",
@@ -7085,7 +7135,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x18084207874390510_04.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x18010420726978787",
@@ -7515,7 +7566,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x18159097222288423_04.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x18068737228388802",
@@ -9459,7 +9511,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17939846600421042_03.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   },
   {
    "code": "x17956774985506988",
@@ -9499,7 +9552,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/x17956774985506988_04.jpg"
     }
    ],
-   "url": "https://www.instagram.com/maydly_u/"
+   "url": "https://www.instagram.com/maydly_u/",
+   "hb": 2
   }
  ]
 };
