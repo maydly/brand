@@ -1432,9 +1432,9 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
     var b = {}, far = {}, k, r0 = s.el.getBoundingClientRect(), cy = r0.top + r0.height / 2, vh = (window.innerHeight || 800) * 1.5;
     for (k in H.fixed) b[k] = 1;
     H.slots.forEach(function(o){
-      if (o === s || !o.cur) return;
-      var r = o.el.getBoundingClientRect();
-      if (Math.abs(r.top + r.height / 2 - cy) < vh) b[o.cur.c] = 1; else far[o.cur.c] = 1;
+      if (o === s) return;
+      var r = o.el.getBoundingClientRect(), near = Math.abs(r.top + r.height / 2 - cy) < vh;
+      [o.cur, o.pend].forEach(function(c){ if (c){ if (near) b[c.c] = 1; else far[c.c] = 1; } });
     });
     return {b:b, far:far};
   }
@@ -1453,17 +1453,24 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
     el.classList.add('rtx');
     setTimeout(function(){ el.textContent = v; el.classList.remove('rtx'); }, 650);
   }
-  function swap(s){
+  function swap(s, byHand){
     var nx = pick(s), t = Date.now(); s.last = t;
     if (!nx) return;
     var p = by[nx.c], x = p && p.slides && p.slides[nx.n - 1], box = s.el.querySelector('.ph');
     if (!x || !x.src || !box) return;
-    var was = s.cur; s.prev = was && was.c; s.cur = {c:nx.c, n:nx.n};
-    lock = t + FADE + GAP; fading = t + FADE;
+    var tok = (s.tok || 0) + 1; s.tok = tok;
+    s.pend = {c:nx.c, n:nx.n};   /* 받는 동안 — 지금 사진도 다음 사진도 다른 칸이 못 고른다 */
+    lock = t + 60000; fading = t + 60000;   /* 사진이 다 오기 전엔 다른 칸이 바뀌지 않게(다 오면 다시 잼) */
     var im = new Image();
     im.decoding = 'async'; im.className = 'rot'; im.width = x.w; im.height = x.h;
     im.alt = s.el.getAttribute('data-alt') === '' ? '' : F.alt(p);
+    function drop(){ if (s.tok === tok){ s.pend = null; lock = fading = 0; s.last = Date.now(); } }
     function show(){
+      if (s.tok !== tok) return;
+      if (!byHand && (s.hold || !s.vis || document.hidden)) return drop();   /* 받는 사이 마우스를 올렸거나 화면 밖이면 바꾸지 않음 */
+      var now = Date.now();
+      s.prev = s.cur && s.cur.c; s.cur = {c:nx.c, n:nx.n}; s.pend = null; s.last = now;
+      lock = now + FADE + GAP; fading = now + FADE;
       var olds = [].slice.call(box.querySelectorAll('img.rot'));
       [].forEach.call(box.querySelectorAll('img'), function(o){ o.alt = ''; o.setAttribute('aria-hidden', 'true'); });
       box.appendChild(im);
@@ -1477,7 +1484,7 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
       if (fg){ text(fg.querySelector('[data-capfor]'), F.cap(p)); text(fg.querySelector('[data-titlefor]'), F.title(p)); }
     }
     im.onload = function(){ var d = im.decode ? im.decode() : null; if (d && d.then) d.then(show, show); else show(); };
-    im.onerror = function(){ s.cur = was; lock = fading = 0; };
+    im.onerror = drop;
     im.src = A + (s.el.hasAttribute('data-small') && x.t ? x.t : x.src);
   }
   function tick(){
@@ -1502,7 +1509,7 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
       s.el.addEventListener('touchend', function(e){
         if (x0 === null) return;
         var c = e.changedTouches[0], dx = c.clientX - x0, dy = c.clientY - y0; x0 = null;
-        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5 && Date.now() > fading) swap(s);
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5 && Date.now() > fading) swap(s, true);
       }, {passive:true});
     }
   });
