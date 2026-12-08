@@ -2,19 +2,19 @@
    다시 가져오기 = 수집 후 조립기 재실행(자동 실행기가 함). 빼고 싶은 게시물은 1-1-6…/제외목록.json 에 코드를 넣는다
    (이 파일을 직접 고치면 다음 갱신 때 다시 덮인다). slides[].t = 미리보기용 작은 사진(긴 변 480px) */
 window.MAYDLY_IG = {
- "updated": "자동기록_261207_0057",
- "fetched": "2026-12-07",
+ "updated": "자동기록_261208_1358",
+ "fetched": "2026-12-08",
  "source": "instagram @maydly_s · @maydly_f 최근 게시물",
  "hero": [
+  "DgmY9DYGLYz",
   "DgkPKsXmLnq",
   "Dge0EphmGDT",
-  "Dgcdi1ZGFu0",
-  "Df_7-DBmADt"
+  "Dgcdi1ZGFu0"
  ],
  "landing": [
+  "Df_7-DBmADt",
   "Dfmb7DDGIZC",
-  "De_dKysGBmV",
-  "De6aP2jGP1f"
+  "De_dKysGBmV"
  ],
  "kinds": [
   {
@@ -35,6 +35,97 @@ window.MAYDLY_IG = {
   }
  ],
  "posts": [
+  {
+   "code": "DgmY9DYGLYz",
+   "acct": "studio",
+   "kind": "post",
+   "time": "2026-12-06",
+   "title": "An angel made of snow & mischief. ❄️",
+   "body": "An angel made of snow & mischief. ❄️",
+   "cover": {
+    "src": "ig/t/DgmY9DYGLYz.jpg",
+    "w": 719,
+    "h": 900
+   },
+   "slides": [
+    {
+     "src": "ig/g/DgmY9DYGLYz_01.jpg",
+     "w": 1080,
+     "h": 1352,
+     "t": "ig/s/DgmY9DYGLYz_01.jpg"
+    },
+    {
+     "src": "ig/g/DgmY9DYGLYz_02.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DgmY9DYGLYz_02.jpg"
+    },
+    {
+     "src": "ig/g/DgmY9DYGLYz_03.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DgmY9DYGLYz_03.jpg"
+    },
+    {
+     "src": "ig/g/DgmY9DYGLYz_04.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DgmY9DYGLYz_04.jpg"
+    },
+    {
+     "src": "ig/g/DgmY9DYGLYz_05.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DgmY9DYGLYz_05.jpg"
+    },
+    {
+     "src": "ig/g/DgmY9DYGLYz_06.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DgmY9DYGLYz_06.jpg"
+    },
+    {
+     "src": "ig/g/DgmY9DYGLYz_07.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DgmY9DYGLYz_07.jpg"
+    },
+    {
+     "src": "ig/g/DgmY9DYGLYz_08.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DgmY9DYGLYz_08.jpg"
+    },
+    {
+     "src": "ig/g/DgmY9DYGLYz_09.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DgmY9DYGLYz_09.jpg"
+    },
+    {
+     "src": "ig/g/DgmY9DYGLYz_10.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DgmY9DYGLYz_10.jpg"
+    },
+    {
+     "src": "ig/g/DgmY9DYGLYz_11.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DgmY9DYGLYz_11.jpg"
+    }
+   ],
+   "url": "https://www.instagram.com/p/DgmY9DYGLYz/",
+   "hb": 2,
+   "hq": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
+  },
   {
    "code": "DgkPKsXmLnq",
    "acct": "studio",
