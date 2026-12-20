@@ -109,7 +109,8 @@ window.MAYDLY_IG = {
      "t": "ig/s/DhFpDN1GJu1_10.jpg"
     }
    ],
-   "url": "https://www.instagram.com/p/DhFpDN1GJu1/"
+   "url": "https://www.instagram.com/p/DhFpDN1GJu1/",
+   "hb": 1
   },
   {
    "code": "DgmY9DYGLYz",
