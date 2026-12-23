@@ -2,19 +2,19 @@
    다시 가져오기 = 수집 후 조립기 재실행(자동 실행기가 함). 빼고 싶은 게시물은 1-1-6…/제외목록.json 에 코드를 넣는다
    (이 파일을 직접 고치면 다음 갱신 때 다시 덮인다). slides[].t = 미리보기용 작은 사진(긴 변 480px) */
 window.MAYDLY_IG = {
- "updated": "자동기록_261221_2240",
- "fetched": "2026-12-21",
+ "updated": "자동기록_261223_2205",
+ "fetched": "2026-12-23",
  "source": "instagram @maydly_s · @maydly_f 최근 게시물",
  "hero": [
+  "DhSnEVsmPgf",
   "DhNVk8YmAQQ",
   "DhFpDN1GJu1",
-  "DgmY9DYGLYz",
-  "DgkPKsXmLnq"
+  "DgmY9DYGLYz"
  ],
  "landing": [
+  "DgkPKsXmLnq",
   "Dge0EphmGDT",
-  "Dgcdi1ZGFu0",
-  "Df_7-DBmADt"
+  "Dgcdi1ZGFu0"
  ],
  "kinds": [
   {
@@ -35,6 +35,83 @@ window.MAYDLY_IG = {
   }
  ],
  "posts": [
+  {
+   "code": "DhSnEVsmPgf",
+   "acct": "studio",
+   "kind": "post",
+   "time": "2026-12-23",
+   "title": "Teddy made me do it. 🧸 전부, 곰이 시킨 거예요.",
+   "body": "Teddy made me do it. 🧸\n전부, 곰이 시킨 거예요.",
+   "cover": {
+    "src": "ig/t/DhSnEVsmPgf.jpg",
+    "w": 719,
+    "h": 900
+   },
+   "slides": [
+    {
+     "src": "ig/g/DhSnEVsmPgf_01.jpg",
+     "w": 1080,
+     "h": 1352,
+     "t": "ig/s/DhSnEVsmPgf_01.jpg"
+    },
+    {
+     "src": "ig/g/DhSnEVsmPgf_02.jpg",
+     "w": 1080,
+     "h": 1351,
+     "t": "ig/s/DhSnEVsmPgf_02.jpg"
+    },
+    {
+     "src": "ig/g/DhSnEVsmPgf_03.jpg",
+     "w": 1080,
+     "h": 1352,
+     "t": "ig/s/DhSnEVsmPgf_03.jpg"
+    },
+    {
+     "src": "ig/g/DhSnEVsmPgf_04.jpg",
+     "w": 1080,
+     "h": 1352,
+     "t": "ig/s/DhSnEVsmPgf_04.jpg"
+    },
+    {
+     "src": "ig/g/DhSnEVsmPgf_05.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DhSnEVsmPgf_05.jpg"
+    },
+    {
+     "src": "ig/g/DhSnEVsmPgf_06.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DhSnEVsmPgf_06.jpg"
+    },
+    {
+     "src": "ig/g/DhSnEVsmPgf_07.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DhSnEVsmPgf_07.jpg"
+    },
+    {
+     "src": "ig/g/DhSnEVsmPgf_08.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DhSnEVsmPgf_08.jpg"
+    },
+    {
+     "src": "ig/g/DhSnEVsmPgf_09.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DhSnEVsmPgf_09.jpg"
+    },
+    {
+     "src": "ig/g/DhSnEVsmPgf_10.jpg",
+     "w": 1151,
+     "h": 1440,
+     "t": "ig/s/DhSnEVsmPgf_10.jpg"
+    }
+   ],
+   "url": "https://www.instagram.com/p/DhSnEVsmPgf/",
+   "hb": 2
+  },
   {
    "code": "DhNVk8YmAQQ",
    "acct": "studio",
