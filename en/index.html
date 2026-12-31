@@ -24,6 +24,9 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/brand/icon/clover.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/icon/clover-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/brand/icon/clover-180.png">
 <style>
 
 @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
@@ -33,7 +36,7 @@
 @font-face{font-family:'MB'; font-weight:400; font-display:swap; src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2) format('woff2');}
 @font-face{font-family:'MB'; font-weight:600; font-display:swap; src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2) format('woff2');}
 :root{
-  --paper:#f7f6f3; --paper-2:#efede8; --ink:#171717; --ink-2:#55534f; --ink-3:#8b8882; --line:#dcd8d0;
+  --paper:#f7f6f3; --paper-2:#efede8; --ink:#171717; --ink-2:#55534f; --ink-3:#6f6b65; --line:#dcd8d0;
   --plum:#6d4b51; --clover:#4f9a6a;
   --kr:'MB','Noto Serif KR',serif;                       
   --lat:'Bodoni Moda',Didot,Georgia,serif;              
@@ -96,6 +99,59 @@ p{margin:0 0 1em;}
 .foot{border-top:1px solid var(--line); padding:44px 0 56px; font:400 var(--t5)/1.8 var(--sans); color:var(--ink-2);}
 .foot a{color:var(--ink-2);}
 @media(min-width:861px){ .foot .logo{margin-top:-16px;} }   
+
+
+html:root{--paper:#ffffff;--paper-2:#f1faee;--ink:#0a3200;--ink-2:#254d32;--ink-3:#667456;--line:#dde2d2;--plum:#9a3f4b;}
+html:root #story{--ct:#f6dfd8;--cl:#c5bdb0;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root .forwho{--ct:#f6dfd8;--cl:#c5bdb0;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root #process{--ct:#f6dfd8;--cl:#c5bdb0;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root #signature{--ct:#dee7cb;--cl:#b3c3a7;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;--paper-2:#dee7cb;--line:#b7c6aa;}
+html:root #menu{--ct:#f1faee;--cl:#c1d1c1;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#667456;--plum:#9a3f4b;}
+html:root #consult{--ct:#f6dfd8;--cl:#c5bdb0;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root #faq{--ct:#dee7cb;--cl:#b3c3a7;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root #brand{--ct:#f6dfd8;--cl:#c5bdb0;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root .big .ph{outline:1px solid #e2e6e9}
+.ph{background-color:var(--paper-2)!important}
+html:root body,html:root #story,html:root .forwho,html:root #process,html:root #signature,html:root #menu,html:root #consult,html:root #faq,html:root #brand,html:root section{--plum:#6d4b51;--cd:#6d4b51;--mtone:#6d4b51}
+html:root{--plum:#6d4b51}
+html:root .hero .pics::before{content:"";position:absolute;z-index:-1;background:var(--heroc,#f6dfd8);top:-40px;bottom:-40px;left:-32px;right:-60vw}
+html:root .hero .pics{z-index:0}
+html:root .hero .big .ph{outline:0!important}
+html:root #apply{font-size:var(--t2)!important;border-bottom:0!important;margin:clamp(72px,8vw,112px) 0 0!important;padding:clamp(56px,6vw,88px) 0 clamp(20px,2.4vw,32px)!important;background:#dee7cb;box-shadow:0 0 0 100vmax #dee7cb;clip-path:inset(0 -100vmax)}
+html:root .apply{margin:0!important;border-top:0!important;padding:0 0 clamp(60px,7vw,96px)!important;background:#dee7cb;box-shadow:0 0 0 100vmax #dee7cb;clip-path:inset(0 -100vmax)}
+html:root .apply .af input{background:#fff;padding-left:14px;padding-right:14px;margin-top:6px}
+html:root #menu{padding-bottom:0!important}
+html:root #process .lnk,html:root #menu .lnk{min-height:44px!important}
+html:root .btn{font-size:15px!important;min-height:54px;padding-left:30px!important;padding-right:30px!important}
+html:root #consult .btn,html:root #book .btn{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important}
+html:root #story .bel .num,html:root .qa .q > span:first-child,html:root .forwho .who li > span:first-child{display:none!important}
+html:root #story .bel h3{margin-top:4px}
+html:root .forwho .who li{grid-template-columns:1fr!important}
+html:root .qa .q{grid-template-columns:1fr auto!important}
+html:root .areply,html:root #pv-journey .pvj-g.pvj-me{border-left:0!important;padding-left:0!important}
+html:root #pv-journey .pvj-g.pvj-me{padding:16px 18px!important;background:#f1faee}
+html:root .af input::placeholder{color:#5b6551!important;opacity:1}
+html:root #book{padding-bottom:calc(clamp(120px,22vw,340px)*.8 + 56px)!important}
+html:root #book .bgword{color:#e6edda!important;top:auto!important;bottom:.02em;transform:translate(-50%,0)!important}
+html:root .fc{color:#d3e0bd!important;fill:#d3e0bd!important;opacity:1!important}
+html:root #story div{border-top-color:var(--line)}
+html:root #story .bel > div{border-top-color:var(--cl)}
+html:root .hero{--heroc:#dee7cb}
+html:root .btn,html:root .logo{--ink:#0a3200!important}
+html:root{--ink:#171717!important;--ink-2:#484a46!important;--ink-3:#61645d!important}html:root section,html:root body{--ink:#171717;--ink-2:#454743;--ink-3:#585b54}
+@media(max-width:760px){html:root .hero .pics::before{display:none}
+html:root .hero{background:linear-gradient(transparent 0 470px,var(--heroc,#f6dfd8) 470px)}html:root .hero .lay{padding-top:26px!important}
+html:root .hero .tx{display:contents}
+html:root .hero .ey{order:-3;margin:0 0 8px!important}
+html:root .hero h1{order:-2;margin:0 0 4px!important}
+html:root .hero .act{order:-2;margin:0 0 14px!important}
+html:root .hero .act .lnk{min-height:44px;display:inline-flex;align-items:center}
+html:root .hero .pics{order:-1}
+html:root .hero .lede{margin-top:118px!important}html:root .apply .intro{display:contents}
+html:root .apply .intro > p{order:1}
+html:root .apply .aform{order:2}
+html:root .apply .areply{order:3;margin-top:28px}html:root #book .fc{top:28px!important;bottom:auto!important}html:root:root .hero{background:linear-gradient(var(--heroc,#f6dfd8) 0 430px,transparent 430px)}}
+html:root .pvc-k{color:#585b54}
 
 </style>
 <style>
@@ -638,17 +694,201 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
 .forwho .who .num{padding-top:0;}
 #consult .cq{padding-bottom:0;}
 #story .top .body{padding-top:0;}
+
+@media(max-width:860px){
+  .wk.strip{display:flex; flex-direction:column;}
+  .wk.strip .film{order:1; margin-top:0;}
+  .wk.strip .hd2{order:2; margin-top:26px;}
+  .wk + .wk{margin-top:64px; padding-top:56px; border-top:1px solid var(--line);}
+}
+.af label{font-size:14px; font-weight:500; color:var(--ink-2);}
+.aform .asend{background:var(--ink); color:var(--paper);}
+.aform .asend:hover{background:var(--ink-2); border-color:var(--ink-2);}
+.wq{display:flex; flex-wrap:wrap; gap:6px .95em; margin:clamp(40px,5vw,64px) calc(-1 * var(--g)) 0; padding:18px var(--g); border-top:1px solid var(--line); border-bottom:1px solid var(--line); font:300 clamp(20px,2.2vw,28px)/1.4 var(--kr); color:var(--ink-2);}
+#brand{position:relative;} #brand-top{position:absolute; top:0; left:0; scroll-margin-top:76px;}
+.wq span{white-space:nowrap;}
+.wq span:nth-child(5n+3){color:var(--plum);}
+.nav .links a.on{color:var(--plum); -webkit-text-stroke:.45px currentColor;}   
+.pgl{position:absolute; left:0; right:0; bottom:-1px; height:2px; background:var(--plum); transform-origin:left center; transform:scaleX(0); pointer-events:none; z-index:2;}
+</style>
+<style>
+
+:root{--sal:#f6dfd8;--pul:#dee7cb;--min:#f1faee}
+
+#work{padding-top:clamp(8px,2vw,24px)}
+#work .head{display:flex;justify-content:space-between;align-items:end;border:0;padding:0 0 clamp(28px,3.4vw,48px)}
+#work .two{margin:0;display:flex;align-items:baseline}#work .two sup,.wall sup{font:400 12.5px/1 var(--lat);color:var(--ink-3);margin-left:4px;font-variant-numeric:lining-nums}#work .two .lnk+sup+.lnk{margin-left:26px}
+.wall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,28px);row-gap:clamp(48px,5.4vw,80px);align-items:start}
+.wall figure{margin:0}.wall .sw .ph{aspect-ratio:4/5!important}.wall .l1 .sw .ph,.wall .l2 .sw .ph{aspect-ratio:3/2!important}
+.wall .p1{grid-column:1/6}.wall .l1{grid-column:6/13;align-self:end}
+.wall .p2{grid-column:1/5}.wall .p3{grid-column:5/9;margin-top:clamp(40px,6vw,88px)}.wall .p4{grid-column:9/13}
+.wall .l2{grid-column:1/8}.wall .p5{grid-column:8/13;margin-top:calc(-1*clamp(20px,4vw,56px))}
+.wall figcaption{display:flex;flex-direction:column;margin-top:12px}.wall .kd{font:300 var(--t3)/1.5 var(--kr);text-decoration:none;color:var(--ink);align-self:start}.wall .kd:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}.wall .cap{overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
+#work .end{margin-top:clamp(48px,5vw,72px)}
+
+#story{background:var(--sal);padding:clamp(72px,8vw,112px) 0}
+#story .na{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(32px,5vw,72px);align-items:center}
+#story .fg{margin-left:calc(-1*max(var(--g),(100vw - var(--max))/2 + var(--g)))}#story .fig{display:block;margin:0}#story .fig::before{display:none}#story .fig figcaption{text-align:left;max-width:none;margin:12px 0 0 max(var(--g),calc((100vw - var(--max))/2 + var(--g)));white-space:normal;color:var(--ink-2)}#story .fg{position:relative}#story .stamp{right:-46px;top:-46px;width:104px;height:104px}
+#story .na .lead{margin:14px 0 26px;color:var(--ink-2)}#story .na p{color:var(--ink-2)}
+#story details summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;list-style:none;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}#story details summary::-webkit-details-marker{display:none}#story details[open] summary{color:var(--ink-3)}#story details p{margin-top:12px}#story details i{font-family:var(--lat);font-style:italic}
+#story .to{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(32px,5vw,72px);align-items:end;margin-top:clamp(64px,8vw,120px)}#story .big{font:200 clamp(34px,5vw,68px)/1.24 var(--kr);letter-spacing:-.01em;margin:0}#story .to .body{color:var(--ink-2);max-width:none;padding:0}#story .to .body p:last-child{margin:0}
+#story .bel{margin-top:clamp(48px,5vw,72px)}#story .bel>div{border-top-color:rgba(109,75,81,.35)!important}#story .bel p{color:var(--ink-2)}
+#story .cl{display:flex;justify-content:space-between;align-items:baseline;gap:20px 40px;flex-wrap:wrap;margin-top:clamp(40px,4.6vw,64px)}#story .cl .q{margin:0}#story .cl .duo{border:0;margin:0;padding:0}
+
+#signature{background:var(--pul);padding:clamp(72px,8vw,112px) 0}
+#signature .lay{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(32px,5vw,72px);grid-template-areas:'h p' 'w p';align-content:start}
+#signature .hd{grid-area:h;margin:0}#signature .wp{grid-area:p;margin:0;align-self:center}#signature .wd{grid-area:w}
+#signature .hd .sub{max-width:520px;margin:18px 0 0}
+#wpic{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#cfdab8}#wpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease}#wpic img.on{opacity:1}
+#wcap{margin-top:10px;font:300 var(--t3)/1.5 var(--kr);color:var(--ink)}
+#signature .hint{margin:clamp(30px,3.4vw,48px) 0 6px}.ws{display:flex;flex-wrap:wrap;gap:0 clamp(16px,1.9vw,28px);margin:0 -4px}
+.ws button{font:300 clamp(23px,2.5vw,34px)/1.3 var(--kr);color:#58674f;background:none;border:0;padding:7px 4px;min-height:44px;cursor:pointer;text-align:left}.ws button:hover{color:var(--ink)}.ws button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:9px}
+#signature ol{display:grid!important;grid-template-columns:repeat(4,auto);justify-content:start;gap:0 clamp(18px,2.4vw,36px);margin:clamp(26px,3vw,40px) 0 0!important;padding:18px 0 0!important;border-top:1px solid rgba(10,50,0,.22);list-style:none}#signature ol li{margin:0!important;padding:0!important;transform:none!important}#signature ol .n{display:block;font:300 var(--t3)/1.5 var(--kr)!important;color:var(--ink)!important}
+#signature .go-row{margin-top:26px}#signature .btn{background:#0a3200!important;color:#fff!important;border-color:#0a3200!important}
+
+.who2{padding-top:clamp(72px,8vw,112px);padding-bottom:clamp(72px,8vw,112px)}.who2 .sub{margin:14px 0 0}
+.who2 ol{list-style:none;margin:clamp(28px,3vw,44px) 0 0;padding:0}.who2 li{display:grid;grid-template-columns:minmax(0,1fr) clamp(76px,8.6vw,112px);column-gap:24px;align-items:center;padding:14px 0;border-top:1px solid var(--line);font:300 clamp(19px,2.2vw,29px)/1.5 var(--kr)}.who2 li:last-child{border-bottom:1px solid var(--line)}.who2 li .ph{aspect-ratio:1/1!important}.who2 li .ph img{object-position:50% 22%}
+
+#process{background:var(--min);padding:clamp(72px,8vw,112px) 0!important}
+#process .pl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(36px,6vw,96px);align-items:start}#process .cs{margin:0;width:100%;max-width:none}
+#process .hd .sub{margin:14px 0 0}
+.st5{list-style:none;margin:clamp(22px,2.4vw,32px) 0 0;padding:0}.st5 li{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:baseline;padding:15px 0;border-top:1px solid var(--line)}.st5 li .tk{display:none}.st5 .num{font:italic 400 28px/1 var(--lat)!important;color:var(--ink)!important;grid-row:1/3}.st5 h3{font:300 var(--t3)/1.5 var(--kr);margin:0}.st5 p{margin:3px 0 0;grid-column:2;color:var(--ink-2)}
+.fl2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(36px,6vw,96px);margin-top:clamp(44px,5vw,72px)}.fl2 h3{margin:0}.fl2 .xg{margin:0!important}
+#process .pv{margin-top:clamp(40px,4.4vw,64px)!important}
+
+#menu{padding-top:clamp(72px,8vw,112px)}
+.mt2 .mk{margin:0 0 10px}.mt2 .kinds{font:200 clamp(29px,3.7vw,50px)/1.35 var(--kr)!important;letter-spacing:-.01em;margin:0!important;max-width:none!important}.mt2 .ms{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(36px,6vw,96px);margin-top:24px;align-items:baseline}.mt2 .ms p{margin:0!important}
+#menu #fit{border:0!important;margin:clamp(56px,6vw,88px) 0 12px!important;padding:0!important}
+.gd{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(32px,5vw,72px);grid-template-rows:repeat(4,auto) 1fr;border-top:1px solid var(--ink);padding-top:26px}
+.gb{grid-column:1;text-align:left;font:300 clamp(24px,2.7vw,36px)/1.4 var(--kr);color:#6b7364;background:none;border:0;padding:9px 0;min-height:52px;cursor:pointer}.gb:hover{color:var(--ink)}.gb[aria-expanded=true]{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:9px}
+.gp{grid-column:2;grid-row:1/6;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(24px,3vw,44px);align-items:start;min-height:430px}.gp .ph{aspect-ratio:4/5!important}.gp ul{list-style:none;margin:0;padding:0}.gp li{padding:0 0 14px;line-height:1.65;font-size:17px}.gp .mcs{font-size:15px}.gp>div{padding-top:4px}.gp .mcs{display:block;color:var(--ink-2);margin-top:2px}.gp .mcsub{margin:10px 0 8px;color:var(--ink-2);font-size:12.5px}.gp .mcnote{color:var(--ink-2);margin:8px 0 0}
+#menu .mout{margin-top:30px}
+
+#consult{padding:clamp(72px,8vw,112px) 0}#consult .lay{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(36px,6vw,96px);align-items:center}#consult .solo{margin:0;width:auto;max-width:none}#consult .cc{margin:0;max-width:none;text-align:left}#consult .cc .body{margin-top:20px}#consult .cq{margin:clamp(28px,3vw,44px) 0 0;padding:clamp(24px,2.6vw,36px) 0 0;border-top:1px solid var(--line);max-width:none}
+
+@media(min-width:861px){#policy .pt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(28px,3.4vw,52px);border-top:1px solid var(--ink)}#policy .pt .row{display:block!important;border:0!important;padding:24px 0 14px!important}#policy .pt .row h3{margin:0 0 10px}}
+@media(max-width:860px){
+#work .head{align-items:baseline}#work .two .lnk+sup+.lnk{margin-left:16px}
+.wall{row-gap:36px;column-gap:14px}.wall .p1{grid-column:1/12}.wall .l1{grid-column:1/13;margin-right:calc(-1*var(--g))}.wall .p2{grid-column:1/7}.wall .p3{grid-column:7/13;margin-top:44px}.wall .p4{grid-column:1/7;order:3}.wall .p5{order:4}.wall .l2{order:2;grid-column:1/13;margin-left:calc(-1*var(--g))}.wall .l2 figcaption{margin-left:var(--g)}.wall .p5{grid-column:7/13;margin:44px 0 0}#faq .fqp .ph{aspect-ratio:4/3!important}#faq .fqp .ph img{object-position:50% 20%}#consult .solo .ph{aspect-ratio:1/1!important}#consult .solo .ph img{object-position:50% 25%}.gp li{font-size:15px}
+#story .na,#story .to,#signature .lay,#process .pl,.fl2,.mt2 .ms,#consult .lay{grid-template-columns:minmax(0,1fr)}
+#story .fg{margin:0 calc(-1*var(--g)) 34px 0}#story .stamp{right:26px;top:-52px}#story .fig figcaption{margin:12px var(--g) 0 0;justify-self:start}#story .to .body{margin-top:24px}
+#signature .lay{grid-template-areas:'h' 'p' 'w'}#signature .wp{margin:28px 0 0;position:relative}#wpic{aspect-ratio:5/4}#wpic img{object-position:50% 26%}#signature .hint{margin-top:18px}.ws{gap:0 14px}.ws button{font-size:22px;padding:5px 4px}#signature ol{grid-template-columns:1fr 1fr;gap:14px 18px}
+#process .lf{margin-bottom:34px}.st5 li{grid-template-columns:52px minmax(0,1fr)}.fl2 h3{margin-bottom:14px}
+.mt2 .ms p+p{margin-top:12px!important}
+.gd{display:block;padding:0}.gb{display:flex;justify-content:space-between;align-items:center;width:100%;border-bottom:1px solid var(--line);font-size:23px;padding:14px 0}.gb::after{content:'+';font:300 22px/1 var(--sans)}.gb[aria-expanded=true]{text-decoration:none;border-bottom-color:transparent}.gb[aria-expanded=true]::after{content:'−'}.gp{grid-template-columns:112px minmax(0,1fr);column-gap:18px;min-height:0;padding:2px 0 24px;border-bottom:1px solid var(--line)}
+#consult .solo{margin-bottom:34px}
+}
+
+section,body{--ink:#171717!important;--ink-2:#454743!important;--ink-3:#5d6058!important}
+.wall .kd{display:inline-flex;align-items:center;min-height:44px;margin-top:-8px}.wall .kd sup{align-self:flex-start;margin-top:12px}.wall .cap{margin-top:-6px}
+.ws button,.gb{color:#5a5f54}
+@media(min-width:861px){.gp li{font:300 20px/1.6 var(--kr)}.gp .mcs{font:400 15px/1.7 var(--sans)}}
+@media(max-width:860px){#faq .lay{display:flex;flex-direction:column}#faq .fqp{order:3;margin:34px 0 0!important;width:100%}#faq .list{width:100%}}
+
+#menu .kh{margin:0 0 clamp(36px,4.2vw,60px)}#menu .kh .mk{margin:0 0 12px}#menu .kt{font:200 clamp(29px,3.9vw,52px)/1.34 var(--kr);letter-spacing:-.01em;margin:0;text-wrap:balance}
+#menu .tx h3{font:300 clamp(25px,2.6vw,35px)/1.35 var(--kr);margin:0 0 10px;letter-spacing:0}#menu .tx p{margin:0;font-size:17px;line-height:1.75;color:var(--ink-2);max-width:25em;text-wrap:pretty}#menu .tx .lnk{margin-top:8px}
+#menu .pic{display:block}#menu .kd1 .ph,#menu .kd2 .ph,#menu .kd3 .ph,#menu .kd4 .ph{aspect-ratio:4/5!important}
+.kd1{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(28px,4vw,60px);grid-template-areas:'b t' 'b h';grid-template-rows:auto 1fr}.kd1 .b{grid-area:b}.kd1 .tx{grid-area:t}.kd1 .th{grid-area:h;align-self:end;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(12px,1.4vw,20px)}
+.kd2{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);column-gap:clamp(40px,8vw,120px);align-items:end;margin-top:clamp(72px,8vw,112px)}.kd2 .tx{margin-top:22px}
+#menu .sq{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:clamp(10px,1.2vw,16px)}.sq .b{grid-row:1/3}#menu .sq .ph{aspect-ratio:1/1!important}#menu .sq .b .ph{height:100%;aspect-ratio:auto!important}#menu .sq .b{height:100%}#menu .sq .ph img{object-position:50% 30%}
+.kd3{margin-top:clamp(72px,8vw,112px)}.kd3 .tx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(28px,4vw,60px);align-items:baseline;margin-bottom:26px}.kd3 .tx h3{grid-row:1/3}#menu .kd3 .tx h3{margin:0}.kd3 .tx .lnk{justify-self:start}
+.sq4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:4px}
+.kd4{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);column-gap:clamp(28px,4vw,60px);align-items:end;margin-top:clamp(72px,8vw,112px)}.po{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(16px,2vw,28px);align-items:start}.po .pic+.pic{margin-top:clamp(40px,5vw,72px)}
+.kd5{display:grid;grid-template-columns:minmax(0,1fr) 150px 268px;column-gap:clamp(18px,2.2vw,30px);align-items:center;margin-top:clamp(64px,7vw,96px);padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}#menu .kd5 .kn{margin:0;max-width:30em;font-size:17px;line-height:1.75;color:var(--ink-2)}#menu .kd5 .pic:nth-child(2) .ph{aspect-ratio:4/5!important}#menu .kd5 .pic:nth-child(3) .ph{aspect-ratio:3/2!important}
+
+#brand,#brand.sec{background:var(--paper,#fff)!important;padding:clamp(80px,9vw,128px) 0 0!important}
+.bh{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(28px,4vw,60px);align-items:start}.bh h2{margin:0}.bh p{margin:0;font-size:17px;line-height:1.75;color:var(--ink-2)}.bh .bl{font:200 clamp(25px,3vw,40px)/1.4 var(--kr);color:var(--ink);margin:0 0 16px;text-wrap:balance}.bh .ba{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:24px}.bh .btn{margin:0!important}
+.lb{display:grid;grid-template-columns:5fr 3fr 3fr;grid-template-rows:auto auto;gap:clamp(18px,2vw,28px) clamp(12px,1.4vw,20px);margin-top:clamp(40px,4.6vw,64px)}.lb figure{margin:0}.lb .l1{grid-row:1/3;display:flex;flex-direction:column}.lb .l1 .pic{flex:1;display:block}.lb .l1 .ph{height:100%;aspect-ratio:auto!important;min-height:100%}.lb .ph{aspect-ratio:4/5!important}.lb .l1 .ph img{object-position:50% 60%}.lb figcaption{margin-top:8px;color:var(--ink-2)}
+.lbn{margin:26px 0 0;font-size:17px;line-height:1.75;color:var(--ink-2);max-width:46em}.lbn span{display:block;font-size:14px;color:var(--ink-3);margin-top:2px}
+.bw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(20px,2.6vw,36px);margin-top:clamp(72px,8vw,112px)}.bw .bw0{grid-column:1/-1;margin:0 0 24px}.bw h4{font:300 clamp(20px,1.9vw,25px)/1.45 var(--kr);margin:18px 0 6px;color:var(--ink)}.bw p{margin:0;font-size:16px;line-height:1.75;color:var(--ink-2);text-wrap:pretty}#brand .bw .pic{position:static;width:auto;display:block}#brand .bw .ph{aspect-ratio:1/1!important}#brand .bw .ph img{object-position:50% 28%}
+.bs{margin-top:clamp(72px,8vw,112px)}.bs h3{margin:0 0 22px}.bs ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--ink)}.bs li{padding:18px clamp(14px,1.8vw,26px) 0 0}.bs b{display:block;font:300 clamp(20px,1.9vw,25px)/1.45 var(--kr);margin-bottom:6px}.bs span{font-size:16px;line-height:1.7;color:var(--ink-2);display:block;text-wrap:pretty}
+.bq{background:var(--pul);margin-top:clamp(72px,8vw,112px);padding:clamp(64px,7vw,100px) 0;scroll-margin-top:60px}.bq .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(36px,6vw,96px);align-items:start}.bq h3{margin:0 0 14px}.bq p{margin:0;font-size:17px;line-height:1.75;color:var(--ink-2)}
+.us{margin-top:34px;border-top:1px solid rgba(10,50,0,.28);padding-top:20px}.bq .us .ut{color:var(--ink);margin-bottom:12px}.us dl{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:7px 12px;margin:0;font-size:16px;line-height:1.65}.us dt{color:var(--ink)}.us dd{margin:0;color:var(--ink-2)}
+.bq .aform{margin:0!important}.bq .aform .btn{justify-self:start}.bq .areply{border:0!important;padding:0!important;margin-top:28px}.bq .areply p{font-size:14px}
+@media(max-width:860px){
+.kd1,.kd2,.kd4,.bh,.bq .wrap{grid-template-columns:minmax(0,1fr)}
+.kd1{grid-template-areas:'b' 't' 'h'}.kd1 .b{width:86%}.kd1 .tx{margin:18px 0 22px}#menu .tx p,.bh p,.lbn,.bq p,#menu .kd5 .kn{font-size:16px}
+.kd2{row-gap:60px;margin-top:60px}.kd2 .gr{width:78%;justify-self:end}.kd2 .tx{margin-top:16px}
+.kd3{margin-top:60px}.kd3 .tx{display:block;margin-bottom:18px}#menu .kd3 .tx h3{margin:0 0 10px}.sq4{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(-1*var(--g));padding:0 var(--g);scrollbar-width:none}.sq4::-webkit-scrollbar{display:none}.sq4 .pic{flex:0 0 58%;scroll-snap-align:center}
+.kd4{margin-top:60px}.kd4 .tx{margin-top:18px}.po .pic+.pic{margin-top:36px}
+.kd5{grid-template-columns:92px minmax(0,1fr);gap:16px 14px;margin-top:52px}#menu .kd5 .kn{grid-column:1/-1}.kd5 .pic{align-self:end}#menu .kd5 .pic:nth-child(3) .ph{aspect-ratio:auto!important;height:115px}#menu .kd5 .pic:nth-child(2) .ph{height:115px;aspect-ratio:auto!important}
+.bh .bl{margin-top:18px}.lb{grid-template-columns:1fr 1fr;gap:16px 12px}.lb .l1{grid-column:1/3;grid-row:auto}.lb .l1 .ph{aspect-ratio:1/1!important;height:auto;min-height:0}
+.bw{display:block;margin-top:64px}.bw>div{display:grid;grid-template-columns:118px minmax(0,1fr);column-gap:18px;padding:0 0 22px}.bw>div .pic{grid-row:1/3}.bw h4{margin:0 0 4px;align-self:end}.bw p{font-size:15px;align-self:start}
+.bs{margin-top:44px}.bs ol{display:block}.bs li{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}.bs b{font-size:19px;margin:0}.bs span{font-size:15px}
+.bq .qr{margin-top:36px}.bq .aform .btn{justify-self:stretch}
+}
+
+#menu .sq{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto}#menu .sq .b{grid-column:1/3;grid-row:1/3;height:auto}#menu .sq .b .ph{aspect-ratio:1/1!important;height:auto}#menu .sq .b .ph img{object-position:50% 12%}
+.bq .af input{background:#fff!important;padding:8px 14px!important;margin-top:6px;border-bottom:1px solid rgba(10,50,0,.28)!important}
+#brand .bh .btn{background:#0a3200!important;color:#fff!important;border-color:#0a3200!important}
+.lb .l1 .ph img{object-position:0 50%!important}
+#brand .bw>div:last-child .ph img{object-position:50% 72%}
+.us summary{display:none}
+@media(max-width:860px){
+.lb{display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;gap:10px;margin:36px calc(-1*var(--g)) 0;padding:0 var(--g);scrollbar-width:none}.lb::-webkit-scrollbar{display:none}.lb figure{flex:0 0 62%;scroll-snap-align:center}.lb .l1{flex-basis:80%}.lb .ph,.lb .l1 .ph{aspect-ratio:4/5!important}.lb .l1{display:block}.lb figure:not(.l1){align-self:flex-end}.lbn{margin-top:18px}
+#brand,#brand.sec{padding-top:72px!important}.bq{margin-top:56px;padding:52px 0}.bs{margin-top:36px}.bs li{padding:11px 0}
+}
+@media(min-width:861px){#brand .bw .ph{aspect-ratio:4/5!important}#brand .bw>div:last-child .ph img{object-position:50% 50%}.lb{grid-template-columns:5fr 2.7fr 2.7fr}}
+.bw{grid-template-columns:1fr 1fr;row-gap:0}.pr2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.2vw,16px)}#brand .bw>div:last-child .ph img,#brand .bw .ph img{object-position:50% 40%}
+.bw .co{grid-column:1/-1;margin-top:clamp(36px,4vw,56px);padding-top:22px;border-top:1px solid var(--line);font-size:17px}.bw .co b{display:block;font:300 clamp(20px,1.9vw,25px)/1.45 var(--kr);color:var(--ink);margin-bottom:4px}
+.kd4{align-items:center}
+@media(max-width:860px){
+.kd1{grid-template-areas:'t' 'b' 'h'}.kd1 .tx{margin:0 0 18px}.kd1 .th{margin-top:12px}.kd2 .gr,.kd2 .al{display:flex;flex-direction:column}.kd2 .gr{width:100%}.kd2 .gr .pic{width:78%;align-self:flex-end}.kd2 .tx{order:-1;margin:0 0 18px}.kd4 .tx{order:-1;margin:0 0 18px}
+#menu .tx .lnk{margin-top:2px}
+.bw>div{display:block;padding:0 0 30px}.pr2{gap:10px}.bw h4{margin:14px 0 4px}#brand .bw .ph{aspect-ratio:4/5!important}.bw .co{margin-top:4px;font-size:15px}
+}
+
+#menu .tx h4,.tg h4{font:300 clamp(25px,2.6vw,35px)/1.35 var(--kr);margin:0 0 8px;color:var(--ink);letter-spacing:0}.tg h4{font-size:clamp(22px,2vw,27px);margin:14px 0 4px}
+.ix{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;column-gap:28px;border-top:1px solid var(--ink);padding-top:18px}.ix .cap{margin:0 0 6px}.ix .nm{margin:0;display:flex;flex-wrap:wrap;gap:0 22px}.ix a{font:300 clamp(20px,1.9vw,25px)/1.4 var(--kr);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.ix a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
+#menu .gpn{font:200 clamp(29px,3.4vw,46px)/1.3 var(--kr);margin:clamp(80px,9vw,128px) 0 clamp(24px,2.6vw,36px);padding:0;border:0;letter-spacing:-.01em}#menu .ix+.gpn{margin-top:clamp(64px,7vw,96px)}
+#menu [id^=k-]{scroll-margin-top:100px}
+#menu .mg .ph,#menu .fa .ph,#menu .o3 .ph,#menu .t4 .ph{aspect-ratio:4/5!important}
+.mg{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);background:var(--min)}.mg .mr{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,44px)}.m2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.4vw,20px);margin-top:28px}
+.pa{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(36px,5vw,76px);align-items:start;margin-top:clamp(72px,8vw,112px)}.pa .tx,.sn .tx{margin-bottom:24px}.fa{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,.9vw,12px)}
+.sn{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);column-gap:clamp(28px,3.4vw,52px);align-items:start}.o3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.2vw,16px)}#menu #k-trip .ph{aspect-ratio:3/2!important}
+.t4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(16px,2vw,28px)}.t4 p{margin:0;font-size:16px;line-height:1.7;color:var(--ink-2);text-wrap:pretty}#menu .t4 .cp img{object-position:50% 92%}.t4 .em{display:flex;align-items:center;justify-content:center;background:var(--sal);text-align:center;font-size:15px;line-height:1.7;color:#454743}
+#menu>.wrap>.kn{margin:clamp(40px,4.4vw,60px) 0 0!important;padding:22px 0 0;border-top:1px solid var(--line);max-width:none;font-size:17px;line-height:1.75;color:var(--ink-2)}
+@media(max-width:860px){
+.ix{display:block;padding-top:14px}.ix>div+div{margin-top:10px}.ix .cap{margin:0}.ix .nm{gap:0 18px}.ix a{font-size:20px}
+#menu .gpn{margin:64px 0 20px}#menu .ix+.gpn{margin-top:52px}
+.mg{display:flex;flex-direction:column;margin:0 calc(-1*var(--g))}.mg .mr{display:contents}.mg .tx{order:-1;padding:22px var(--g) 18px}.mg .b{margin:0 var(--g)}.m2{order:3;margin:10px var(--g) 22px;gap:10px}
+.pa,.sn{display:block;margin-top:56px}.sn{margin-top:0}.pa>div+div,.sn>div+div{margin-top:56px}.pa .tx,.sn .tx{margin-bottom:18px}.pa .fa{grid-template-columns:1fr 1fr;gap:8px}
+.o3{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(-1*var(--g));padding:0 var(--g);gap:8px;scrollbar-width:none}.o3::-webkit-scrollbar{display:none}.o3 .pic{flex:0 0 62%;scroll-snap-align:center}
+.t4{grid-template-columns:1fr 1fr;gap:28px 12px}.t4 p{font-size:15px}.t4 .em{font-size:14px}#menu>.wrap>.kn{font-size:16px}
+}
+.t4 .em{background:var(--sal)!important}#menu .kd3 .tx h4{grid-row:1/3;margin:0}#menu .kd3{margin-top:clamp(72px,8vw,112px)}
+@media(min-width:861px){.ix .nm{flex-wrap:nowrap}.ix a{white-space:nowrap}}
+@media(min-width:861px) and (max-width:1180px){.ix{justify-content:start;grid-template-columns:auto auto;row-gap:14px}}
+@media(max-width:860px){#menu .kd3 .tx h4{margin:0 0 8px}#menu .kd3{margin-top:56px}}
+.t4 .wd{background:var(--sal);display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,2vw,30px)}.t4 .wd h4{margin:0 0 6px}.t4 .wd .lnk{align-self:flex-start;margin-top:10px}
+@media(min-width:861px){.ix:not(:lang(ko)){display:block}.ix:not(:lang(ko)) .nm{flex-wrap:wrap}.ix:not(:lang(ko))>div+div{margin-top:14px}}
+@media(max-width:380px){#menu .see .lnk:not(:lang(ko)){white-space:normal;display:inline}}
+
+</style>
+<style>
+.nav .links .lgm{display:none;}
+.nav.open .links .lgm{display:flex; justify-content:center; align-items:center; gap:2px; min-height:56px; margin-top:4px; color:var(--ink);}
+.nav.open .links .lgm a{display:inline-flex; border-bottom:0; min-height:44px; min-width:0; padding:0 8px; font-size:15px; color:var(--ink);}
+.nav.open .links .lgm i{font-style:normal; color:var(--ink-3);}
+.nav.open .links a.bk{border-bottom:1px solid var(--line);}
+@media(min-width:861px){ .foot .cols{grid-template-columns:repeat(4,minmax(0,1fr));} }
+.lbar{position:relative; z-index:1; background:var(--paper-2); border-bottom:1px solid var(--line);}
+.lbar-in{display:flex; align-items:center; gap:8px; min-height:46px;}
+.lbar-a{flex:1 1 auto; display:flex; align-items:center; min-height:44px; color:var(--ink); font:400 14px/1.4 var(--sans); text-decoration:none;}
+.lbar-a span{text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px;}
+.lbar-x{flex:none; min-width:44px; min-height:44px; margin-right:-12px; background:none; border:0; font:300 22px/1 var(--sans); color:var(--ink-2); cursor:pointer;}
+.krt{display:inline-block; margin-left:.25em; padding:3px 6px; border:1px solid var(--line); font:400 12.5px/1 var(--sans); color:var(--ink-2); vertical-align:middle; white-space:nowrap;}
 </style>
 <style>
 @media(min-width:861px){ .nav .links{margin-left:auto;} }
-.nav .lang{display:flex; align-items:center; margin-left:clamp(14px,2vw,28px); font:400 var(--t5)/1 var(--sans); color:var(--ink-3); white-space:nowrap;}
-.nav .lang a{display:inline-flex; align-items:center; justify-content:center; min-width:32px; min-height:44px; padding:0 2px; text-decoration:none; color:var(--ink-3);}
-.nav .lang a:hover{color:var(--ink);}
-.nav .lang a[aria-current]{color:var(--ink); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:5px; text-decoration-color:var(--ink-3);}
-.nav .lang i{font-style:normal; color:var(--line);}
-@media(max-width:860px){ .nav .lang{margin-left:auto; margin-right:12px;} .nav .lang a{min-width:40px;} }
-@media(min-width:861px) and (max-width:1180px){
-  .nav .lang a{min-width:40px;}
+.nav .lang{display:flex; align-items:center; margin-left:clamp(12px,1.6vw,24px); font:400 13.5px/1 var(--sans); color:var(--ink); white-space:nowrap;}
+.nav .lang a{display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 5px; text-decoration:none; color:var(--ink);}
+.nav .lang a:hover{text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:5px;}
+.nav .lang i{font-style:normal; color:var(--ink-3); padding:0 1px;}
+.gl{width:16px; height:16px; margin-right:2px; flex:none;}
+@media(max-width:860px){ .nav .lang{margin-left:auto; margin-right:10px;} .nav .lang a{padding:0 6px;} }
+@media(max-width:350px){ .nav .lang .gl{display:none;} }
+@media(min-width:861px) and (max-width:1239px){
   .nav .in{position:relative;}
   .nav .links{display:none;}
   .menubtn{display:block; min-height:44px; min-width:48px; text-align:right;}
@@ -666,21 +906,22 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="clv" viewBox="0 0 40 40"><g fill="currentColor"><path d="M20,20 C16,14 8,13 8,8 C8,4.5 13,3.5 16,6 C18,7.5 19.5,9 20,10.5 C20.5,9 22,7.5 24,6 C27,3.5 32,4.5 32,8 C32,13 24,14 20,20 Z"/><path transform="rotate(90 20 20)" d="M20,20 C16,14 8,13 8,8 C8,4.5 13,3.5 16,6 C18,7.5 19.5,9 20,10.5 C20.5,9 22,7.5 24,6 C27,3.5 32,4.5 32,8 C32,13 24,14 20,20 Z"/><path transform="rotate(180 20 20)" d="M20,20 C16,14 8,13 8,8 C8,4.5 13,3.5 16,6 C18,7.5 19.5,9 20,10.5 C20.5,9 22,7.5 24,6 C27,3.5 32,4.5 32,8 C32,13 24,14 20,20 Z"/><path transform="rotate(270 20 20)" d="M20,20 C16,14 8,13 8,8 C8,4.5 13,3.5 16,6 C18,7.5 19.5,9 20,10.5 C20.5,9 22,7.5 24,6 C27,3.5 32,4.5 32,8 C32,13 24,14 20,20 Z"/></g></symbol></svg>
 
 
-<nav class="nav" id="nav"><div class="wrap in">
+<nav class="nav" id="nav"><i class="pgl" aria-hidden="true"></i><div class="wrap in">
   <a class="logo" href="#top">maydly<svg viewBox="0 0 40 40" aria-hidden="true"><use href="#clv"/></svg></a>
   <div class="links" id="navlinks">
-    <a href="#story">Story</a>
-    <a href="#work">Work</a>
-    <a href="#process">Process</a>
-    <a href="../preview.html">Shoot Preview</a>
-    <a href="#signature">Word Journey</a>
-    <a href="#menu">Sessions</a>
-    <a href="#consult">Consultation</a>
-    <a href="#faq">FAQ</a>
-    <a href="#brand">Brands · Collaborations</a>
-    <a class="bk" href="#consult">Get in touch</a>
-  </div>
-  <div class="lang" role="group" aria-label="Language"><a href="../" hreflang="ko" lang="ko" aria-label="한국어">한</a><i aria-hidden="true">·</i><a href="../en/" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a><i aria-hidden="true">·</i><a href="../ja/" hreflang="ja" lang="ja" aria-label="日本語">日</a></div>
+<a href="#work">Work</a>
+<a href="#story">Story</a>
+<a href="#signature">Word Journey</a>
+<a href="#process">Process</a>
+<a href="../preview.html">Shoot Preview</a>
+<a href="#menu">Sessions</a>
+<a href="#consult">Consultation</a>
+<a href="#faq">FAQ</a>
+<a href="#brand">Brand Inquiries</a>
+<a class="bk" href="#apply">Get in touch</a>
+    <div class="lgm"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3z"/></svg><a href="../" hreflang="ko" lang="ko" data-lg="ko">한국어</a><i aria-hidden="true">·</i><a href="../ja/" hreflang="ja" lang="ja" data-lg="ja">日本語</a></div>
+</div>
+  <div class="lang" role="group" aria-label="Language"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3z"/></svg><a href="../" hreflang="ko" lang="ko" data-lg="ko">한국어</a><i aria-hidden="true">·</i><a href="../ja/" hreflang="ja" lang="ja" data-lg="ja">日本語</a></div>
   <button class="menubtn" id="menubtn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
 </div></nav>
 
@@ -706,130 +947,73 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
   </div>
 </header>
 
-<section class="sec" id="name">
-  <svg class="fc" viewBox="0 0 40 40" aria-hidden="true"><use href="#clv"/></svg>
-  <div class="wrap lay">
-    <div class="head">
-      <h2 class="t2">The name maydly</h2>
-      <p class="lead"><span class="lat3">mad about you</span> — “completely taken with you”</p>
+<section class="sec" id="work"><div class="wrap">
+<div class="head"><h2 class="t1">Work</h2><p class="two"><a class="lnk go" href="../gallery.html#studio">Studio</a><sup data-count="studio">0</sup><a class="lnk go" href="../gallery.html#outdoor">Outdoor · Travel</a><sup data-count="outdoor">0</sup></p></div>
+<div class="wall" id="wall"><figure class="p1" data-wall="lookbook"><a class="sw rv"></a><figcaption><a class="kd" href="../gallery.html#studio&kind=lookbook">Lookbook · Styling<sup data-count="k:lookbook"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="l1" data-wall="daytrip"><a class="sw rv"></a><figcaption><a class="kd" href="../gallery.html#outdoor&kind=daytrip">Outings &amp; travel photography<sup data-count="k:daytrip"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="p2" data-wall="mood"><a class="sw rv"></a><figcaption><a class="kd" href="../gallery.html#studio&kind=mood">Atmospheric editorials<sup data-count="k:mood"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="p3" data-wall="now"><a class="sw rv"></a><figcaption><a class="kd" href="../gallery.html#studio&kind=now">Me, now<sup data-count="k:now"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="p4" data-wall="scene"><a class="sw rv"></a><figcaption><a class="kd" href="../gallery.html#studio&kind=scene">Staged scenes<sup data-count="k:scene"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="l2" data-wall="together"><a class="sw rv"></a><figcaption><a class="kd" href="../gallery.html#outdoor&kind=together">Friendship · Milestones<sup data-count="k:together"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="p5" data-wall="location"><a class="sw rv"></a><figcaption><a class="kd" href="../gallery.html#outdoor&kind=location">Outdoor editorials<sup data-count="k:location"></sup></a><span class="cap" data-ti></span></figcaption></figure></div>
+<div class="end">
+      <a class="lnk go" href="../gallery.html">See all work</a>
+      <a class="lnk go" href="#brand"><span>Curious about brand shoots? <span class="nw">See Brand Inquiries</span></span></a>
     </div>
-    <div class="body">
-      <p>When you care about someone,<br>you start to notice more.<br>The expressions you make without thinking,<br>your small habits,<br>and an air that belongs only to you.</p>
-      <p class="gap">“<i>may</i>,” taken from “<i>mad about you</i>,”<br>and “<i>medley</i>,” which came to mind<br>while humming a song.</p>
-      <p>Just as one song flows into the next<br>to become a medley,<br>photos build up one by one<br>and connect who you were yesterday<br>with who you are today.</p>
-      <p>So that whenever you look back,<br>the feeling of that day comes back to you.</p>
-    </div>
-    <div class="mark">
-      <div>
-        <p class="born">And so the name was born:</p>
-        <p class="nm">maydly</p>
-      </div>
-      <p class="q t2">Today, too — <span class="plum">completely taken with you.</span></p>
-    </div>
-  </div>
-</section>
+</div></section>
 
-<section class="sec" id="story" style="padding-top:clamp(16px,2vw,32px)">
-  <div class="wrap">
-    <figure class="fig">
+<section class="sec" id="story"><div class="wrap">
+<div class="na"><div class="fg"><figure class="fig">
       <a class="sw wipe" data-sw="DYKJFgRmMm7" data-seq="1,3,5,6" data-mode="auto" data-int="5600"></a>
       <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="stp" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text font-family="'Bodoni Moda',Didot,Georgia,serif" font-style="italic" font-size="12.5" fill="currentColor"><textPath href="#stp" textLength="284" lengthAdjust="spacing">mad about you · may · medley · maydly ·</textPath></text><circle cx="60" cy="60" r="3" fill="currentColor"/></svg>
       <figcaption class="cap" data-capfor="DYKJFgRmMm7"></figcaption>
-    </figure>
-    <div class="top">
-      <p class="t2">Because today’s you<br>exists only today.</p>
-      <div class="body">
+    </figure></div><div class="tx"><h2 class="t2">The name maydly</h2><p class="lead"><span class="lat3">mad about you</span> — “completely taken with you”</p><p>When you care about someone,<br>you start to notice more.<br>The expressions you make without thinking,<br>your small habits,<br>and an air that belongs only to you.</p><details><summary>Read more about the name</summary><p class="gap">“<i>may</i>,” taken from “<i>mad about you</i>,”<br>and “<i>medley</i>,” which came to mind<br>while humming a song.</p><p>Just as one song flows into the next<br>to become a medley,<br>photos build up one by one<br>and connect who you were yesterday<br>with who you are today.</p><p>So that whenever you look back,<br>the feeling of that day comes back to you.</p></details></div></div>
+<div class="to"><p class="big">Because today’s you<br>exists only today.</p><div class="body">
         <p>What you love, the colors that catch your eye,<br>the way you want to be remembered in photos — they all shift a little over time.</p>
         <p>We can capture the familiar you, at ease —<br>or try a new look you’ve always imagined.</p>
         <p>Rather than fitting you into a set look,<br>I want to create scenes together<br>that suit who you are now.</p>
-      </div>
-    </div>
-    <div class="bel">
+      </div></div>
+<div class="bel">
       <div><span class="num">01</span><h3>Discover</h3><p>Together, we find the mood that’s yours alone in the expressions and movements you usually overlook.</p></div>
       <div><span class="num">02</span><h3>Sketch together</h3><p>We set the direction of the shoot together, from the images, styles and colors you love.</p></div>
       <div><span class="num">03</span><h3>Guide</h3><p>It’s okay to feel awkward in front of the camera. We’ll work out poses and movements one at a time.</p></div>
       <div><span class="num">04</span><h3>Keep</h3><p>So that whenever you look back, you’ll remember who you were that day.</p></div>
     </div>
-    <div class="duo">
+<div class="cl"><p class="q t2">Today, too — <span class="plum">completely taken with you.</span></p><div class="duo">
       <p class="m0" style="margin:0"><span class="r">photographer</span>MyoungJin</p>
       <p class="m0" style="margin:0"><span class="r">designer</span>Subin</p>
-    </div>
-  </div>
-</section>
+    </div></div>
+</div></section>
 
-<section class="sec" id="work" style="padding-top:clamp(40px,5vw,72px)">
-  <div class="wrap">
-    <div class="head">
-      <h2 class="t1">Work</h2>
-      <div class="fl">
-        <div class="row" role="group" aria-label="Studio work">
-          <span><a class="lnk go" href="../gallery.html#studio"><b>Studio</b></a><sup data-count="studio">0</sup></span>
-          <span><a class="lnk go" href="../gallery.html#studio&kind=scene">Staged scenes</a><sup data-count="k:scene">0</sup></span>
-          <span><a class="lnk go" href="../gallery.html#studio&kind=mood">Atmospheric editorials</a><sup data-count="k:mood">0</sup></span>
-          <span><a class="lnk go" href="../gallery.html#studio&kind=now">Me, now</a><sup data-count="k:now">0</sup></span>
-          <span><a class="lnk go" href="../gallery.html#studio&kind=lookbook">Lookbook · Styling</a><sup data-count="k:lookbook">0</sup></span>
-        </div>
-        <div class="row" role="group" aria-label="Outdoor · Travel work">
-          <span><a class="lnk go" href="../gallery.html#outdoor"><b>Outdoor · Travel</b></a><sup data-count="outdoor">0</sup></span>
-          <span><a class="lnk go" href="../gallery.html#outdoor&kind=together">Friendship · Milestones</a><sup data-count="k:together">0</sup></span>
-          <span><a class="lnk go" href="../gallery.html#outdoor&kind=location">Outdoor editorials</a><sup data-count="k:location">0</sup></span>
-          <span><a class="lnk go" href="../gallery.html#outdoor&kind=daytrip">Outings &amp; travel photography</a><sup data-count="k:daytrip">0</sup></span>
-        </div>
-      </div>
-    </div>
-    <div id="workfeed"></div>
-    <div class="end">
-      <a class="lnk go" href="../gallery.html">See all work</a>
-      <a class="lnk go" href="#brand"><span>Curious about brand shoots or collaborations? <span class="nw">Brand &amp; collaboration info</span></span></a>
-    </div>
-  </div>
-</section>
+<section class="sec" id="signature"><div class="wrap lay">
+<div class="hd"><span class="tag cap"><i>maydly</i> Signature · Word Journey</span><h2 class="t2">Not sure how you want<br>to be photographed? <span class="nb">Start with five words.</span></h2><p class="sub">Before the shoot, you pick words you like and discover the mood you’re drawn to. By the end of the journey, “today’s you” comes together in five words — and from those, I’ll plan the light and the expressions for your shoot.</p></div>
+<figure class="wp"><a class="ph" id="wpic" href="../gallery.html"><img class="on" src="../site_assets/ig/g/x17855944155477596_02.jpg" alt="" loading="lazy" decoding="async"></a><figcaption class="cap" aria-live="polite" id="wcap">tender</figcaption></figure>
+<div class="wd"><p class="cap hint">Tap a word you’re drawn to</p><div class="ws" id="words"><button type="button" aria-pressed="true" data-k="0">tender</button><button type="button" aria-pressed="false" data-k="1">unadorned</button><button type="button" aria-pressed="false" data-k="2">quietly lingering</button><button type="button" aria-pressed="false" data-k="3">fine-textured</button><button type="button" aria-pressed="false" data-k="4">delicate</button><button type="button" aria-pressed="false" data-k="5">understated</button><button type="button" aria-pressed="false" data-k="6">warm and soft</button><button type="button" aria-pressed="false" data-k="7">self-assured</button><button type="button" aria-pressed="false" data-k="8">playful</button><button type="button" aria-pressed="false" data-k="9">just blooming</button><button type="button" aria-pressed="false" data-k="10">softly spreading</button><button type="button" aria-pressed="false" data-k="11">bright-eyed</button></div>
+<ol>
+      <li><span class="n">Words you’re drawn to</span><span class="cap">Pick 5 of 20</span></li>
+      <li><span class="n">What to leave out</span><span class="cap">Drop 5 of 10</span></li>
+      <li><span class="n">The other side</span><span class="cap">Look at five words</span></li>
+      <li><span class="n">Today’s you</span><span class="cap">Summed up in five words</span></li>
+    </ol><div class="go-row">
+      <a class="btn" href="https://maydly.github.io/maydly-hub/word-journey/" target="_blank" rel="noopener">Start the Word Journey</a>
+      <span class="cap"><span class="nw">2–3 minutes</span> is all it takes · There are no wrong answers</span>
+    </div></div>
+</div><script>window.MAYDLY_WORDS=[{"c": "x17855944155477596", "n": 2, "s": "ig/g/x17855944155477596_02.jpg"}, {"c": "DYMOzpZGDX3", "n": 2, "s": "ig/g/DYMOzpZGDX3_02.jpg"}, {"c": "x17970277979991820", "n": 1, "s": "ig/g/x17970277979991820_01.jpg"}, {"c": "x17871945993406126", "n": 2, "s": "ig/g/x17871945993406126_02.jpg"}, {"c": "x18010420726978787", "n": 2, "s": "ig/g/x18010420726978787_02.jpg"}, {"c": "x18068542456480010", "n": 1, "s": "ig/g/x18068542456480010_01.jpg"}, {"c": "x18087048604989318", "n": 1, "s": "ig/g/x18087048604989318_01.jpg"}, {"c": "x18129025873469915", "n": 1, "s": "ig/g/x18129025873469915_01.jpg"}, {"c": "x17922451233215620", "n": 1, "s": "ig/g/x17922451233215620_01.jpg"}, {"c": "DebbbMKGIuB", "n": 2, "s": "ig/g/DebbbMKGIuB_02.jpg"}, {"c": "x17967900323959747", "n": 1, "s": "ig/g/x17967900323959747_01.jpg"}, {"c": "x17859314706509397", "n": 1, "s": "ig/g/x17859314706509397_01.jpg"}];</script></section>
 
-<section class="sec forwho" style="padding-top:clamp(48px,6vw,96px)">
-  <div class="wrap lay">
-    <figure>
-      <a class="sw wipe" data-sw="DaDYq25GJBr" data-seq="3,4,1" data-mode="hover" data-touch="auto"></a>
-      <figcaption class="cap" data-titlefor="DaDYq25GJBr"></figcaption>
-    </figure>
-    <div>
-      <div class="hd">
+<section class="sec who2"><div class="wrap"><div class="hd">
         <h2 class="t2">Who it’s for</h2>
         <p class="sub">These shoots aren’t reserved for a special few. Wanting to remember who you are now is reason enough.</p>
-      </div>
-      <ol class="who">
-        <li><span class="num">i</span><span>If you feel awkward in front of the camera and hesitate because it’s your first shoot</span></li>
-        <li><span class="num">ii</span><span>If you’d like to try a mood and style different from your everyday self</span></li>
-        <li><span class="num">iii</span><span>If you want to treasure time on your own, or moments with friends or a partner</span></li>
-        <li><span class="num">iv</span><span>“I’m me — and I love that.” If you believe being yourself is the most beautiful thing</span></li>
-      </ol>
-    </div>
-  </div>
-</section>
+      </div><ol><li><span>If you feel awkward in front of the camera and hesitate because it’s your first shoot</span><a class="pic rv" data-code="x17918327012992691" data-n="1" data-small></a></li><li><span>If you’d like to try a mood and style different from your everyday self</span><a class="pic rv" data-code="De6aP2jGP1f" data-n="4" data-small></a></li><li><span>If you want to treasure time on your own, or moments with friends or a partner</span><a class="pic rv" data-code="DYzVrxamA9h" data-n="2" data-small></a></li><li><span>“I’m me — and I love that.” If you believe being yourself is the most beautiful thing</span><a class="pic rv" data-code="x18068737228388802" data-n="2" data-small></a></li></ol></div></section>
 
-<section class="sec" id="process" style="padding-top:0">
-  <div class="wrap">
-    <div class="hd">
+<section class="sec" id="process"><div class="wrap"><div class="pl"><div class="lf"><div class="cs rv" data-cs="DasN6JaGD8k" data-seq="2,3,4,5,6,8" data-pick="3"></div></div><div class="rt"><div class="hd">
       <h2 class="t2">How we work together</h2>
       <p class="sub">A shoot isn’t only the moment the shutter clicks. From our first conversation to your final photos, we shape it together in five steps.</p>
-    </div>
-    <ol class="tl">
+    </div><ol class="st5">
       <li><span class="num">01</span><i class="tk"></i><h3>First chat · Consultation</h3><p>We talk freely about the feeling and mood you’d like to capture.</p></li>
       <li><span class="num">02</span><i class="tk"></i><h3>Setting the direction</h3><p>Before the shoot, we prepare together by going over the mood board, outfits and references.</p></li>
       <li><span class="num">03</span><i class="tk"></i><h3>The shoot</h3><p>We build the mood and movement together as we shoot.</p></li>
       <li><span class="num">04</span><i class="tk"></i><h3>Choosing together</h3><p>Together with the photographer, you pick the shots that feel most like you.</p></li>
       <li><span class="num">05</span><i class="tk"></i><h3>Retouching · Delivery</h3><p>After natural retouching, your photos are delivered <span class="nw">within one month</span> of the shoot.</p></li>
-    </ol>
-    <div class="sel">
-      <div class="cs rv" data-cs="DasN6JaGD8k" data-seq="2,3,4,5,6,8" data-pick="3"></div>
-      <div>
-        <h3 class="t3" id="flow">How the first conversation goes</h3>
+    </ol></div></div>
+<div class="fl2"><h3 class="t3" id="flow">How the first conversation goes</h3>
         <div class="xg">
           <div><span class="k cap">What to send</span><p>A few lines are enough. Send the kind of shoot, who it’s with and where, and the mood and timing you have in mind via our KakaoTalk Channel. <a class="lnk" href="#apply">Fill in the form</a></p></div>
           <div><span class="k cap">Then it’s my turn</span><p>From what you send, I’ll first picture what the shoot could be. Once it takes shape, I’ll let you know in advance the price and the length of the shoot, along with what’s included. You can decide whether to book after seeing that.</p></div>
-        </div>
-      </div>
-    </div>
-    <a class="pv" href="../preview.html">
+        </div></div><a class="pv" href="../preview.html">
       <span class="st" aria-hidden="true">
         <span class="p rv" data-code="DaHi_5cGDZc" data-n="5" data-small data-alt=""></span>
         <span class="p rv" data-code="DZ9450umC1-" data-n="2" data-small data-alt=""></span>
@@ -840,63 +1024,31 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
         <span class="q2">Shoot Preview</span>
         <span class="q3 cap"><span class="nw">From first chat to delivery day ·</span> <span class="nw">Real shoot stories ·</span> <span class="nw">Studio and outdoor scenes</span></span>
       </span>
-    </a>
-  </div>
-</section>
+    </a></div></section>
 
-<section class="sec band" id="signature">
-  <div class="wrap">
-    <div class="hd">
-      <span class="tag cap"><i>maydly</i> Signature · Word Journey</span>
-      <h2 class="t2">Not sure how you want<br>to be photographed? <span class="nb">Start with five words.</span></h2>
-      <p class="sub">Before the shoot, you pick words you like and discover the mood you’re drawn to. By the end of the journey, “today’s you” comes together in five words — and from those, I’ll plan the light and the expressions for your shoot.</p>
-    </div>
-    <ol>
-      <li><span class="n">Words you’re drawn to</span><span class="cap">Pick 5 of 20</span></li>
-      <li><span class="n">What to leave out</span><span class="cap">Drop 5 of 10</span></li>
-      <li><span class="n">The other side</span><span class="cap">Look at five words</span></li>
-      <li><span class="n">Today’s you</span><span class="cap">Summed up in five words</span></li>
-    </ol>
-    <div class="go-row">
-      <a class="btn" href="https://maydly.github.io/maydly-hub/word-journey/" target="_blank" rel="noopener">Start the Word Journey</a>
-      <span class="cap"><span class="nw">2–3 minutes</span> is all it takes · There are no wrong answers</span>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="menu">
-  <div class="wrap">
-    <div class="mtop">
-      <div class="hd">
-        <h2 class="cap mk">A shoot for you</h2>
-        <p class="t3 msub">Keep who you are now, in scenes that suit you.</p>
-        <p class="kinds"><span class="k">Profile photos<span class="sl" aria-hidden="true">/</span></span> <span class="k">Graduation<span class="sl" aria-hidden="true">/</span></span> <span class="k">Album cover<span class="sl" aria-hidden="true">/</span></span> <span class="k">Concept shoot<span class="sl" aria-hidden="true">/</span></span> <span class="k">Portrait</span></p>
-      </div>
-      <p class="kn">Feel free to ask about other kinds of shoots too. I’ve done shoots like a day spent with an old friend, or a slow afternoon walk around the neighborhood.</p>
-    </div>
-    <div class="pair">
-      <figure class="a"><a class="sw rv" data-sw="DbS3kN3mMBu" data-seq="1,4,8" data-mode="hover"></a><figcaption class="cap" data-titlefor="DbS3kN3mMBu"></figcaption></figure>
-      <figure class="b"><a class="sw rv" data-sw="DQ8zeaoEQMe" data-seq="2,6,9,12,17" data-mode="auto" data-int="5200"></a><figcaption class="cap" data-titlefor="DQ8zeaoEQMe"></figcaption></figure>
-    </div>
-
-    <h3 class="sh t3" id="fit">How we tailor it</h3>
-    <div class="mt">
-      <div class="row"><div class="h"><h3>Who with</h3></div><ul><li>Just you</li><li>Two — couple · friends</li><li>A group</li></ul></div>
-      <div class="row"><div class="h"><h3>Where</h3></div><ul><li>Studio — usually a studio with a seamless curved backdrop (cyclorama) in <span class="nw">Dunchon-dong</span>, Seoul<span class="mcs">Depending on the concept, I sometimes rent a different studio</span></li><li>Outdoors — we choose the location together during the consultation<span class="mcs">I’ve shot on tree-lined streets, in old neighborhood alleys, and on benches outside shops. <a class="lnk" href="../gallery.html#outdoor">See outdoor work</a></span></li><li>Abroad — travel dates and costs are arranged separately</li></ul></div>
-      <div class="row"><div class="h"><h3>What mood</h3></div><ul><li>You can share mood boards or references you like,</li><li>or build it around one element — an outfit, a prop or a color</li><li>If you’re not sure, we’ll find it together with the Word Journey</li><li>If you’d like to hold flowers, we’ll choose them together</li></ul></div>
-      <div class="row"><div class="h"><h3>Add-ons</h3></div><div><ul><li>Unretouched files of all selected shots (not RAW)</li><li>Color correction for all selected shots</li><li>Extra detailed retouching</li></ul><p class="mcsub">Available on request</p><ul><li>Vintage digital camera · Polaroid shots</li><li>Behind-the-scenes (BTS) video from the shoot</li></ul><p class="mcnote">The <span class="mysign">maydly</span> logo is included in the photos, as a mark of the time we spent together.</p></div></div>
-    </div>
-    <p class="mout">Hair, makeup and original RAW files are not included. For makeup, I recommend a matte skin finish.</p>
-    <p class="see"><a class="lnk go" href="../preview.html#pv-range"><span>Wondering what’s possible? <span class="nw">See real scenes in the Shoot Preview</span></span></a></p>
-
-    <h3 class="sh t3" id="apply">Personal shoot consultation request</h3>
+<section class="sec" id="menu"><div class="wrap"><div class="kh"><h2 class="cap mk">A shoot for you</h2><p class="kt">Keep who you are now, in scenes that suit you.</p></div>
+<div class="ix"><div><p class="cap">Portraits &amp; editorials</p><p class="nm"><a href="#k-mag">Magazine editorial</a><a href="#k-con">Concept shoot</a><a href="#k-pro">Profile photos</a><a href="#k-alb">Album cover</a></p></div><div><p class="cap">On location</p><p class="nm"><a href="#k-out">Outdoor shoot</a><a href="#k-trip">Travel photography</a></p></div><div><p class="cap">Together, special days</p><p class="nm"><a href="#k-fr">Friendship</a><a href="#k-cp">Couples</a><a href="#k-wd">Wedding photography</a><a href="#k-gr">Graduation</a></p></div></div>
+<h3 class="gpn">Portraits &amp; editorials</h3>
+<div class="mg" id="k-mag"><a class="pic rv b" data-code="Dge0EphmGDT" data-n="1"></a><div class="mr"><div class="tx"><h4>Magazine editorial</h4><p>Outfits, poses and expressions flow together like a magazine feature. One person across many frames, from close-up to full length.</p><a class="lnk go" href="../gallery.html#studio&kind=mood">See similar work</a></div><div class="m2"><a class="pic rv " data-code="Dge0EphmGDT" data-n="3"></a><a class="pic rv " data-code="Dge0EphmGDT" data-n="6"></a></div></div></div>
+<div class="kd3" id="k-con"><div class="tx"><h4>Concept shoot</h4><p>What you’re doing, where you are, who you’re playing. I create a scene and photograph it.</p><a class="lnk go" href="../gallery.html#studio&kind=scene">See similar work</a></div><div class="sq4"><a class="pic rv " data-code="DaAbT3HGGEJ" data-n="1"></a><a class="pic rv " data-code="DaAbT3HGGEJ" data-n="3"></a><a class="pic rv " data-code="DaAbT3HGGEJ" data-n="4"></a><a class="pic rv " data-code="DaAbT3HGGEJ" data-n="6"></a></div></div>
+<div class="pa"><div id="k-pro"><div class="tx"><h4>Profile photos</h4><p>Instead of a standard profile photo, your face, your expressions and clothes you love show who you are now.</p><a class="lnk go" href="../gallery.html#studio&kind=now">See similar work</a></div><div class="fa"><a class="pic rv " data-code="x18050544941555398" data-n="1"></a><a class="pic rv " data-code="x18022253708752396" data-n="2"></a><a class="pic rv " data-code="x18068542456480010" data-n="1"></a><a class="pic rv " data-code="x18039674243475727" data-n="7"></a></div></div>
+<div id="k-alb"><div class="tx"><h4>Album cover</h4><p>The mood of a song in a single square. Play me the track first, and I’ll find the colors and scene from there.</p><a class="lnk go" href="../gallery.html#studio&kind=scene">See similar work</a></div><div class="sq"><a class="pic rv b" data-code="DZ9450umC1-" data-n="1"></a><a class="pic rv " data-code="x18003523955296826" data-n="2"></a><a class="pic rv " data-code="x18095698486435708" data-n="2"></a></div></div></div>
+<h3 class="gpn">On location</h3>
+<div class="sn"><div id="k-out"><div class="tx"><h4>Outdoor shoot</h4><p>Alleys, bus stops, the sea, sunset. Places outside become the stage.</p><a class="lnk go" href="../gallery.html#outdoor&kind=location">See similar work</a></div><div class="o3"><a class="pic rv " data-code="x18035228783274098" data-n="2"></a><a class="pic rv " data-code="x18003557363701963" data-n="2"></a><a class="pic rv " data-code="x17896933940759051" data-n="4"></a></div></div>
+<div id="k-trip"><div class="tx"><h4>Travel photography</h4><p>From a neighborhood walk to a trip away, I follow your day and photograph it.</p><a class="lnk go" href="../gallery.html#outdoor&kind=daytrip">See similar work</a></div><a class="pic rv " data-code="DYzVrxamA9h" data-n="1"></a></div></div>
+<h3 class="gpn">Together, and on special days</h3>
+<div class="t4"><div class="tg" id="k-fr"><a class="pic rv " data-code="DeJgwL9GBaQ" data-n="8"></a><h4>Friendship</h4><p>Laughing, running, taking pictures. A day spent with a friend.</p></div><div class="tg" id="k-cp"><a class="pic rv cp" href="../gallery.html#outdoor&kind=together" data-code="x180163132275628984" data-n="1"></a><h4>Couples</h4><p>The two of you, together now, just as you are.</p></div><div class="tg wd" id="k-wd"><h4>Wedding photography</h4><p>Photographs of the special day you marry.</p><a class="lnk" href="#apply">Get in touch</a></div><div class="tg" id="k-gr"><a class="pic rv " data-code="x18012787352326911" data-n="1"></a><h4>Graduation</h4><p>A day in your graduation gown.</p></div></div>
+<p class="kn">Feel free to ask about other kinds of shoots too. I’ve done shoots like a day spent with an old friend, or a slow afternoon walk around the neighborhood.</p>
+<h3 class="sh t3" id="fit">How we tailor it</h3><div class="gd" id="guide"><button type="button" class="gb" id="gb0" aria-controls="gp0" aria-expanded="true">Who with</button><div class="gp" id="gp0"><a class="pic" data-code="x18058934158573089" data-n="2"></a><div><ul><li>Just you</li><li>Two — couple · friends</li><li>A group</li></ul></div></div><button type="button" class="gb" id="gb1" aria-controls="gp1" aria-expanded="false">Where</button><div class="gp" id="gp1" hidden><a class="pic" data-code="x18113064184462618" data-n="1"></a><div><ul><li>Studio — usually a studio with a seamless curved backdrop (cyclorama) in <span class="nw">Dunchon-dong</span>, Seoul<span class="mcs">Depending on the concept, I sometimes rent a different studio</span></li><li>Outdoors — we choose the location together during the consultation<span class="mcs">I’ve shot on tree-lined streets, in old neighborhood alleys, and on benches outside shops. <a class="lnk" href="../gallery.html#outdoor">See outdoor work</a></span></li><li>Abroad — travel dates and costs are arranged separately</li></ul></div></div><button type="button" class="gb" id="gb2" aria-controls="gp2" aria-expanded="false">What mood</button><div class="gp" id="gp2" hidden><a class="pic" data-code="x18044390587767453" data-n="2"></a><div><ul><li>You can share mood boards or references you like,</li><li>or build it around one element — an outfit, a prop or a color</li><li>If you’re not sure, we’ll find it together with the Word Journey</li><li>If you’d like to hold flowers, we’ll choose them together</li></ul></div></div><button type="button" class="gb" id="gb3" aria-controls="gp3" aria-expanded="false">Add-ons</button><div class="gp" id="gp3" hidden><a class="pic" data-code="DeeAPpwGHnt" data-n="2"></a><div><div><ul><li>Unretouched files of all selected shots (not RAW)</li><li>Color correction for all selected shots</li><li>Extra detailed retouching</li></ul><p class="mcsub">Available on request</p><ul><li>Vintage digital camera · Polaroid shots</li><li>Behind-the-scenes (BTS) video from the shoot</li></ul><p class="mcnote">The <span class="mysign">maydly</span> logo is included in the photos, as a mark of the time we spent together.</p></div></div></div></div>
+<p class="mout">Hair, makeup and original RAW files are not included. For makeup, I recommend a matte skin finish.</p><p class="see"><a class="lnk go" href="../preview.html#pv-range"><span>Wondering what’s possible? <span class="nw">See real scenes in the Shoot Preview</span></span></a></p>
+<h3 class="sh t3" id="apply">Personal shoot consultation request</h3>
     <div class="apply">
       <div class="intro">
         <p>Just fill in a few things. In the mood field, small details are fine — like an outfit you’d like to wear or a prop to hold. Tap “Copy and open KakaoTalk” and your answers will be copied and our KakaoTalk Channel will open. Paste them into the chat and send. Packages and pricing are explained during the consultation.</p>
         <div class="areply"><p>I’ll get back to you after reading what you’ve sent. If you only send a greeting without the details, it’s hard for me to reply.</p><p>I’m the type who can’t leave an unread notification alone, so I reply as quickly as I can. During shoots, though, it’s hard to check my phone, so it may take a little longer.</p></div>
       </div>
       <form class="aform" id="aform" onsubmit="return false">
-        <div class="af" data-for="p"><label for="a-kind">Type of shoot</label><input id="a-kind" name="kind" placeholder="Profile · graduation · album cover · concept shoot, etc."></div>
+        <div class="af" data-for="p"><label for="a-kind">Type of shoot</label><input id="a-kind" name="kind" placeholder="Magazine editorial · outdoor shoot · couples, etc."></div>
         <div class="af" data-for="p"><label for="a-who">Name · Instagram handle</label><input id="a-who" name="who" placeholder="e.g. May Kim · @yourhandle" autocapitalize="off" autocorrect="off" spellcheck="false"></div>
         <div class="af" data-for="p"><label for="a-with">Who with</label><input id="a-with" name="with" placeholder="Just you · two (couple · friends) · group"></div>
         <div class="af" data-for="p"><label for="a-where">Where</label><input id="a-where" name="where" placeholder="Studio · outdoors · abroad"></div>
@@ -908,37 +1060,19 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
         <textarea class="aout" readonly hidden></textarea>
       </form>
     </div>
-  </div>
-</section>
+  </div></section>
 
-<section class="sec" id="consult">
-  <svg class="fc" viewBox="0 0 40 40" aria-hidden="true"><use href="#clv"/></svg>
-  <div class="wrap">
-    <div class="cc">
-      <h2 class="t2">I see the person first,<br>and picture the shoot after.</h2>
-      <p class="sub">It’s fine if you’re not yet sure what photos you want.</p>
-      <div class="body">
+<section class="sec" id="consult"><div class="wrap lay"><figure class="solo">
+        <a class="sw wipe" data-sw="DebbbMKGIuB" data-seq="2,4" data-mode="hover" data-touch="auto"></a>
+        <figcaption class="cap" data-titlefor="DebbbMKGIuB"></figcaption>
+      </figure><div class="cc"><h2 class="t2">I see the person first,<br>and picture the shoot after.</h2><p class="sub">It’s fine if you’re not yet sure what photos you want.</p><div class="body">
         <p>We can start with small things — a color or outfit you like, or how you’ve been feeling lately.</p>
         <p>Every shoot is different&nbsp;— in the look you want and the preparation it needs&nbsp;— so after we talk, we plan the <b>concept and location</b> together. I’ll then work out a matching <b>session length and set of deliverables</b> for you.</p>
         <p>Based on that, I’ll also explain the cost in detail in advance.</p>
-      </div>
-    </div>
-    <div class="cw">
-      <figure class="solo">
-        <a class="sw wipe" data-sw="DebbbMKGIuB" data-seq="2,4" data-mode="hover" data-touch="auto"></a>
-        <figcaption class="cap" data-titlefor="DebbbMKGIuB"></figcaption>
-      </figure>
-      <div class="cq">
-        <p class="cp t2"><span class="nb">What kind of photos</span> <span class="nb">are you hoping for?</span><br><span class="plum">Tell me about it first.</span></p>
-        <div class="act">
+      </div><div class="cq"><p class="cp t2"><span class="nb">What kind of photos</span> <span class="nb">are you hoping for?</span><br><span class="plum">Tell me about it first.</span></p><div class="act">
           <a class="btn" href="#apply">Request a consultation</a>
           <a class="lnk go" href="https://maydly.github.io/maydly-hub/word-journey/" target="_blank" rel="noopener">Try the Word Journey first</a>
-        </div>
-        <p class="cnote cap">The five words you choose on the Word Journey become the starting point of our consultation.<br>For example, if you end up with “warm · unpretentious · softly still,” I’ll start by picturing scenes where you can simply breathe easy, rather than forcing a smile.</p>
-      </div>
-    </div>
-  </div>
-</section>
+        </div><p class="cnote cap">The five words you choose on the Word Journey become the starting point of our consultation.<br>For example, if you end up with “warm · unpretentious · softly still,” I’ll start by picturing scenes where you can simply breathe easy, rather than forcing a smile.</p></div></div></div></section>
 
 <section class="sec" id="faq" style="padding-top:0">
   <div class="wrap lay">
@@ -948,7 +1082,7 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">01</span><span>Is it okay if this is my first shoot?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>Of course. In fact, the less experience you have, the more often the best photos come from an honest, unposed mood. I’ve also prepared the Word Journey for first-timers. Even that awkward feeling in front of the camera is, in truth, the most “you” part of you.</p></div></div>
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">02</span><span>How does a shoot actually go?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>I’ve gathered the whole flow&nbsp;— from your first inquiry to the day you receive your photos&nbsp;— along with real shoot scenes in the <span class="nw">“Shoot Preview.”</span> You can also see what kinds of scenes are possible. <a class="lnk" href="../preview.html">Go to Shoot Preview</a></p></div></div>
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">03</span><span>How much does a shoot cost, and how long does it take?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>Once we’ve decided in the consultation what the shoot will be, I’ll tell you the price and session length. Every shoot is different in character and in the work it takes, so I don’t keep a fixed price list. When I give you the price, I’ll also tell you what’s included.</p></div></div>
-      <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">04</span><span>Do you do free shoots or unpaid trade (TFP) shoots?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>I don’t do free one-on-one shoots or unpaid trade shoots with people I’m meeting for the first time. After repeated no-shows and broken promises, I set this rule to protect the time and space I prepare. That said, I stay open to shoots that try something new, as long as the schedule and preparation work out. Please send those ideas, or any <span class="nw">brand and collaboration</span> proposals, through <span class="nw">“Brand &amp; Collaboration Inquiry.”</span></p></div></div>
+      <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">04</span><span>Do you do free shoots or unpaid trade (TFP) shoots?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>I don’t do free one-on-one shoots or unpaid trade shoots with people I’m meeting for the first time. After repeated no-shows and broken promises, I set this rule to protect the time and space I prepare. That said, I stay open to shoots that try something new, as long as the schedule and preparation work out. Please send those ideas through “Personal shoot consultation request,” and brand proposals through <span class="nw">“Brand Inquiries.”</span></p></div></div>
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">05</span><span>Where is the studio?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>I regularly rent a studio with a seamless curved backdrop (cyclorama) in <b><span class="nw">Dunchon-dong</span></b>, Seoul, as my base. Shooting regularly in the same space keeps my photos consistent and polished. Depending on the concept, I sometimes rent a different studio.</p></div></div>
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">06</span><span>What about retouching?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>I retouch skin, body contours, face shape, shoulder line and so on, in a natural way. I avoid over-editing to the point where “you” disappear from the photo. Retouched photos are delivered <b class="nw">within one month</b> after the shoot.</p></div></div>
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">07</span><span>Do I have to do the Word Journey?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>It’s not required. But if you’re unsure where to start, it helps a lot. It takes just <span class="nw">2–3 minutes</span>, and there are no wrong answers.</p></div></div>
@@ -957,53 +1091,26 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
   </div>
 </section>
 
-<section class="sec band" id="brand">
-  <div class="wrap">
-    <div class="lay">
-      <figure class="fb" id="fbpics">
-        <a class="p big pic rv" data-code="DaAbT3HGGEJ" data-n="5" data-alt="maydly studio shoot — a pink dress and clear-heeled sandals, with two tiny figures below the toes" aria-label="A pink dress and clear-heeled sandals, with two tiny figures below the toes — view larger"></a>
-        <a class="p s1 print pic rv" data-code="Da-cL6WmGT1" data-n="4" data-small data-alt="maydly studio shoot — a black-cat print T-shirt against a red backdrop" aria-label="A black-cat print T-shirt against a red backdrop — view larger"></a>
-        <a class="p s2 print pic rv" data-code="DaFbJ3WGB4W" data-n="4" data-small data-alt="maydly studio shoot — full length, black jacket and tie, holding an open newspaper" aria-label="Full length, black jacket and tie, holding an open newspaper — view larger"></a>
-        <figcaption class="cap"><span class="fca">Scenes we can create with your brand</span> <span class="fcb">From maydly’s concept and fashion work</span></figcaption>
-      </figure>
-      <div class="hd">
-        <h2 class="t2">Brand &amp; Collaboration Inquiry</h2>
-        <p class="sub">Brand shoots and collaborations are discussed separately, based on your goals and scale.<br>Terms and schedules are shared individually after you get in touch.</p>
-        <p class="see"><a class="lnk go" href="../gallery.html#kind=scene,location,lookbook">See staged scenes · outdoor editorials · lookbook &amp; styling work</a></p>
-      </div>
-    </div>
-    <div class="bt">
-      <div><span class="no">commercial</span><h3>Shoots for brands</h3><p class="mtg">Fashion lookbooks · shoots featuring models with products</p><p>We design it together to fit your goals and production scale.</p></div>
-      <div><span class="no">collaboration</span><h3>Work we make together</h3><p class="mtg">Product sponsorship · styling collaborations · <span class="nw">co-creative</span> projects</p><p>Your brand’s products and ideas, added to maydly’s shoots and concepts.</p></div>
-    </div>
-    <div class="bform-wrap">
-      <div class="areply"><p>I’ll get back to you after reading what you’ve sent. If you only send a greeting without the details, it’s hard for me to reply.</p><p>I’m the type who can’t leave an unread notification alone, so I reply as quickly as I can. During shoots, though, it’s hard to check my phone, so it may take a little longer.</p></div>
-      <div>
-        <p class="cap bpick">Choose the type of inquiry</p>
-        <div class="atabs" id="btabs" role="tablist"><button type="button" class="on" data-t="b">Brand quote request</button><button type="button" data-t="c">Collaboration proposal</button></div>
-        <form class="aform" id="bform" onsubmit="return false">
-          <div class="af" data-for="b c"><label for="b-brand">Brand · Contact person</label><input id="b-brand" name="brand" placeholder="Brand name and the person in charge"></div>
-          <div class="af" data-for="b c"><label for="b-contact">Where to reach you</label><input id="b-contact" name="contact" placeholder="Instagram handle or email" autocapitalize="off" autocorrect="off" spellcheck="false"></div>
-          <div class="af" data-for="b"><label for="b-goal">Purpose of the shoot</label><input id="b-goal" name="goal" placeholder="Fashion lookbook · shoots of models with your products, etc."></div>
-          <div class="af" data-for="b"><label for="b-use">How the photos will be used</label><input id="b-use" name="use" placeholder="Where and how you’ll use them (web · social media · print, etc.)"></div>
-          <div class="af" data-for="c"><label for="b-idea">Your proposal</label><input id="b-idea" name="idea" placeholder="Product sponsorship · styling collaboration · co-creation, etc."></div>
-          <div class="af" data-for="b c"><label for="b-ref">References</label><input id="b-ref" name="ref" placeholder="Brand introduction · reference links"></div>
-          <div class="af" data-for="b c"><label for="b-date">Preferred schedule</label><input id="b-date" name="date" placeholder="e.g. sometime next month"></div>
-          <div class="af" data-for="b c"><label for="b-route">How you found maydly</label><input id="b-route" name="route"></div>
-          <button type="button" class="btn asend">Copy and open KakaoTalk</button>
-          <p class="anote" hidden></p>
-          <textarea class="aout" readonly hidden></textarea>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="sec" id="brand"><i id="brand-top" aria-hidden="true"></i><div class="wrap">
+<div class="bh"><h2 class="t1">Brand Inquiries</h2><div><p class="bl">Scenes where clothes and products take the lead.</p><p>Brand shoots are discussed separately, based on your goals and scale.<br>Terms and schedules are shared individually after you get in touch.</p><p class="ba"><a class="btn" href="#b-ask">Brand quote request</a><a class="lnk go" href="../gallery.html#studio&kind=lookbook">See Lookbook · Styling work</a></p></div></div>
+<div class="lb"><figure class="l1"><a class="pic rv " data-code="x17988133307652904" data-n="2"></a><figcaption class="cap">Full length</figcaption></figure><figure class="l2"><a class="pic rv " data-code="x18043277132160554" data-n="3"></a><figcaption class="cap">Jacket and tie</figcaption></figure><figure class="l3"><a class="pic rv " data-code="x17861125491390581" data-n="6"></a><figcaption class="cap">Glasses</figcaption></figure><figure class="l4"><a class="pic rv " data-code="x17988133307652904" data-n="5"></a><figcaption class="cap">Two together</figcaption></figure><figure class="l5"><a class="pic rv " data-code="x18043277132160554" data-n="1"></a><figcaption class="cap">Shirt and belt</figcaption></figure></div>
+<p class="lbn">A concept shoot I planned myself. With one suit set, I photographed everything from full length to the tie and glasses, for different uses.</p>
+<div class="bw" id="fbpics"><h3 class="t3 bw0">What you can commission</h3>
+<div><div class="pr2"><a class="p big pic rv" data-code="Dgcdi1ZGFu0" data-n="6"></a><a class="p s1 pic rv" data-code="x17911266909206560" data-n="1"></a></div><h4>Fashion lookbook</h4><p>Shoots where the clothes and styling take the lead. I plan them with you around your goals and production scale.</p></div>
+<div><div class="pr2"><a class="pic rv " data-code="x18394888837045194" data-n="2"></a><a class="pic rv " data-code="Da-cL6WmGT1" data-n="4"></a></div><h4>Editorial with models and products</h4><p>The expression and gestures of the person using the product, all in one scene.</p></div>
+<p class="co"><b>To propose a product sponsorship or <span class="nw">co-creative</span> project:</b> Your brand’s products and ideas, added to maydly’s shoots and concepts. Please send styling collaborations through the same form.</p></div>
+<div class="bs"><h3 class="t3">From inquiry to delivery</h3><ol><li><b>Inquiry</b><span>Tell me what you’d like photographed and where it will be used.</span></li><li><b>Direction</b><span>Looking at references together, we decide on the scenes and compositions.</span></li><li><b>Quote</b><span>I put the plan and terms together and send you a quote.</span></li><li><b>The shoot</b><span>I shoot to the agreed plan, then choose the photos with you.</span></li><li><b>Delivery</b><span>Retouched photos are delivered to suit where you’ll use them.</span></li></ol></div>
+</div>
+<div class="bq" id="b-ask"><div class="wrap"><div class="ql"><h3 class="t2">Brand quote request</h3><p>I prepare a plan and quote from what you write. Leave blank anything you haven’t decided yet.</p>
+<div class="us"><p class="ut">We agree on how the photos may be used before the shoot</p><dl><dt>Where</dt><dd>Web, social media, print, advertising</dd><dt>How long</dt><dd>How long you’ll use the photos</dd><dt>Edits</dt><dd>Whether you’ll crop them or add text</dd><dt>Credit</dt><dd>How the photographer is credited</dd></dl></div></div>
+<div class="qr"><form class="aform" id="bform" onsubmit="return false"><div class="af" data-for="b"><label for="b-brand">Brand · Contact person</label><input id="b-brand" name="brand" placeholder="Brand name and the person in charge"></div><div class="af" data-for="b"><label for="b-contact">Where to reach you</label><input id="b-contact" name="contact" placeholder="Email or Instagram ID" autocapitalize="off" autocorrect="off" spellcheck="false"></div><div class="af" data-for="b"><label for="b-goal">Purpose of the shoot</label><input id="b-goal" name="goal" placeholder="Fashion lookbook · models with products · sponsorship, etc."></div><div class="af" data-for="b"><label for="b-item">Products and quantity</label><input id="b-item" name="item" placeholder="e.g. 4 jackets, 2 types of bags"></div><div class="af" data-for="b"><label for="b-use">How the photos will be used</label><input id="b-use" name="use" placeholder="Where and how you’ll use them (web · social media · print, etc.)"></div><div class="af" data-for="b"><label for="b-date">Preferred schedule</label><input id="b-date" name="date" placeholder="e.g. sometime next month"></div><div class="af" data-for="b"><label for="b-ref">References</label><input id="b-ref" name="ref" placeholder="Brand introduction · brief · reference links"></div><div class="af" data-for="b"><label for="b-route">How you found maydly</label><input id="b-route" name="route"></div>
+<button type="button" class="btn asend">Copy and open KakaoTalk</button><p class="anote" hidden></p><textarea class="aout" readonly hidden></textarea></form><div class="areply"><p>I’ll get back to you after reading what you’ve sent. If you only send a greeting without the details, it’s hard for me to reply.</p><p>I’m the type who can’t leave an unread notification alone, so I reply as quickly as I can. During shoots, though, it’s hard to check my phone, so it may take a little longer.</p></div></div></div></div></section>
 
 <section class="sec" id="policy">
   <div class="wrap">
     <div class="hd">
       <h2 class="t2">Please read before booking</h2>
-      <p class="sub">These are the basic terms for all personal shoots. For <span class="nw">brands and collaborations</span>, terms are <span class="nw">explained separately.</span></p>
+      <p class="sub">These are the basic terms for all personal shoots. For <span class="nw">brand shoots</span>, terms are <span class="nw">explained separately.</span></p>
     </div>
     <div class="pt">
       <div class="row"><h3>Preparation</h3><ul><li>We review your preparation&nbsp;— outfits, photos of you wearing them, mood boards and so on&nbsp;— together, <b>no later than <span class="nw">5 days</span> before <span class="nw">the shoot date</span></b>.</li><li>If this isn’t confirmed by the deadline, the shoot may not be able to go ahead as normal.</li><li>If the shoot can’t go ahead because preparation wasn’t confirmed, <b>the same terms as a <span class="nw">same-day</span> cancellation</b> apply.</li></ul></div>
@@ -1034,8 +1141,9 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
     </div>
     <div class="cols">
       <div><span class="h">Explore</span><a href="#work">Work</a><a href="#process">Process</a><a href="../preview.html">Shoot Preview</a><a href="#signature">Word Journey</a><a href="#menu">Sessions</a><a href="#consult">Consultation</a></div>
-      <div><span class="h">Connect</span><a href="#apply">Request a consultation</a><a href="#brand">Brand &amp; Collaboration Inquiry</a><a href="#faq">FAQ</a><a href="#policy">Before you book</a></div>
+      <div><span class="h">Connect</span><a href="#apply">Request a consultation</a><a href="#brand">Brand Inquiries</a><a href="#faq">FAQ</a><a href="#policy">Before you book</a></div>
       <div><span class="h">Instagram</span><a href="https://instagram.com/maydly_u" target="_blank" rel="noopener">@maydly_u · photographer</a><a href="https://instagram.com/maydly_s" target="_blank" rel="noopener">@maydly_s · studio</a><a href="https://instagram.com/maydly_f" target="_blank" rel="noopener">@maydly_f · outdoors</a></div>
+      <div><span class="h">Language</span><a href="../" hreflang="ko" lang="ko" data-lg="ko">한국어</a><a href="../en/" hreflang="en" lang="en" data-lg="en">English</a><a href="../ja/" hreflang="ja" lang="ja" data-lg="ja">日本語</a></div>
     </div>
   </div>
   <div class="btm">maydly · MyoungJin Kim</div>
@@ -1107,8 +1215,8 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
     {k:'pv1', el:q('.pv .st .p:nth-child(1)'), f:function(x){ return port(x) && x.top === 'studio'; }},
     {k:'pv2', el:q('.pv .st .p:nth-child(2)'), f:function(x){ return port(x) && x.top === 'studio'; }},
     {k:'pv3', el:q('.pv .st .p.l'), f:land},
-    {k:'bBig', el:q('#fbpics .big'), f:port, pref:function(x){ return x.sub === 'lookbook' || x.sub === 'scene'; }},
-    {k:'bS1', el:q('#fbpics .s1'), f:port, pref:function(x){ return x.sub === 'scene' || x.sub === 'mood'; }},
+    {k:'bBig', el:q('#fbpics .big'), f:function(x){ return port(x) && x.sub === 'lookbook'; }},
+    {k:'bS1', el:q('#fbpics .s1'), f:function(x){ return port(x) && x.sub === 'lookbook'; }},
     {k:'bS2', el:q('#fbpics .s2'), f:port, pref:function(x){ return x.top === 'outdoor' || x.sub === 'lookbook'; }}
   ].filter(function(s){ return s.el; });
   var by = {}; SL.forEach(function(s){ by[s.k] = s; });
@@ -1118,9 +1226,10 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
   if (by.hBig) put('hBig', first(ok, by.hBig.f));
   if (by.hA) put('hA', first(ok, function(x){ return by.hA.f(x) && (!lead.hBig || x.sub !== lead.hBig.sub); }) || first(ok, by.hA.f));
   if (by.hB) put('hB', first(ok, function(x){ return by.hB.f(x) && [lead.hBig, lead.hA].every(function(y){ return !y || x.sub !== y.sub; }); }) || first(ok, by.hB.f));
-  var fixed = {}, work = [];
-  for (var i = 0; i < all.length && work.length < 3; i++) if (!used[all[i].c]){ work.push(all[i].c); used[all[i].c] = 1; fixed[all[i].c] = 1; }
-  G.landing = work;
+  var fixed = {}, WALL = {};
+  ["DYMOzpZGDX3", "DYzVrxamA9h", "DZ9450umC1-", "Da-cL6WmGT1", "DaAbT3HGGEJ", "De6aP2jGP1f", "DeJgwL9GBaQ", "DebbbMKGIuB", "DeeAPpwGHnt", "Dge0EphmGDT", "x17855944155477596", "x17859314706509397", "x17861125491390581", "x17871945993406126", "x17896933940759051", "x17918327012992691", "x17922451233215620", "x17967900323959747", "x17970277979991820", "x17988133307652904", "x18003523955296826", "x18003557363701963", "x18010420726978787", "x18012787352326911", "x180163132275628984", "x18022253708752396", "x18035228783274098", "x18039674243475727", "x18043277132160554", "x18044390587767453", "x18050544941555398", "x18058934158573089", "x18068542456480010", "x18068737228388802", "x18087048604989318", "x18095698486435708", "x18113064184462618", "x18129025873469915", "x18394888837045194"].forEach(function(c){ used[c] = 1; fixed[c] = 1; });
+  [['scene',0],['mood',0],['now',0],['lookbook',0],['location',0],['daytrip',1],['together',1]].forEach(function(a){ var x = first(ok, function(y){ return y.sub === a[0] && y.land === !!a[1]; }) || first(ok, function(y){ return y.sub === a[0]; }); if (x){ WALL[a[0]] = x; used[x.c] = 1; fixed[x.c] = 1; } });
+  G.landing = []; window.MAYDLY_WALL = WALL;
   var cs = q('[data-cs]'), seqs = all.filter(function(x){ return x.hq && !used[x.c]; });
   if (cs && seqs.length){
     var tot = 0, r, pick = seqs[0];
@@ -1189,7 +1298,7 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
       show(first);
     }
     setup('aform', null, {p:'Personal shoot request'}, 'p');
-    setup('bform', 'btabs', {b:'Brand quote request', c:'Collaboration proposal'}, 'b');
+    setup('bform', null, {b:'Brand quote request'}, 'b');
     (function(){
       var form = document.getElementById('bform'), tabs = document.getElementById('btabs'); if (!form || !tabs) return;
       var bs = [].slice.call(tabs.querySelectorAll('button'));
@@ -1217,6 +1326,7 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
   });
 })();
 </script>
+<script>(function(){var W=window.MAYDLY_WALL||{},by={};((window.MAYDLY_IG||{}).posts||[]).forEach(function(p){by[p.code]=p});[].forEach.call(document.querySelectorAll('[data-wall]'),function(f){var x=W[f.getAttribute('data-wall')],p=x&&by[x.c],a=f.querySelector('.sw');if(!p){f.hidden=true;return}var s=[x.n];p.slides.forEach(function(q,i){if(q&&q.src&&i+1!==x.n&&s.length<6)s.push(i+1)});a.setAttribute('data-sw',x.c);a.setAttribute('data-seq',s.join(','));a.setAttribute('data-mode','hover');f.querySelector('[data-ti]').setAttribute('data-titlefor',x.c)})})();</script>
 <script>
 (function(){
   'use strict';
@@ -1571,6 +1681,50 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
     }
   });
   setInterval(tick, 1000);
+})();
+</script>
+<script>
+(function(){
+  var bar = document.querySelector('#nav .pgl'), tick = 0;
+  var links = [].slice.call(document.querySelectorAll('#navlinks a[href^="#"]'));
+  var secs = [].slice.call(document.querySelectorAll('section[id], #apply'));   // 신청 칸은 「촬영 안내」 안에 있어서 따로 본다
+  var stop = [];   // 칸마다 메뉴로 갔을 때 멈추는 자리가 다르다(촬영 과정 · FAQ · 신청 칸)
+  function top(e){ return e.getBoundingClientRect().top; }
+  function measure(){ stop = secs.map(function(s){ return Math.max(140, (parseFloat(getComputedStyle(s).scrollMarginTop) || 0) + 48); }); }
+  function here(){ var id = ''; secs.forEach(function(s, i){ if (top(s) <= stop[i]) id = s.id; }); return id; }
+  function upd(){ tick = 0;
+    var cur = '#' + here(), end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    links.forEach(function(a){ var on = a.getAttribute('href') === cur; if (a.classList.contains('on') !== on){ a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); } });
+    var H = document.documentElement.scrollHeight - innerHeight;
+    if (bar) bar.style.transform = 'scaleX(' + (end ? 1 : H > 0 ? Math.min(1, Math.max(0, scrollY / H)) : 0) + ')'; }
+  function ask(){ if (!tick) tick = requestAnimationFrame(upd); }
+  addEventListener('scroll', ask, {passive:true}); addEventListener('resize', function(){ measure(); ask(); }); addEventListener('load', function(){ measure(); ask(); });
+  if (window.ResizeObserver) new ResizeObserver(ask).observe(document.body);
+  measure(); upd();
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[data-lg]'); if (!a) return;
+    var id = here(); if (id === 'brand') id = 'brand-top';   // #brand 는 문의 칸까지 펼치는 주소라 따로 둔 표식으로
+    a.href = a.getAttribute('href').split('#')[0] + (scrollY > 200 && id ? '#' + id : '');
+  }, true);
+})();
+</script>
+<script>(function(){
+var A = '../site_assets/', GAL = '../gallery.html';
+var W=window.MAYDLY_WORDS||[],box=document.getElementById('wpic'),cap=document.getElementById('wcap'),bs=[].slice.call(document.querySelectorAll('#words button')),cur=0;
+function link(k){box.href=GAL+'#p='+encodeURIComponent(W[k].c)+(W[k].n>1?'&s='+W[k].n:'')}link(0);
+function load(k){var q=box.querySelector('[data-k="'+k+'"]');if(q||!k)return q||box.querySelector('img');q=new Image();q.dataset.k=k;q.alt='';q.decoding='async';q.src=A+W[k].s;box.appendChild(q);return q}
+function go(k){if(k===cur)return;cur=k;bs.forEach(function(b,i){b.setAttribute('aria-pressed',i===k?'true':'false')});var im=load(k);function on(){if(cur!==k)return;[].forEach.call(box.querySelectorAll('img'),function(e){e.classList.toggle('on',e===im)});cap.textContent=bs[k].textContent;link(k)}if(im.complete&&im.naturalWidth)requestAnimationFrame(function(){requestAnimationFrame(on)});else im.onload=on}
+bs.forEach(function(b,i){b.addEventListener('click',function(){go(i)});b.addEventListener('mouseenter',function(){load(i)})});
+var wide=matchMedia('(min-width:861px)'),gb=[].slice.call(document.querySelectorAll('#guide .gb'));
+function open(k,t){gb.forEach(function(b,i){var o=i===k&&!(t&&!wide.matches&&b.getAttribute('aria-expanded')==='true');b.setAttribute('aria-expanded',o?'true':'false');document.getElementById('gp'+i).hidden=!o})}
+gb.forEach(function(b,i){b.addEventListener('click',function(){open(i,true)})});
+})();</script>
+<script>
+(function(){
+  [].forEach.call(document.querySelectorAll('a.lnk[href^="../gallery.html"], a.lnk[href^="../preview.html"]'), function(a){
+    if (a.querySelector('.krt, img') || (a.parentNode.querySelector('sup[data-count]') && !a.querySelector('b'))) return;
+    var t = document.createElement('span'); t.className = 'krt'; t.textContent = 'in Korean'; a.appendChild(document.createTextNode(' ')); a.appendChild(t);
+  });
 })();
 </script>
 </body>

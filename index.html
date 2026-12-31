@@ -24,6 +24,9 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/brand/icon/clover.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/icon/clover-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/brand/icon/clover-180.png">
 <style>
 
 @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
@@ -33,7 +36,7 @@
 @font-face{font-family:'MB'; font-weight:400; font-display:swap; src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2) format('woff2');}
 @font-face{font-family:'MB'; font-weight:600; font-display:swap; src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2) format('woff2');}
 :root{
-  --paper:#f7f6f3; --paper-2:#efede8; --ink:#171717; --ink-2:#55534f; --ink-3:#8b8882; --line:#dcd8d0;
+  --paper:#f7f6f3; --paper-2:#efede8; --ink:#171717; --ink-2:#55534f; --ink-3:#6f6b65; --line:#dcd8d0;
   --plum:#6d4b51; --clover:#4f9a6a;
   --kr:'MB','Noto Serif KR',serif;                       
   --lat:'Bodoni Moda',Didot,Georgia,serif;              
@@ -96,6 +99,59 @@ p{margin:0 0 1em;}
 .foot{border-top:1px solid var(--line); padding:44px 0 56px; font:400 var(--t5)/1.8 var(--sans); color:var(--ink-2);}
 .foot a{color:var(--ink-2);}
 @media(min-width:861px){ .foot .logo{margin-top:-16px;} }   
+
+
+html:root{--paper:#ffffff;--paper-2:#f1faee;--ink:#0a3200;--ink-2:#254d32;--ink-3:#667456;--line:#dde2d2;--plum:#9a3f4b;}
+html:root #story{--ct:#f6dfd8;--cl:#c5bdb0;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root .forwho{--ct:#f6dfd8;--cl:#c5bdb0;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root #process{--ct:#f6dfd8;--cl:#c5bdb0;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root #signature{--ct:#dee7cb;--cl:#b3c3a7;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;--paper-2:#dee7cb;--line:#b7c6aa;}
+html:root #menu{--ct:#f1faee;--cl:#c1d1c1;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#667456;--plum:#9a3f4b;}
+html:root #consult{--ct:#f6dfd8;--cl:#c5bdb0;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root #faq{--ct:#dee7cb;--cl:#b3c3a7;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root #brand{--ct:#f6dfd8;--cl:#c5bdb0;--cd:#9a3f4b;--ink-2:#254d32;--ink-3:#5a684a;--plum:#9a3f4b;}
+html:root .big .ph{outline:1px solid #e2e6e9}
+.ph{background-color:var(--paper-2)!important}
+html:root body,html:root #story,html:root .forwho,html:root #process,html:root #signature,html:root #menu,html:root #consult,html:root #faq,html:root #brand,html:root section{--plum:#6d4b51;--cd:#6d4b51;--mtone:#6d4b51}
+html:root{--plum:#6d4b51}
+html:root .hero .pics::before{content:"";position:absolute;z-index:-1;background:var(--heroc,#f6dfd8);top:-40px;bottom:-40px;left:-32px;right:-60vw}
+html:root .hero .pics{z-index:0}
+html:root .hero .big .ph{outline:0!important}
+html:root #apply{font-size:var(--t2)!important;border-bottom:0!important;margin:clamp(72px,8vw,112px) 0 0!important;padding:clamp(56px,6vw,88px) 0 clamp(20px,2.4vw,32px)!important;background:#dee7cb;box-shadow:0 0 0 100vmax #dee7cb;clip-path:inset(0 -100vmax)}
+html:root .apply{margin:0!important;border-top:0!important;padding:0 0 clamp(60px,7vw,96px)!important;background:#dee7cb;box-shadow:0 0 0 100vmax #dee7cb;clip-path:inset(0 -100vmax)}
+html:root .apply .af input{background:#fff;padding-left:14px;padding-right:14px;margin-top:6px}
+html:root #menu{padding-bottom:0!important}
+html:root #process .lnk,html:root #menu .lnk{min-height:44px!important}
+html:root .btn{font-size:15px!important;min-height:54px;padding-left:30px!important;padding-right:30px!important}
+html:root #consult .btn,html:root #book .btn{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important}
+html:root #story .bel .num,html:root .qa .q > span:first-child,html:root .forwho .who li > span:first-child{display:none!important}
+html:root #story .bel h3{margin-top:4px}
+html:root .forwho .who li{grid-template-columns:1fr!important}
+html:root .qa .q{grid-template-columns:1fr auto!important}
+html:root .areply,html:root #pv-journey .pvj-g.pvj-me{border-left:0!important;padding-left:0!important}
+html:root #pv-journey .pvj-g.pvj-me{padding:16px 18px!important;background:#f1faee}
+html:root .af input::placeholder{color:#5b6551!important;opacity:1}
+html:root #book{padding-bottom:calc(clamp(120px,22vw,340px)*.8 + 56px)!important}
+html:root #book .bgword{color:#e6edda!important;top:auto!important;bottom:.02em;transform:translate(-50%,0)!important}
+html:root .fc{color:#d3e0bd!important;fill:#d3e0bd!important;opacity:1!important}
+html:root #story div{border-top-color:var(--line)}
+html:root #story .bel > div{border-top-color:var(--cl)}
+html:root .hero{--heroc:#dee7cb}
+html:root .btn,html:root .logo{--ink:#0a3200!important}
+html:root{--ink:#171717!important;--ink-2:#484a46!important;--ink-3:#61645d!important}html:root section,html:root body{--ink:#171717;--ink-2:#454743;--ink-3:#585b54}
+@media(max-width:760px){html:root .hero .pics::before{display:none}
+html:root .hero{background:linear-gradient(transparent 0 470px,var(--heroc,#f6dfd8) 470px)}html:root .hero .lay{padding-top:26px!important}
+html:root .hero .tx{display:contents}
+html:root .hero .ey{order:-3;margin:0 0 8px!important}
+html:root .hero h1{order:-2;margin:0 0 4px!important}
+html:root .hero .act{order:-2;margin:0 0 14px!important}
+html:root .hero .act .lnk{min-height:44px;display:inline-flex;align-items:center}
+html:root .hero .pics{order:-1}
+html:root .hero .lede{margin-top:118px!important}html:root .apply .intro{display:contents}
+html:root .apply .intro > p{order:1}
+html:root .apply .aform{order:2}
+html:root .apply .areply{order:3;margin-top:28px}html:root #book .fc{top:28px!important;bottom:auto!important}html:root:root .hero{background:linear-gradient(var(--heroc,#f6dfd8) 0 430px,transparent 430px)}}
+html:root .pvc-k{color:#585b54}
 
 </style>
 <style>
@@ -638,16 +694,201 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
 .forwho .who .num{padding-top:0;}
 #consult .cq{padding-bottom:0;}
 #story .top .body{padding-top:0;}
+
+@media(max-width:860px){
+  .wk.strip{display:flex; flex-direction:column;}
+  .wk.strip .film{order:1; margin-top:0;}
+  .wk.strip .hd2{order:2; margin-top:26px;}
+  .wk + .wk{margin-top:64px; padding-top:56px; border-top:1px solid var(--line);}
+}
+.af label{font-size:14px; font-weight:500; color:var(--ink-2);}
+.aform .asend{background:var(--ink); color:var(--paper);}
+.aform .asend:hover{background:var(--ink-2); border-color:var(--ink-2);}
+.wq{display:flex; flex-wrap:wrap; gap:6px .95em; margin:clamp(40px,5vw,64px) calc(-1 * var(--g)) 0; padding:18px var(--g); border-top:1px solid var(--line); border-bottom:1px solid var(--line); font:300 clamp(20px,2.2vw,28px)/1.4 var(--kr); color:var(--ink-2);}
+#brand{position:relative;} #brand-top{position:absolute; top:0; left:0; scroll-margin-top:76px;}
+.wq span{white-space:nowrap;}
+.wq span:nth-child(5n+3){color:var(--plum);}
+.nav .links a.on{color:var(--plum); -webkit-text-stroke:.45px currentColor;}   
+.pgl{position:absolute; left:0; right:0; bottom:-1px; height:2px; background:var(--plum); transform-origin:left center; transform:scaleX(0); pointer-events:none; z-index:2;}
+</style>
+<style>
+
+:root{--sal:#f6dfd8;--pul:#dee7cb;--min:#f1faee}
+
+#work{padding-top:clamp(8px,2vw,24px)}
+#work .head{display:flex;justify-content:space-between;align-items:end;border:0;padding:0 0 clamp(28px,3.4vw,48px)}
+#work .two{margin:0;display:flex;align-items:baseline}#work .two sup,.wall sup{font:400 12.5px/1 var(--lat);color:var(--ink-3);margin-left:4px;font-variant-numeric:lining-nums}#work .two .lnk+sup+.lnk{margin-left:26px}
+.wall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,28px);row-gap:clamp(48px,5.4vw,80px);align-items:start}
+.wall figure{margin:0}.wall .sw .ph{aspect-ratio:4/5!important}.wall .l1 .sw .ph,.wall .l2 .sw .ph{aspect-ratio:3/2!important}
+.wall .p1{grid-column:1/6}.wall .l1{grid-column:6/13;align-self:end}
+.wall .p2{grid-column:1/5}.wall .p3{grid-column:5/9;margin-top:clamp(40px,6vw,88px)}.wall .p4{grid-column:9/13}
+.wall .l2{grid-column:1/8}.wall .p5{grid-column:8/13;margin-top:calc(-1*clamp(20px,4vw,56px))}
+.wall figcaption{display:flex;flex-direction:column;margin-top:12px}.wall .kd{font:300 var(--t3)/1.5 var(--kr);text-decoration:none;color:var(--ink);align-self:start}.wall .kd:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}.wall .cap{overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
+#work .end{margin-top:clamp(48px,5vw,72px)}
+
+#story{background:var(--sal);padding:clamp(72px,8vw,112px) 0}
+#story .na{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(32px,5vw,72px);align-items:center}
+#story .fg{margin-left:calc(-1*max(var(--g),(100vw - var(--max))/2 + var(--g)))}#story .fig{display:block;margin:0}#story .fig::before{display:none}#story .fig figcaption{text-align:left;max-width:none;margin:12px 0 0 max(var(--g),calc((100vw - var(--max))/2 + var(--g)));white-space:normal;color:var(--ink-2)}#story .fg{position:relative}#story .stamp{right:-46px;top:-46px;width:104px;height:104px}
+#story .na .lead{margin:14px 0 26px;color:var(--ink-2)}#story .na p{color:var(--ink-2)}
+#story details summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;list-style:none;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}#story details summary::-webkit-details-marker{display:none}#story details[open] summary{color:var(--ink-3)}#story details p{margin-top:12px}#story details i{font-family:var(--lat);font-style:italic}
+#story .to{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(32px,5vw,72px);align-items:end;margin-top:clamp(64px,8vw,120px)}#story .big{font:200 clamp(34px,5vw,68px)/1.24 var(--kr);letter-spacing:-.01em;margin:0}#story .to .body{color:var(--ink-2);max-width:none;padding:0}#story .to .body p:last-child{margin:0}
+#story .bel{margin-top:clamp(48px,5vw,72px)}#story .bel>div{border-top-color:rgba(109,75,81,.35)!important}#story .bel p{color:var(--ink-2)}
+#story .cl{display:flex;justify-content:space-between;align-items:baseline;gap:20px 40px;flex-wrap:wrap;margin-top:clamp(40px,4.6vw,64px)}#story .cl .q{margin:0}#story .cl .duo{border:0;margin:0;padding:0}
+
+#signature{background:var(--pul);padding:clamp(72px,8vw,112px) 0}
+#signature .lay{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(32px,5vw,72px);grid-template-areas:'h p' 'w p';align-content:start}
+#signature .hd{grid-area:h;margin:0}#signature .wp{grid-area:p;margin:0;align-self:center}#signature .wd{grid-area:w}
+#signature .hd .sub{max-width:520px;margin:18px 0 0}
+#wpic{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#cfdab8}#wpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease}#wpic img.on{opacity:1}
+#wcap{margin-top:10px;font:300 var(--t3)/1.5 var(--kr);color:var(--ink)}
+#signature .hint{margin:clamp(30px,3.4vw,48px) 0 6px}.ws{display:flex;flex-wrap:wrap;gap:0 clamp(16px,1.9vw,28px);margin:0 -4px}
+.ws button{font:300 clamp(23px,2.5vw,34px)/1.3 var(--kr);color:#58674f;background:none;border:0;padding:7px 4px;min-height:44px;cursor:pointer;text-align:left}.ws button:hover{color:var(--ink)}.ws button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:9px}
+#signature ol{display:grid!important;grid-template-columns:repeat(4,auto);justify-content:start;gap:0 clamp(18px,2.4vw,36px);margin:clamp(26px,3vw,40px) 0 0!important;padding:18px 0 0!important;border-top:1px solid rgba(10,50,0,.22);list-style:none}#signature ol li{margin:0!important;padding:0!important;transform:none!important}#signature ol .n{display:block;font:300 var(--t3)/1.5 var(--kr)!important;color:var(--ink)!important}
+#signature .go-row{margin-top:26px}#signature .btn{background:#0a3200!important;color:#fff!important;border-color:#0a3200!important}
+
+.who2{padding-top:clamp(72px,8vw,112px);padding-bottom:clamp(72px,8vw,112px)}.who2 .sub{margin:14px 0 0}
+.who2 ol{list-style:none;margin:clamp(28px,3vw,44px) 0 0;padding:0}.who2 li{display:grid;grid-template-columns:minmax(0,1fr) clamp(76px,8.6vw,112px);column-gap:24px;align-items:center;padding:14px 0;border-top:1px solid var(--line);font:300 clamp(19px,2.2vw,29px)/1.5 var(--kr)}.who2 li:last-child{border-bottom:1px solid var(--line)}.who2 li .ph{aspect-ratio:1/1!important}.who2 li .ph img{object-position:50% 22%}
+
+#process{background:var(--min);padding:clamp(72px,8vw,112px) 0!important}
+#process .pl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(36px,6vw,96px);align-items:start}#process .cs{margin:0;width:100%;max-width:none}
+#process .hd .sub{margin:14px 0 0}
+.st5{list-style:none;margin:clamp(22px,2.4vw,32px) 0 0;padding:0}.st5 li{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:baseline;padding:15px 0;border-top:1px solid var(--line)}.st5 li .tk{display:none}.st5 .num{font:italic 400 28px/1 var(--lat)!important;color:var(--ink)!important;grid-row:1/3}.st5 h3{font:300 var(--t3)/1.5 var(--kr);margin:0}.st5 p{margin:3px 0 0;grid-column:2;color:var(--ink-2)}
+.fl2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(36px,6vw,96px);margin-top:clamp(44px,5vw,72px)}.fl2 h3{margin:0}.fl2 .xg{margin:0!important}
+#process .pv{margin-top:clamp(40px,4.4vw,64px)!important}
+
+#menu{padding-top:clamp(72px,8vw,112px)}
+.mt2 .mk{margin:0 0 10px}.mt2 .kinds{font:200 clamp(29px,3.7vw,50px)/1.35 var(--kr)!important;letter-spacing:-.01em;margin:0!important;max-width:none!important}.mt2 .ms{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(36px,6vw,96px);margin-top:24px;align-items:baseline}.mt2 .ms p{margin:0!important}
+#menu #fit{border:0!important;margin:clamp(56px,6vw,88px) 0 12px!important;padding:0!important}
+.gd{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(32px,5vw,72px);grid-template-rows:repeat(4,auto) 1fr;border-top:1px solid var(--ink);padding-top:26px}
+.gb{grid-column:1;text-align:left;font:300 clamp(24px,2.7vw,36px)/1.4 var(--kr);color:#6b7364;background:none;border:0;padding:9px 0;min-height:52px;cursor:pointer}.gb:hover{color:var(--ink)}.gb[aria-expanded=true]{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:9px}
+.gp{grid-column:2;grid-row:1/6;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(24px,3vw,44px);align-items:start;min-height:430px}.gp .ph{aspect-ratio:4/5!important}.gp ul{list-style:none;margin:0;padding:0}.gp li{padding:0 0 14px;line-height:1.65;font-size:17px}.gp .mcs{font-size:15px}.gp>div{padding-top:4px}.gp .mcs{display:block;color:var(--ink-2);margin-top:2px}.gp .mcsub{margin:10px 0 8px;color:var(--ink-2);font-size:12.5px}.gp .mcnote{color:var(--ink-2);margin:8px 0 0}
+#menu .mout{margin-top:30px}
+
+#consult{padding:clamp(72px,8vw,112px) 0}#consult .lay{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(36px,6vw,96px);align-items:center}#consult .solo{margin:0;width:auto;max-width:none}#consult .cc{margin:0;max-width:none;text-align:left}#consult .cc .body{margin-top:20px}#consult .cq{margin:clamp(28px,3vw,44px) 0 0;padding:clamp(24px,2.6vw,36px) 0 0;border-top:1px solid var(--line);max-width:none}
+
+@media(min-width:861px){#policy .pt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(28px,3.4vw,52px);border-top:1px solid var(--ink)}#policy .pt .row{display:block!important;border:0!important;padding:24px 0 14px!important}#policy .pt .row h3{margin:0 0 10px}}
+@media(max-width:860px){
+#work .head{align-items:baseline}#work .two .lnk+sup+.lnk{margin-left:16px}
+.wall{row-gap:36px;column-gap:14px}.wall .p1{grid-column:1/12}.wall .l1{grid-column:1/13;margin-right:calc(-1*var(--g))}.wall .p2{grid-column:1/7}.wall .p3{grid-column:7/13;margin-top:44px}.wall .p4{grid-column:1/7;order:3}.wall .p5{order:4}.wall .l2{order:2;grid-column:1/13;margin-left:calc(-1*var(--g))}.wall .l2 figcaption{margin-left:var(--g)}.wall .p5{grid-column:7/13;margin:44px 0 0}#faq .fqp .ph{aspect-ratio:4/3!important}#faq .fqp .ph img{object-position:50% 20%}#consult .solo .ph{aspect-ratio:1/1!important}#consult .solo .ph img{object-position:50% 25%}.gp li{font-size:15px}
+#story .na,#story .to,#signature .lay,#process .pl,.fl2,.mt2 .ms,#consult .lay{grid-template-columns:minmax(0,1fr)}
+#story .fg{margin:0 calc(-1*var(--g)) 34px 0}#story .stamp{right:26px;top:-52px}#story .fig figcaption{margin:12px var(--g) 0 0;justify-self:start}#story .to .body{margin-top:24px}
+#signature .lay{grid-template-areas:'h' 'p' 'w'}#signature .wp{margin:28px 0 0;position:relative}#wpic{aspect-ratio:5/4}#wpic img{object-position:50% 26%}#signature .hint{margin-top:18px}.ws{gap:0 14px}.ws button{font-size:22px;padding:5px 4px}#signature ol{grid-template-columns:1fr 1fr;gap:14px 18px}
+#process .lf{margin-bottom:34px}.st5 li{grid-template-columns:52px minmax(0,1fr)}.fl2 h3{margin-bottom:14px}
+.mt2 .ms p+p{margin-top:12px!important}
+.gd{display:block;padding:0}.gb{display:flex;justify-content:space-between;align-items:center;width:100%;border-bottom:1px solid var(--line);font-size:23px;padding:14px 0}.gb::after{content:'+';font:300 22px/1 var(--sans)}.gb[aria-expanded=true]{text-decoration:none;border-bottom-color:transparent}.gb[aria-expanded=true]::after{content:'−'}.gp{grid-template-columns:112px minmax(0,1fr);column-gap:18px;min-height:0;padding:2px 0 24px;border-bottom:1px solid var(--line)}
+#consult .solo{margin-bottom:34px}
+}
+
+section,body{--ink:#171717!important;--ink-2:#454743!important;--ink-3:#5d6058!important}
+.wall .kd{display:inline-flex;align-items:center;min-height:44px;margin-top:-8px}.wall .kd sup{align-self:flex-start;margin-top:12px}.wall .cap{margin-top:-6px}
+.ws button,.gb{color:#5a5f54}
+@media(min-width:861px){.gp li{font:300 20px/1.6 var(--kr)}.gp .mcs{font:400 15px/1.7 var(--sans)}}
+@media(max-width:860px){#faq .lay{display:flex;flex-direction:column}#faq .fqp{order:3;margin:34px 0 0!important;width:100%}#faq .list{width:100%}}
+
+#menu .kh{margin:0 0 clamp(36px,4.2vw,60px)}#menu .kh .mk{margin:0 0 12px}#menu .kt{font:200 clamp(29px,3.9vw,52px)/1.34 var(--kr);letter-spacing:-.01em;margin:0;text-wrap:balance}
+#menu .tx h3{font:300 clamp(25px,2.6vw,35px)/1.35 var(--kr);margin:0 0 10px;letter-spacing:0}#menu .tx p{margin:0;font-size:17px;line-height:1.75;color:var(--ink-2);max-width:25em;text-wrap:pretty}#menu .tx .lnk{margin-top:8px}
+#menu .pic{display:block}#menu .kd1 .ph,#menu .kd2 .ph,#menu .kd3 .ph,#menu .kd4 .ph{aspect-ratio:4/5!important}
+.kd1{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(28px,4vw,60px);grid-template-areas:'b t' 'b h';grid-template-rows:auto 1fr}.kd1 .b{grid-area:b}.kd1 .tx{grid-area:t}.kd1 .th{grid-area:h;align-self:end;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(12px,1.4vw,20px)}
+.kd2{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);column-gap:clamp(40px,8vw,120px);align-items:end;margin-top:clamp(72px,8vw,112px)}.kd2 .tx{margin-top:22px}
+#menu .sq{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:clamp(10px,1.2vw,16px)}.sq .b{grid-row:1/3}#menu .sq .ph{aspect-ratio:1/1!important}#menu .sq .b .ph{height:100%;aspect-ratio:auto!important}#menu .sq .b{height:100%}#menu .sq .ph img{object-position:50% 30%}
+.kd3{margin-top:clamp(72px,8vw,112px)}.kd3 .tx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(28px,4vw,60px);align-items:baseline;margin-bottom:26px}.kd3 .tx h3{grid-row:1/3}#menu .kd3 .tx h3{margin:0}.kd3 .tx .lnk{justify-self:start}
+.sq4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:4px}
+.kd4{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);column-gap:clamp(28px,4vw,60px);align-items:end;margin-top:clamp(72px,8vw,112px)}.po{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(16px,2vw,28px);align-items:start}.po .pic+.pic{margin-top:clamp(40px,5vw,72px)}
+.kd5{display:grid;grid-template-columns:minmax(0,1fr) 150px 268px;column-gap:clamp(18px,2.2vw,30px);align-items:center;margin-top:clamp(64px,7vw,96px);padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}#menu .kd5 .kn{margin:0;max-width:30em;font-size:17px;line-height:1.75;color:var(--ink-2)}#menu .kd5 .pic:nth-child(2) .ph{aspect-ratio:4/5!important}#menu .kd5 .pic:nth-child(3) .ph{aspect-ratio:3/2!important}
+
+#brand,#brand.sec{background:var(--paper,#fff)!important;padding:clamp(80px,9vw,128px) 0 0!important}
+.bh{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(28px,4vw,60px);align-items:start}.bh h2{margin:0}.bh p{margin:0;font-size:17px;line-height:1.75;color:var(--ink-2)}.bh .bl{font:200 clamp(25px,3vw,40px)/1.4 var(--kr);color:var(--ink);margin:0 0 16px;text-wrap:balance}.bh .ba{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:24px}.bh .btn{margin:0!important}
+.lb{display:grid;grid-template-columns:5fr 3fr 3fr;grid-template-rows:auto auto;gap:clamp(18px,2vw,28px) clamp(12px,1.4vw,20px);margin-top:clamp(40px,4.6vw,64px)}.lb figure{margin:0}.lb .l1{grid-row:1/3;display:flex;flex-direction:column}.lb .l1 .pic{flex:1;display:block}.lb .l1 .ph{height:100%;aspect-ratio:auto!important;min-height:100%}.lb .ph{aspect-ratio:4/5!important}.lb .l1 .ph img{object-position:50% 60%}.lb figcaption{margin-top:8px;color:var(--ink-2)}
+.lbn{margin:26px 0 0;font-size:17px;line-height:1.75;color:var(--ink-2);max-width:46em}.lbn span{display:block;font-size:14px;color:var(--ink-3);margin-top:2px}
+.bw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(20px,2.6vw,36px);margin-top:clamp(72px,8vw,112px)}.bw .bw0{grid-column:1/-1;margin:0 0 24px}.bw h4{font:300 clamp(20px,1.9vw,25px)/1.45 var(--kr);margin:18px 0 6px;color:var(--ink)}.bw p{margin:0;font-size:16px;line-height:1.75;color:var(--ink-2);text-wrap:pretty}#brand .bw .pic{position:static;width:auto;display:block}#brand .bw .ph{aspect-ratio:1/1!important}#brand .bw .ph img{object-position:50% 28%}
+.bs{margin-top:clamp(72px,8vw,112px)}.bs h3{margin:0 0 22px}.bs ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--ink)}.bs li{padding:18px clamp(14px,1.8vw,26px) 0 0}.bs b{display:block;font:300 clamp(20px,1.9vw,25px)/1.45 var(--kr);margin-bottom:6px}.bs span{font-size:16px;line-height:1.7;color:var(--ink-2);display:block;text-wrap:pretty}
+.bq{background:var(--pul);margin-top:clamp(72px,8vw,112px);padding:clamp(64px,7vw,100px) 0;scroll-margin-top:60px}.bq .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(36px,6vw,96px);align-items:start}.bq h3{margin:0 0 14px}.bq p{margin:0;font-size:17px;line-height:1.75;color:var(--ink-2)}
+.us{margin-top:34px;border-top:1px solid rgba(10,50,0,.28);padding-top:20px}.bq .us .ut{color:var(--ink);margin-bottom:12px}.us dl{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:7px 12px;margin:0;font-size:16px;line-height:1.65}.us dt{color:var(--ink)}.us dd{margin:0;color:var(--ink-2)}
+.bq .aform{margin:0!important}.bq .aform .btn{justify-self:start}.bq .areply{border:0!important;padding:0!important;margin-top:28px}.bq .areply p{font-size:14px}
+@media(max-width:860px){
+.kd1,.kd2,.kd4,.bh,.bq .wrap{grid-template-columns:minmax(0,1fr)}
+.kd1{grid-template-areas:'b' 't' 'h'}.kd1 .b{width:86%}.kd1 .tx{margin:18px 0 22px}#menu .tx p,.bh p,.lbn,.bq p,#menu .kd5 .kn{font-size:16px}
+.kd2{row-gap:60px;margin-top:60px}.kd2 .gr{width:78%;justify-self:end}.kd2 .tx{margin-top:16px}
+.kd3{margin-top:60px}.kd3 .tx{display:block;margin-bottom:18px}#menu .kd3 .tx h3{margin:0 0 10px}.sq4{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(-1*var(--g));padding:0 var(--g);scrollbar-width:none}.sq4::-webkit-scrollbar{display:none}.sq4 .pic{flex:0 0 58%;scroll-snap-align:center}
+.kd4{margin-top:60px}.kd4 .tx{margin-top:18px}.po .pic+.pic{margin-top:36px}
+.kd5{grid-template-columns:92px minmax(0,1fr);gap:16px 14px;margin-top:52px}#menu .kd5 .kn{grid-column:1/-1}.kd5 .pic{align-self:end}#menu .kd5 .pic:nth-child(3) .ph{aspect-ratio:auto!important;height:115px}#menu .kd5 .pic:nth-child(2) .ph{height:115px;aspect-ratio:auto!important}
+.bh .bl{margin-top:18px}.lb{grid-template-columns:1fr 1fr;gap:16px 12px}.lb .l1{grid-column:1/3;grid-row:auto}.lb .l1 .ph{aspect-ratio:1/1!important;height:auto;min-height:0}
+.bw{display:block;margin-top:64px}.bw>div{display:grid;grid-template-columns:118px minmax(0,1fr);column-gap:18px;padding:0 0 22px}.bw>div .pic{grid-row:1/3}.bw h4{margin:0 0 4px;align-self:end}.bw p{font-size:15px;align-self:start}
+.bs{margin-top:44px}.bs ol{display:block}.bs li{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}.bs b{font-size:19px;margin:0}.bs span{font-size:15px}
+.bq .qr{margin-top:36px}.bq .aform .btn{justify-self:stretch}
+}
+
+#menu .sq{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto}#menu .sq .b{grid-column:1/3;grid-row:1/3;height:auto}#menu .sq .b .ph{aspect-ratio:1/1!important;height:auto}#menu .sq .b .ph img{object-position:50% 12%}
+.bq .af input{background:#fff!important;padding:8px 14px!important;margin-top:6px;border-bottom:1px solid rgba(10,50,0,.28)!important}
+#brand .bh .btn{background:#0a3200!important;color:#fff!important;border-color:#0a3200!important}
+.lb .l1 .ph img{object-position:0 50%!important}
+#brand .bw>div:last-child .ph img{object-position:50% 72%}
+.us summary{display:none}
+@media(max-width:860px){
+.lb{display:flex;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;gap:10px;margin:36px calc(-1*var(--g)) 0;padding:0 var(--g);scrollbar-width:none}.lb::-webkit-scrollbar{display:none}.lb figure{flex:0 0 62%;scroll-snap-align:center}.lb .l1{flex-basis:80%}.lb .ph,.lb .l1 .ph{aspect-ratio:4/5!important}.lb .l1{display:block}.lb figure:not(.l1){align-self:flex-end}.lbn{margin-top:18px}
+#brand,#brand.sec{padding-top:72px!important}.bq{margin-top:56px;padding:52px 0}.bs{margin-top:36px}.bs li{padding:11px 0}
+}
+@media(min-width:861px){#brand .bw .ph{aspect-ratio:4/5!important}#brand .bw>div:last-child .ph img{object-position:50% 50%}.lb{grid-template-columns:5fr 2.7fr 2.7fr}}
+.bw{grid-template-columns:1fr 1fr;row-gap:0}.pr2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.2vw,16px)}#brand .bw>div:last-child .ph img,#brand .bw .ph img{object-position:50% 40%}
+.bw .co{grid-column:1/-1;margin-top:clamp(36px,4vw,56px);padding-top:22px;border-top:1px solid var(--line);font-size:17px}.bw .co b{display:block;font:300 clamp(20px,1.9vw,25px)/1.45 var(--kr);color:var(--ink);margin-bottom:4px}
+.kd4{align-items:center}
+@media(max-width:860px){
+.kd1{grid-template-areas:'t' 'b' 'h'}.kd1 .tx{margin:0 0 18px}.kd1 .th{margin-top:12px}.kd2 .gr,.kd2 .al{display:flex;flex-direction:column}.kd2 .gr{width:100%}.kd2 .gr .pic{width:78%;align-self:flex-end}.kd2 .tx{order:-1;margin:0 0 18px}.kd4 .tx{order:-1;margin:0 0 18px}
+#menu .tx .lnk{margin-top:2px}
+.bw>div{display:block;padding:0 0 30px}.pr2{gap:10px}.bw h4{margin:14px 0 4px}#brand .bw .ph{aspect-ratio:4/5!important}.bw .co{margin-top:4px;font-size:15px}
+}
+
+#menu .tx h4,.tg h4{font:300 clamp(25px,2.6vw,35px)/1.35 var(--kr);margin:0 0 8px;color:var(--ink);letter-spacing:0}.tg h4{font-size:clamp(22px,2vw,27px);margin:14px 0 4px}
+.ix{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;column-gap:28px;border-top:1px solid var(--ink);padding-top:18px}.ix .cap{margin:0 0 6px}.ix .nm{margin:0;display:flex;flex-wrap:wrap;gap:0 22px}.ix a{font:300 clamp(20px,1.9vw,25px)/1.4 var(--kr);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.ix a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
+#menu .gpn{font:200 clamp(29px,3.4vw,46px)/1.3 var(--kr);margin:clamp(80px,9vw,128px) 0 clamp(24px,2.6vw,36px);padding:0;border:0;letter-spacing:-.01em}#menu .ix+.gpn{margin-top:clamp(64px,7vw,96px)}
+#menu [id^=k-]{scroll-margin-top:100px}
+#menu .mg .ph,#menu .fa .ph,#menu .o3 .ph,#menu .t4 .ph{aspect-ratio:4/5!important}
+.mg{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);background:var(--min)}.mg .mr{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,44px)}.m2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.4vw,20px);margin-top:28px}
+.pa{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(36px,5vw,76px);align-items:start;margin-top:clamp(72px,8vw,112px)}.pa .tx,.sn .tx{margin-bottom:24px}.fa{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,.9vw,12px)}
+.sn{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);column-gap:clamp(28px,3.4vw,52px);align-items:start}.o3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.2vw,16px)}#menu #k-trip .ph{aspect-ratio:3/2!important}
+.t4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(16px,2vw,28px)}.t4 p{margin:0;font-size:16px;line-height:1.7;color:var(--ink-2);text-wrap:pretty}#menu .t4 .cp img{object-position:50% 92%}.t4 .em{display:flex;align-items:center;justify-content:center;background:var(--sal);text-align:center;font-size:15px;line-height:1.7;color:#454743}
+#menu>.wrap>.kn{margin:clamp(40px,4.4vw,60px) 0 0!important;padding:22px 0 0;border-top:1px solid var(--line);max-width:none;font-size:17px;line-height:1.75;color:var(--ink-2)}
+@media(max-width:860px){
+.ix{display:block;padding-top:14px}.ix>div+div{margin-top:10px}.ix .cap{margin:0}.ix .nm{gap:0 18px}.ix a{font-size:20px}
+#menu .gpn{margin:64px 0 20px}#menu .ix+.gpn{margin-top:52px}
+.mg{display:flex;flex-direction:column;margin:0 calc(-1*var(--g))}.mg .mr{display:contents}.mg .tx{order:-1;padding:22px var(--g) 18px}.mg .b{margin:0 var(--g)}.m2{order:3;margin:10px var(--g) 22px;gap:10px}
+.pa,.sn{display:block;margin-top:56px}.sn{margin-top:0}.pa>div+div,.sn>div+div{margin-top:56px}.pa .tx,.sn .tx{margin-bottom:18px}.pa .fa{grid-template-columns:1fr 1fr;gap:8px}
+.o3{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin:0 calc(-1*var(--g));padding:0 var(--g);gap:8px;scrollbar-width:none}.o3::-webkit-scrollbar{display:none}.o3 .pic{flex:0 0 62%;scroll-snap-align:center}
+.t4{grid-template-columns:1fr 1fr;gap:28px 12px}.t4 p{font-size:15px}.t4 .em{font-size:14px}#menu>.wrap>.kn{font-size:16px}
+}
+.t4 .em{background:var(--sal)!important}#menu .kd3 .tx h4{grid-row:1/3;margin:0}#menu .kd3{margin-top:clamp(72px,8vw,112px)}
+@media(min-width:861px){.ix .nm{flex-wrap:nowrap}.ix a{white-space:nowrap}}
+@media(min-width:861px) and (max-width:1180px){.ix{justify-content:start;grid-template-columns:auto auto;row-gap:14px}}
+@media(max-width:860px){#menu .kd3 .tx h4{margin:0 0 8px}#menu .kd3{margin-top:56px}}
+.t4 .wd{background:var(--sal);display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,2vw,30px)}.t4 .wd h4{margin:0 0 6px}.t4 .wd .lnk{align-self:flex-start;margin-top:10px}
+@media(min-width:861px){.ix:not(:lang(ko)){display:block}.ix:not(:lang(ko)) .nm{flex-wrap:wrap}.ix:not(:lang(ko))>div+div{margin-top:14px}}
+@media(max-width:380px){#menu .see .lnk:not(:lang(ko)){white-space:normal;display:inline}}
+
+</style>
+<style>
+.nav .links .lgm{display:none;}
+.nav.open .links .lgm{display:flex; justify-content:center; align-items:center; gap:2px; min-height:56px; margin-top:4px; color:var(--ink);}
+.nav.open .links .lgm a{display:inline-flex; border-bottom:0; min-height:44px; min-width:0; padding:0 8px; font-size:15px; color:var(--ink);}
+.nav.open .links .lgm i{font-style:normal; color:var(--ink-3);}
+.nav.open .links a.bk{border-bottom:1px solid var(--line);}
+@media(min-width:861px){ .foot .cols{grid-template-columns:repeat(4,minmax(0,1fr));} }
+.lbar{position:relative; z-index:1; background:var(--paper-2); border-bottom:1px solid var(--line);}
+.lbar-in{display:flex; align-items:center; gap:8px; min-height:46px;}
+.lbar-a{flex:1 1 auto; display:flex; align-items:center; min-height:44px; color:var(--ink); font:400 14px/1.4 var(--sans); text-decoration:none;}
+.lbar-a span{text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px;}
+.lbar-x{flex:none; min-width:44px; min-height:44px; margin-right:-12px; background:none; border:0; font:300 22px/1 var(--sans); color:var(--ink-2); cursor:pointer;}
+.krt{display:inline-block; margin-left:.25em; padding:3px 6px; border:1px solid var(--line); font:400 12.5px/1 var(--sans); color:var(--ink-2); vertical-align:middle; white-space:nowrap;}
 </style>
 <style>
 @media(min-width:861px){ .nav .links{margin-left:auto;} }
-.nav .lang{display:flex; align-items:center; margin-left:clamp(14px,2vw,28px); font:400 var(--t5)/1 var(--sans); color:var(--ink-3); white-space:nowrap;}
-.nav .lang a{display:inline-flex; align-items:center; justify-content:center; min-width:32px; min-height:44px; padding:0 2px; text-decoration:none; color:var(--ink-3);}
-.nav .lang a:hover{color:var(--ink);}
-.nav .lang a[aria-current]{color:var(--ink); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:5px; text-decoration-color:var(--ink-3);}
-.nav .lang i{font-style:normal; color:var(--line);}
-@media(max-width:860px){ .nav .lang{margin-left:auto; margin-right:12px;} .nav .lang a{min-width:40px;} }
-@media(min-width:861px) and (max-width:899px){
+.nav .lang{display:flex; align-items:center; margin-left:clamp(12px,1.6vw,24px); font:400 13.5px/1 var(--sans); color:var(--ink); white-space:nowrap;}
+.nav .lang a{display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 5px; text-decoration:none; color:var(--ink);}
+.nav .lang a:hover{text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:5px;}
+.nav .lang i{font-style:normal; color:var(--ink-3); padding:0 1px;}
+.gl{width:16px; height:16px; margin-right:2px; flex:none;}
+@media(max-width:860px){ .nav .lang{margin-left:auto; margin-right:10px;} .nav .lang a{padding:0 6px;} }
+@media(max-width:350px){ .nav .lang .gl{display:none;} }
+@media(min-width:861px) and (max-width:909px){
   .nav .in{position:relative;}
   .nav .links{display:none;}
   .menubtn{display:block; min-height:44px; min-width:48px; text-align:right;}
@@ -655,7 +896,6 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
   .nav.open .links a{display:flex; align-items:center; justify-content:center; min-height:46px; min-width:44px; padding:0; font-size:15px; border-bottom:1px solid var(--line);}
   .nav.open .links a:last-child{border-bottom:0;}
   .nav .lang{margin-left:auto; margin-right:12px;}
-  .nav .lang a{min-width:40px;}
 }
 </style>
 </head>
@@ -663,23 +903,36 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="clv" viewBox="0 0 40 40"><g fill="currentColor"><path d="M20,20 C16,14 8,13 8,8 C8,4.5 13,3.5 16,6 C18,7.5 19.5,9 20,10.5 C20.5,9 22,7.5 24,6 C27,3.5 32,4.5 32,8 C32,13 24,14 20,20 Z"/><path transform="rotate(90 20 20)" d="M20,20 C16,14 8,13 8,8 C8,4.5 13,3.5 16,6 C18,7.5 19.5,9 20,10.5 C20.5,9 22,7.5 24,6 C27,3.5 32,4.5 32,8 C32,13 24,14 20,20 Z"/><path transform="rotate(180 20 20)" d="M20,20 C16,14 8,13 8,8 C8,4.5 13,3.5 16,6 C18,7.5 19.5,9 20,10.5 C20.5,9 22,7.5 24,6 C27,3.5 32,4.5 32,8 C32,13 24,14 20,20 Z"/><path transform="rotate(270 20 20)" d="M20,20 C16,14 8,13 8,8 C8,4.5 13,3.5 16,6 C18,7.5 19.5,9 20,10.5 C20.5,9 22,7.5 24,6 C27,3.5 32,4.5 32,8 C32,13 24,14 20,20 Z"/></g></symbol></svg>
 
 
-<nav class="nav" id="nav"><div class="wrap in">
+<nav class="nav" id="nav"><i class="pgl" aria-hidden="true"></i><div class="wrap in">
   <a class="logo" href="#top">maydly<svg viewBox="0 0 40 40" aria-hidden="true"><use href="#clv"/></svg></a>
   <div class="links" id="navlinks">
-    <a href="#story">이야기</a>
-    <a href="#work">작업</a>
-    <a href="#process">촬영 과정</a>
-    <a href="preview.html">촬영 미리보기</a>
-    <a href="#signature">단어 여정</a>
-    <a href="#menu">촬영 안내</a>
-    <a href="#consult">촬영 상담</a>
-    <a href="#faq">FAQ</a>
-    <a href="#brand">브랜드 · 협업</a>
-    <a class="bk" href="#consult">상담 신청</a>
-  </div>
-  <div class="lang" role="group" aria-label="언어"><a href="./" hreflang="ko" lang="ko" aria-label="한국어" aria-current="page">한</a><i aria-hidden="true">·</i><a href="en/" hreflang="en" lang="en" aria-label="English">EN</a><i aria-hidden="true">·</i><a href="ja/" hreflang="ja" lang="ja" aria-label="日本語">日</a></div>
+<a href="#work">작업</a>
+<a href="#story">이야기</a>
+<a href="#signature">단어 여정</a>
+<a href="#process">촬영 과정</a>
+<a href="preview.html">촬영 미리보기</a>
+<a href="#menu">촬영 안내</a>
+<a href="#consult">촬영 상담</a>
+<a href="#faq">FAQ</a>
+<a href="#brand">브랜드 문의</a>
+<a class="bk" href="#apply">상담 신청</a>
+    <div class="lgm"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3z"/></svg><a href="en/" hreflang="en" lang="en" data-lg="en">English</a><i aria-hidden="true">·</i><a href="ja/" hreflang="ja" lang="ja" data-lg="ja">日本語</a></div>
+</div>
+  <div class="lang" role="group" aria-label="언어 · Language"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3z"/></svg><a href="en/" hreflang="en" lang="en" data-lg="en">English</a><i aria-hidden="true">·</i><a href="ja/" hreflang="ja" lang="ja" data-lg="ja">日本語</a></div>
   <button class="menubtn" id="menubtn" type="button" aria-expanded="false" aria-controls="navlinks">메뉴</button>
 </div></nav>
+<div class="lbar" id="lbar" hidden><div class="wrap lbar-in"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3z"/></svg><a class="lbar-a" href="en/" hreflang="en" lang="en" data-lg="en"></a><button class="lbar-x" type="button" aria-label="닫기 · Close">×</button></div></div>
+<script>
+(function(){
+  var bar = document.getElementById('lbar'); if (!bar) return;
+  try { if (localStorage.getItem('maydly_lbar') === 'x') return; } catch (e) {}
+  var L = String((navigator.languages && navigator.languages[0]) || navigator.language || 'ko').toLowerCase(); if (L.indexOf('ko') === 0) return;
+  var ja = L.indexOf('ja') === 0, a = bar.querySelector('.lbar-a'), k = ja ? 'ja' : 'en';
+  a.innerHTML = ja ? '<span>このページを日本語で読む</span>&nbsp;→' : '<span>Read this page in English</span>&nbsp;→';
+  a.href = k + '/'; a.hreflang = k; a.lang = k; bar.hidden = false;
+  bar.querySelector('.lbar-x').addEventListener('click', function(){ bar.hidden = true; try { localStorage.setItem('maydly_lbar', 'x'); } catch (e) {} });
+})();
+</script>
 
 <header class="hero">
   <div class="wrap lay">
@@ -703,130 +956,73 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
   </div>
 </header>
 
-<section class="sec" id="name">
-  <svg class="fc" viewBox="0 0 40 40" aria-hidden="true"><use href="#clv"/></svg>
-  <div class="wrap lay">
-    <div class="head">
-      <h2 class="t2">maydly라는 이름</h2>
-      <p class="lead"><span class="lat3">mad about you</span> — “너에게 푹 빠졌다”</p>
+<section class="sec" id="work"><div class="wrap">
+<div class="head"><h2 class="t1">작업</h2><p class="two"><a class="lnk go" href="gallery.html#studio">스튜디오</a><sup data-count="studio">0</sup><a class="lnk go" href="gallery.html#outdoor">야외·여행</a><sup data-count="outdoor">0</sup></p></div>
+<div class="wall" id="wall"><figure class="p1" data-wall="lookbook"><a class="sw rv"></a><figcaption><a class="kd" href="gallery.html#studio&kind=lookbook">룩북·스타일링<sup data-count="k:lookbook"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="l1" data-wall="daytrip"><a class="sw rv"></a><figcaption><a class="kd" href="gallery.html#outdoor&kind=daytrip">하루·여행 스냅<sup data-count="k:daytrip"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="p2" data-wall="mood"><a class="sw rv"></a><figcaption><a class="kd" href="gallery.html#studio&kind=mood">무드 화보<sup data-count="k:mood"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="p3" data-wall="now"><a class="sw rv"></a><figcaption><a class="kd" href="gallery.html#studio&kind=now">지금의 나<sup data-count="k:now"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="p4" data-wall="scene"><a class="sw rv"></a><figcaption><a class="kd" href="gallery.html#studio&kind=scene">장면 연출<sup data-count="k:scene"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="l2" data-wall="together"><a class="sw rv"></a><figcaption><a class="kd" href="gallery.html#outdoor&kind=together">우정·기념<sup data-count="k:together"></sup></a><span class="cap" data-ti></span></figcaption></figure><figure class="p5" data-wall="location"><a class="sw rv"></a><figcaption><a class="kd" href="gallery.html#outdoor&kind=location">야외 화보<sup data-count="k:location"></sup></a><span class="cap" data-ti></span></figcaption></figure></div>
+<div class="end">
+      <a class="lnk go" href="gallery.html">작업 전체 보기</a>
+      <a class="lnk go" href="#brand"><span>브랜드 촬영이 궁금하다면, <span class="nw">브랜드 문의 보기</span></span></a>
     </div>
-    <div class="body">
-      <p>좋아하면, 더 잘 보이는 것들이 있어요.<br>무심코 짓는 표정과 사소한 습관,<br>그리고 너에게만 있는 공기 같은 분위기.</p>
-      <p class="gap">‘<i>mad about you</i>’에서 시작된 ‘<i>may</i>’.<br>노래를 흥얼거리다 우연히 떠오른 ‘<i>medley</i>’.</p>
-      <p>한 곡, 또 한 곡이 이어져 메들리가 되듯,<br>사진도 한 장, 또 한 장 쌓이며<br>어제의 나와 오늘의 나를 이어줘요.</p>
-      <p>언제 다시 꺼내 보아도<br>그날의 마음이 문득 떠오를 수 있도록.</p>
-    </div>
-    <div class="mark">
-      <div>
-        <p class="born">그렇게 탄생한 이름,</p>
-        <p class="nm">maydly</p>
-      </div>
-      <p class="q t2">오늘도, <span class="plum">너에게 푹 빠져.</span></p>
-    </div>
-  </div>
-</section>
+</div></section>
 
-<section class="sec" id="story" style="padding-top:clamp(16px,2vw,32px)">
-  <div class="wrap">
-    <figure class="fig">
+<section class="sec" id="story"><div class="wrap">
+<div class="na"><div class="fg"><figure class="fig">
       <a class="sw wipe" data-sw="DYKJFgRmMm7" data-seq="1,3,5,6" data-mode="auto" data-int="5600"></a>
       <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="stp" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text font-family="'Bodoni Moda',Didot,Georgia,serif" font-style="italic" font-size="12.5" fill="currentColor"><textPath href="#stp" textLength="284" lengthAdjust="spacing">mad about you · may · medley · maydly ·</textPath></text><circle cx="60" cy="60" r="3" fill="currentColor"/></svg>
       <figcaption class="cap" data-capfor="DYKJFgRmMm7"></figcaption>
-    </figure>
-    <div class="top">
-      <p class="t2">오늘의 나는,<br>오늘만 있으니까.</p>
-      <div class="body">
+    </figure></div><div class="tx"><h2 class="t2">maydly라는 이름</h2><p class="lead"><span class="lat3">mad about you</span> — “너에게 푹 빠졌다”</p><p>좋아하면, 더 잘 보이는 것들이 있어요.<br>무심코 짓는 표정과 사소한 습관,<br>그리고 너에게만 있는 공기 같은 분위기.</p><details><summary>이름 이야기 더 읽기</summary><p class="gap">‘<i>mad about you</i>’에서 시작된 ‘<i>may</i>’.<br>노래를 흥얼거리다 우연히 떠오른 ‘<i>medley</i>’.</p><p>한 곡, 또 한 곡이 이어져 메들리가 되듯,<br>사진도 한 장, 또 한 장 쌓이며<br>어제의 나와 오늘의 나를 이어줘요.</p><p>언제 다시 꺼내 보아도<br>그날의 마음이 문득 떠오를 수 있도록.</p></details></div></div>
+<div class="to"><p class="big">오늘의 나는,<br>오늘만 있으니까.</p><div class="body">
         <p>좋아하는 것도, 눈길이 가는 색도,<br>사진 속에 남기고 싶은 모습도 조금씩 달라져요.</p>
         <p>익숙한 나를 편안하게 담을 수도,<br>한 번쯤 상상했던 새로운 모습에 도전할 수도 있죠.</p>
         <p>정해진 모습에 나를 맞추기보다,<br>지금의 나에게 어울리는 장면을 함께 만들어가고 싶어요.</p>
-      </div>
-    </div>
-    <div class="bel">
+      </div></div>
+<div class="bel">
       <div><span class="num">01</span><h3>발견하다</h3><p>평소에는 지나쳤던 표정과 움직임에서 나만의 분위기를 찾아요.</p></div>
       <div><span class="num">02</span><h3>함께 그리다</h3><p>좋아하는 이미지와 스타일, 색에서 촬영의 방향을 함께 정해요.</p></div>
       <div><span class="num">03</span><h3>이끌어가다</h3><p>카메라가 어색해도 괜찮아요. 포즈와 움직임을 하나씩 맞춰가요.</p></div>
       <div><span class="num">04</span><h3>남겨두다</h3><p>언제 다시 꺼내 보아도 그날의 내가 떠오를 수 있도록.</p></div>
     </div>
-    <div class="duo">
+<div class="cl"><p class="q t2">오늘도, <span class="plum">너에게 푹 빠져.</span></p><div class="duo">
       <p class="m0" style="margin:0"><span class="r">photographer</span>명진 (MyoungJin)</p>
       <p class="m0" style="margin:0"><span class="r">designer</span>수빈 (Subin)</p>
-    </div>
-  </div>
-</section>
+    </div></div>
+</div></section>
 
-<section class="sec" id="work" style="padding-top:clamp(40px,5vw,72px)">
-  <div class="wrap">
-    <div class="head">
-      <h2 class="t1">작업</h2>
-      <div class="fl">
-        <div class="row" role="group" aria-label="스튜디오 작업">
-          <span><a class="lnk go" href="gallery.html#studio"><b>스튜디오</b></a><sup data-count="studio">0</sup></span>
-          <span><a class="lnk go" href="gallery.html#studio&kind=scene">장면 연출</a><sup data-count="k:scene">0</sup></span>
-          <span><a class="lnk go" href="gallery.html#studio&kind=mood">무드 화보</a><sup data-count="k:mood">0</sup></span>
-          <span><a class="lnk go" href="gallery.html#studio&kind=now">지금의 나</a><sup data-count="k:now">0</sup></span>
-          <span><a class="lnk go" href="gallery.html#studio&kind=lookbook">룩북·스타일링</a><sup data-count="k:lookbook">0</sup></span>
-        </div>
-        <div class="row" role="group" aria-label="야외·여행 작업">
-          <span><a class="lnk go" href="gallery.html#outdoor"><b>야외·여행</b></a><sup data-count="outdoor">0</sup></span>
-          <span><a class="lnk go" href="gallery.html#outdoor&kind=together">우정·기념</a><sup data-count="k:together">0</sup></span>
-          <span><a class="lnk go" href="gallery.html#outdoor&kind=location">야외 화보</a><sup data-count="k:location">0</sup></span>
-          <span><a class="lnk go" href="gallery.html#outdoor&kind=daytrip">하루·여행 스냅</a><sup data-count="k:daytrip">0</sup></span>
-        </div>
-      </div>
-    </div>
-    <div id="workfeed"></div>
-    <div class="end">
-      <a class="lnk go" href="gallery.html">작업 전체 보기</a>
-      <a class="lnk go" href="#brand"><span>브랜드 촬영 · 협업이 궁금하다면, <span class="nw">브랜드 · 협업 안내 보기</span></span></a>
-    </div>
-  </div>
-</section>
+<section class="sec" id="signature"><div class="wrap lay">
+<div class="hd"><span class="tag cap"><i>maydly</i> 시그니처 · 단어 여정</span><h2 class="t2">어떻게 찍히고 싶은지<br>모르겠다면, <span class="nb">단어 다섯 개부터.</span></h2><p class="sub">촬영 전, 마음에 드는 단어를 골라가며 내가 좋아하는 분위기를 발견해보는 시간이에요. 끝까지 가면 ‘오늘의 나’가 다섯 단어로 정리되고, 그걸 보고 어떤 빛과 표정으로 담을지 제가 잡아둘게요.</p></div>
+<figure class="wp"><a class="ph" id="wpic" href="gallery.html"><img class="on" src="site_assets/ig/g/x17855944155477596_02.jpg" alt="" loading="lazy" decoding="async"></a><figcaption class="cap" aria-live="polite" id="wcap">다정한</figcaption></figure>
+<div class="wd"><p class="cap hint">마음이 가는 단어를 눌러 보세요</p><div class="ws" id="words"><button type="button" aria-pressed="true" data-k="0">다정한</button><button type="button" aria-pressed="false" data-k="1">꾸밈없는</button><button type="button" aria-pressed="false" data-k="2">고요히 머무는</button><button type="button" aria-pressed="false" data-k="3">결 고운</button><button type="button" aria-pressed="false" data-k="4">섬세한</button><button type="button" aria-pressed="false" data-k="5">담백한</button><button type="button" aria-pressed="false" data-k="6">포근한</button><button type="button" aria-pressed="false" data-k="7">당당한</button><button type="button" aria-pressed="false" data-k="8">장난기 있는</button><button type="button" aria-pressed="false" data-k="9">막 피어나는</button><button type="button" aria-pressed="false" data-k="10">잔잔히 번지는</button><button type="button" aria-pressed="false" data-k="11">눈을 반짝이는</button></div>
+<ol>
+      <li><span class="n">끌리는 단어</span><span class="cap">20개 중 5개 고르기</span></li>
+      <li><span class="n">덜어낼 결</span><span class="cap">10개 중 5개 덜어내기</span></li>
+      <li><span class="n">그 반대편</span><span class="cap">다섯 단어 살펴보기</span></li>
+      <li><span class="n">오늘의 나</span><span class="cap">다섯 단어로 정리</span></li>
+    </ol><div class="go-row">
+      <a class="btn" href="https://maydly.github.io/maydly-hub/word-journey/" target="_blank" rel="noopener">단어 여정 시작하기</a>
+      <span class="cap"><span class="nw">2–3분이면</span> 충분해요 · 정답은 없어요</span>
+    </div></div>
+</div><script>window.MAYDLY_WORDS=[{"c": "x17855944155477596", "n": 2, "s": "ig/g/x17855944155477596_02.jpg"}, {"c": "DYMOzpZGDX3", "n": 2, "s": "ig/g/DYMOzpZGDX3_02.jpg"}, {"c": "x17970277979991820", "n": 1, "s": "ig/g/x17970277979991820_01.jpg"}, {"c": "x17871945993406126", "n": 2, "s": "ig/g/x17871945993406126_02.jpg"}, {"c": "x18010420726978787", "n": 2, "s": "ig/g/x18010420726978787_02.jpg"}, {"c": "x18068542456480010", "n": 1, "s": "ig/g/x18068542456480010_01.jpg"}, {"c": "x18087048604989318", "n": 1, "s": "ig/g/x18087048604989318_01.jpg"}, {"c": "x18129025873469915", "n": 1, "s": "ig/g/x18129025873469915_01.jpg"}, {"c": "x17922451233215620", "n": 1, "s": "ig/g/x17922451233215620_01.jpg"}, {"c": "DebbbMKGIuB", "n": 2, "s": "ig/g/DebbbMKGIuB_02.jpg"}, {"c": "x17967900323959747", "n": 1, "s": "ig/g/x17967900323959747_01.jpg"}, {"c": "x17859314706509397", "n": 1, "s": "ig/g/x17859314706509397_01.jpg"}];</script></section>
 
-<section class="sec forwho" style="padding-top:clamp(48px,6vw,96px)">
-  <div class="wrap lay">
-    <figure>
-      <a class="sw wipe" data-sw="DaDYq25GJBr" data-seq="3,4,1" data-mode="hover" data-touch="auto"></a>
-      <figcaption class="cap" data-titlefor="DaDYq25GJBr"></figcaption>
-    </figure>
-    <div>
-      <div class="hd">
+<section class="sec who2"><div class="wrap"><div class="hd">
         <h2 class="t2">이런 분께 어울려요</h2>
         <p class="sub">특별한 사람만을 위한 촬영이 아니에요. 지금의 나를 남기고 싶은 마음이면 충분해요.</p>
-      </div>
-      <ol class="who">
-        <li><span class="num">i</span><span>카메라 앞이 어색하고, 촬영이 처음이라 망설이는 분</span></li>
-        <li><span class="num">ii</span><span>평소와는 다른 분위기와 스타일에 한 번쯤 도전해보고 싶은 분</span></li>
-        <li><span class="num">iii</span><span>혼자의 시간을, 또는 친구·연인과의 한때를 오래 간직하고 싶은 분</span></li>
-        <li><span class="num">iv</span><span>‘난데 뭐 어때’ — 나다움이 가장 아름답다고 믿는 분</span></li>
-      </ol>
-    </div>
-  </div>
-</section>
+      </div><ol><li><span>카메라 앞이 어색하고, 촬영이 처음이라 망설이는 분</span><a class="pic rv" data-code="x17918327012992691" data-n="1" data-small></a></li><li><span>평소와는 다른 분위기와 스타일에 한 번쯤 도전해보고 싶은 분</span><a class="pic rv" data-code="De6aP2jGP1f" data-n="4" data-small></a></li><li><span>혼자의 시간을, 또는 친구·연인과의 한때를 오래 간직하고 싶은 분</span><a class="pic rv" data-code="DYzVrxamA9h" data-n="2" data-small></a></li><li><span>‘난데 뭐 어때’ — 나다움이 가장 아름답다고 믿는 분</span><a class="pic rv" data-code="x18068737228388802" data-n="2" data-small></a></li></ol></div></section>
 
-<section class="sec" id="process" style="padding-top:0">
-  <div class="wrap">
-    <div class="hd">
+<section class="sec" id="process"><div class="wrap"><div class="pl"><div class="lf"><div class="cs rv" data-cs="DasN6JaGD8k" data-seq="2,3,4,5,6,8" data-pick="3"></div></div><div class="rt"><div class="hd">
       <h2 class="t2">함께하는 과정</h2>
       <p class="sub">촬영은 셔터를 누르는 순간에만 있지 않아요. 첫 대화부터 결과물까지, 다섯 단계를 함께 만들어갑니다.</p>
-    </div>
-    <ol class="tl">
+    </div><ol class="st5">
       <li><span class="num">01</span><i class="tk"></i><h3>첫 대화 · 상담</h3><p>어떤 감정·분위기로 남기고 싶은지 편하게 이야기 나눠요.</p></li>
       <li><span class="num">02</span><i class="tk"></i><h3>방향 잡기</h3><p>촬영 전 시안과 의상, 레퍼런스를 확인하며 함께 준비해요.</p></li>
       <li><span class="num">03</span><i class="tk"></i><h3>촬영</h3><p>분위기와 움직임을 함께 만들어가며 담아요.</p></li>
       <li><span class="num">04</span><i class="tk"></i><h3>함께 셀렉</h3><p>작가와 함께, 가장 ‘나다운’ 컷을 골라요.</p></li>
       <li><span class="num">05</span><i class="tk"></i><h3>보정 · 전달</h3><p>자연스러운 보정을 거쳐 <span class="nw">한 달 이내에</span> 전달드립니다.</p></li>
-    </ol>
-    <div class="sel">
-      <div class="cs rv" data-cs="DasN6JaGD8k" data-seq="2,3,4,5,6,8" data-pick="3"></div>
-      <div>
-        <h3 class="t3" id="flow">첫 대화는, 이렇게 주고받아요</h3>
+    </ol></div></div>
+<div class="fl2"><h3 class="t3" id="flow">첫 대화는, 이렇게 주고받아요</h3>
         <div class="xg">
           <div><span class="k cap">보내 주실 것</span><p>몇 줄의 글이면 충분해요. 어떤 촬영인지, 누구와 어디서, 원하는 분위기와 시기 정도를 카카오톡 채널로 보내 주세요. <a class="lnk" href="#apply">신청 칸에 적기</a></p></div>
           <div><span class="k cap">그다음은 제가</span><p>보내 주신 글로 어떤 촬영이 될지 먼저 그려 볼게요. 그림이 잡히면 금액과 시간을, 무엇이 포함되는지와 함께 미리 안내드려요. 예약은 그 안내를 보고 정하시면 돼요.</p></div>
-        </div>
-      </div>
-    </div>
-    <a class="pv" href="preview.html">
+        </div></div><a class="pv" href="preview.html">
       <span class="st" aria-hidden="true">
         <span class="p rv" data-code="DaHi_5cGDZc" data-n="5" data-small data-alt=""></span>
         <span class="p rv" data-code="DZ9450umC1-" data-n="2" data-small data-alt=""></span>
@@ -837,63 +1033,31 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
         <span class="q2">촬영 미리보기</span>
         <span class="q3 cap"><span class="nw">첫 대화부터 받는 날까지 ·</span> <span class="nw">실제 촬영 이야기 ·</span> <span class="nw">스튜디오와 야외 장면</span></span>
       </span>
-    </a>
-  </div>
-</section>
+    </a></div></section>
 
-<section class="sec band" id="signature">
-  <div class="wrap">
-    <div class="hd">
-      <span class="tag cap"><i>maydly</i> 시그니처 · 단어 여정</span>
-      <h2 class="t2">어떻게 찍히고 싶은지<br>모르겠다면, <span class="nb">단어 다섯 개부터.</span></h2>
-      <p class="sub">촬영 전, 마음에 드는 단어를 골라가며 내가 좋아하는 분위기를 발견해보는 시간이에요. 끝까지 가면 ‘오늘의 나’가 다섯 단어로 정리되고, 그걸 보고 어떤 빛과 표정으로 담을지 제가 잡아둘게요.</p>
-    </div>
-    <ol>
-      <li><span class="n">끌리는 단어</span><span class="cap">20개 중 5개 고르기</span></li>
-      <li><span class="n">덜어낼 결</span><span class="cap">10개 중 5개 덜어내기</span></li>
-      <li><span class="n">그 반대편</span><span class="cap">다섯 단어 살펴보기</span></li>
-      <li><span class="n">오늘의 나</span><span class="cap">다섯 단어로 정리</span></li>
-    </ol>
-    <div class="go-row">
-      <a class="btn" href="https://maydly.github.io/maydly-hub/word-journey/" target="_blank" rel="noopener">단어 여정 시작하기</a>
-      <span class="cap"><span class="nw">2–3분이면</span> 충분해요 · 정답은 없어요</span>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="menu">
-  <div class="wrap">
-    <div class="mtop">
-      <div class="hd">
-        <h2 class="cap mk">나를 위한 촬영</h2>
-        <p class="t3 msub">지금의 나를, 나에게 어울리는 장면으로 남겨요.</p>
-        <p class="kinds"><span class="k">프로필<span class="sl" aria-hidden="true">/</span></span> <span class="k">졸업<span class="sl" aria-hidden="true">/</span></span> <span class="k">앨범 자켓<span class="sl" aria-hidden="true">/</span></span> <span class="k">콘셉트 화보<span class="sl" aria-hidden="true">/</span></span> <span class="k">인물 촬영</span></p>
-      </div>
-      <p class="kn">그 밖의 촬영도 편하게 물어봐 주세요. 예를 들면 오래된 친구와 보낸 하루, 느리게 걷는 오후의 동네 산책 같은 촬영도 있었어요.</p>
-    </div>
-    <div class="pair">
-      <figure class="a"><a class="sw rv" data-sw="DbS3kN3mMBu" data-seq="1,4,8" data-mode="hover"></a><figcaption class="cap" data-titlefor="DbS3kN3mMBu"></figcaption></figure>
-      <figure class="b"><a class="sw rv" data-sw="DQ8zeaoEQMe" data-seq="2,6,9,12,17" data-mode="auto" data-int="5200"></a><figcaption class="cap" data-titlefor="DQ8zeaoEQMe"></figcaption></figure>
-    </div>
-
-    <h3 class="sh t3" id="fit">이렇게 맞춰가요</h3>
-    <div class="mt">
-      <div class="row"><div class="h"><h3>누구와</h3></div><ul><li>혼자</li><li>둘 — 커플 · 친구</li><li>여럿이 함께</li></ul></div>
-      <div class="row"><div class="h"><h3>어디서</h3></div><ul><li>스튜디오 — 기본은 서울 둔촌동 호리존 스튜디오<span class="mcs">컨셉에 따라 다른 스튜디오를 대관해 진행하기도 해요</span></li><li>야외 — 장소는 상담에서 함께 정해요<span class="mcs">나무가 많은 길, 오래된 동네 골목, 가게 앞 벤치에서도 찍었어요. <a class="lnk" href="gallery.html#outdoor">야외 작업 보기</a></span></li><li>해외 — 출장 일정과 비용은 따로 협의해요</li></ul></div>
-      <div class="row"><div class="h"><h3>어떤 분위기로</h3></div><ul><li>원하는 시안 · 레퍼런스를 주셔도 되고</li><li>의상 · 소품 · 색상 중 포인트 하나로 잡아도 돼요</li><li>막막하면 단어 여정으로 함께 찾아요</li><li>꽃을 들고 싶다면 함께 골라요</li></ul></div>
-      <div class="row"><div class="h"><h3>더하고 싶다면</h3></div><div><ul><li>전체 셀렉 원본 사진</li><li>전체 셀렉 색보정</li><li>디테일 보정 더하기</li></ul><p class="mcsub">원하시면 해드려요</p><ul><li>빈티지 디카 · 폴라로이드 촬영</li><li>촬영 현장 비하인드(BTS) 영상</li></ul><p class="mcnote">사진 속 함께했던 시간의 <span class="mysign">maydly</span> 로고가 담겨요.</p></div></div>
-    </div>
-    <p class="mout">헤어 · 메이크업과 원본 RAW 파일은 포함되지 않아요. 메이크업은 매트한 피부 표현을 추천해요.</p>
-    <p class="see"><a class="lnk go" href="preview.html#pv-range"><span>어떤 장면까지 가능한지 궁금하다면, <span class="nw">촬영 미리보기에서 실제 장면 보기</span></span></a></p>
-
-    <h3 class="sh t3" id="apply">개인 촬영 상담 신청</h3>
+<section class="sec" id="menu"><div class="wrap"><div class="kh"><h2 class="cap mk">나를 위한 촬영</h2><p class="kt">지금의 나를, 나에게 어울리는 장면으로 남겨요.</p></div>
+<div class="ix"><div><p class="cap">화보</p><p class="nm"><a href="#k-mag">잡지 화보</a><a href="#k-con">콘셉트 화보</a><a href="#k-pro">프로필</a><a href="#k-alb">앨범 자켓</a></p></div><div><p class="cap">스냅</p><p class="nm"><a href="#k-out">야외 스냅</a><a href="#k-trip">여행 스냅</a></p></div><div><p class="cap">함께, 특별한 날</p><p class="nm"><a href="#k-fr">우정</a><a href="#k-cp">커플</a><a href="#k-wd">웨딩 스냅</a><a href="#k-gr">졸업</a></p></div></div>
+<h3 class="gpn">화보</h3>
+<div class="mg" id="k-mag"><a class="pic rv b" data-code="Dge0EphmGDT" data-n="1"></a><div class="mr"><div class="tx"><h4>잡지 화보</h4><p>잡지 한 꼭지처럼 옷과 포즈, 표정이 이어져요. 가까운 얼굴부터 전신까지 한 사람을 여러 장으로 남겨요.</p><a class="lnk go" href="gallery.html#studio&kind=mood">비슷한 작업 보기</a></div><div class="m2"><a class="pic rv " data-code="Dge0EphmGDT" data-n="3"></a><a class="pic rv " data-code="Dge0EphmGDT" data-n="6"></a></div></div></div>
+<div class="kd3" id="k-con"><div class="tx"><h4>콘셉트 화보</h4><p>무엇을 하고, 어디에 있고, 누구를 연기하는지. 한 장면을 만들어 찍어요.</p><a class="lnk go" href="gallery.html#studio&kind=scene">비슷한 작업 보기</a></div><div class="sq4"><a class="pic rv " data-code="DaAbT3HGGEJ" data-n="1"></a><a class="pic rv " data-code="DaAbT3HGGEJ" data-n="3"></a><a class="pic rv " data-code="DaAbT3HGGEJ" data-n="4"></a><a class="pic rv " data-code="DaAbT3HGGEJ" data-n="6"></a></div></div>
+<div class="pa"><div id="k-pro"><div class="tx"><h4>프로필</h4><p>정해진 프로필 대신, 얼굴과 표정, 좋아하는 옷으로 지금의 나를 담아요.</p><a class="lnk go" href="gallery.html#studio&kind=now">비슷한 작업 보기</a></div><div class="fa"><a class="pic rv " data-code="x18050544941555398" data-n="1"></a><a class="pic rv " data-code="x18022253708752396" data-n="2"></a><a class="pic rv " data-code="x18068542456480010" data-n="1"></a><a class="pic rv " data-code="x18039674243475727" data-n="7"></a></div></div>
+<div id="k-alb"><div class="tx"><h4>앨범 자켓</h4><p>곡의 분위기를 정사각형 한 장에 담아요. 곡을 먼저 들려주시면 색과 장면을 거기서 잡아 볼게요.</p><a class="lnk go" href="gallery.html#studio&kind=scene">비슷한 작업 보기</a></div><div class="sq"><a class="pic rv b" data-code="DZ9450umC1-" data-n="1"></a><a class="pic rv " data-code="x18003523955296826" data-n="2"></a><a class="pic rv " data-code="x18095698486435708" data-n="2"></a></div></div></div>
+<h3 class="gpn">스냅</h3>
+<div class="sn"><div id="k-out"><div class="tx"><h4>야외 스냅</h4><p>골목, 정류장, 바다, 노을. 바깥 장소를 무대로 찍어요.</p><a class="lnk go" href="gallery.html#outdoor&kind=location">비슷한 작업 보기</a></div><div class="o3"><a class="pic rv " data-code="x18035228783274098" data-n="2"></a><a class="pic rv " data-code="x18003557363701963" data-n="2"></a><a class="pic rv " data-code="x17896933940759051" data-n="4"></a></div></div>
+<div id="k-trip"><div class="tx"><h4>여행 스냅</h4><p>동네 산책부터 여행지까지, 그날을 따라가며 남겨요.</p><a class="lnk go" href="gallery.html#outdoor&kind=daytrip">비슷한 작업 보기</a></div><a class="pic rv " data-code="DYzVrxamA9h" data-n="1"></a></div></div>
+<h3 class="gpn">함께, 그리고 특별한 날</h3>
+<div class="t4"><div class="tg" id="k-fr"><a class="pic rv " data-code="DeJgwL9GBaQ" data-n="8"></a><h4>우정</h4><p>웃고, 뛰고, 찍고. 친구와 보낸 하루를 남겨요.</p></div><div class="tg" id="k-cp"><a class="pic rv cp" href="gallery.html#outdoor&kind=together" data-code="x180163132275628984" data-n="1"></a><h4>커플</h4><p>함께인 지금을 둘의 모습 그대로 남겨요.</p></div><div class="tg wd" id="k-wd"><h4>웨딩 스냅</h4><p>결혼이라는 특별한 날을 남겨요.</p><a class="lnk" href="#apply">상담 신청</a></div><div class="tg" id="k-gr"><a class="pic rv " data-code="x18012787352326911" data-n="1"></a><h4>졸업</h4><p>졸업 가운을 입은 하루를 남겨요.</p></div></div>
+<p class="kn">그 밖의 촬영도 편하게 물어봐 주세요. 예를 들면 오래된 친구와 보낸 하루, 느리게 걷는 오후의 동네 산책 같은 촬영도 있었어요.</p>
+<h3 class="sh t3" id="fit">이렇게 맞춰가요</h3><div class="gd" id="guide"><button type="button" class="gb" id="gb0" aria-controls="gp0" aria-expanded="true">누구와</button><div class="gp" id="gp0"><a class="pic" data-code="x18058934158573089" data-n="2"></a><div><ul><li>혼자</li><li>둘 — 커플 · 친구</li><li>여럿이 함께</li></ul></div></div><button type="button" class="gb" id="gb1" aria-controls="gp1" aria-expanded="false">어디서</button><div class="gp" id="gp1" hidden><a class="pic" data-code="x18113064184462618" data-n="1"></a><div><ul><li>스튜디오 — 기본은 서울 둔촌동 호리존 스튜디오<span class="mcs">컨셉에 따라 다른 스튜디오를 대관해 진행하기도 해요</span></li><li>야외 — 장소는 상담에서 함께 정해요<span class="mcs">나무가 많은 길, 오래된 동네 골목, 가게 앞 벤치에서도 찍었어요. <a class="lnk" href="gallery.html#outdoor">야외 작업 보기</a></span></li><li>해외 — 출장 일정과 비용은 따로 협의해요</li></ul></div></div><button type="button" class="gb" id="gb2" aria-controls="gp2" aria-expanded="false">어떤 분위기로</button><div class="gp" id="gp2" hidden><a class="pic" data-code="x18044390587767453" data-n="2"></a><div><ul><li>원하는 시안 · 레퍼런스를 주셔도 되고</li><li>의상 · 소품 · 색상 중 포인트 하나로 잡아도 돼요</li><li>막막하면 단어 여정으로 함께 찾아요</li><li>꽃을 들고 싶다면 함께 골라요</li></ul></div></div><button type="button" class="gb" id="gb3" aria-controls="gp3" aria-expanded="false">더하고 싶다면</button><div class="gp" id="gp3" hidden><a class="pic" data-code="DeeAPpwGHnt" data-n="2"></a><div><div><ul><li>전체 셀렉 원본 사진</li><li>전체 셀렉 색보정</li><li>디테일 보정 더하기</li></ul><p class="mcsub">원하시면 해드려요</p><ul><li>빈티지 디카 · 폴라로이드 촬영</li><li>촬영 현장 비하인드(BTS) 영상</li></ul><p class="mcnote">사진 속 함께했던 시간의 <span class="mysign">maydly</span> 로고가 담겨요.</p></div></div></div></div>
+<p class="mout">헤어 · 메이크업과 원본 RAW 파일은 포함되지 않아요. 메이크업은 매트한 피부 표현을 추천해요.</p><p class="see"><a class="lnk go" href="preview.html#pv-range"><span>어떤 장면까지 가능한지 궁금하다면, <span class="nw">촬영 미리보기에서 실제 장면 보기</span></span></a></p>
+<h3 class="sh t3" id="apply">개인 촬영 상담 신청</h3>
     <div class="apply">
       <div class="intro">
         <p>몇 가지만 적어 주세요. 분위기 칸은 입고 싶은 옷, 손에 쥘 소품 하나처럼 작은 재료만 적어 주셔도 괜찮아요. 「내용 복사하고 카카오톡 열기」를 누르면 정리된 글이 복사되고 카카오톡 채널이 열려요. 채팅창에 붙여넣어 보내 주시면 돼요. 구성과 금액은 상담에서 안내드려요.</p>
         <div class="areply"><p>남겨 주신 내용을 확인한 뒤 안내드려요. 항목 없이 인사만 남겨 주시면 답변드리기 어려워요.</p><p>읽지 않은 알림을 그냥 넘기지 못하는 성격이라 가능한 한 빨리 답해요. 다만 촬영 중에는 휴대폰을 보기 어려워 조금 늦을 수 있어요.</p></div>
       </div>
       <form class="aform" id="aform" onsubmit="return false">
-        <div class="af" data-for="p"><label for="a-kind">어떤 촬영</label><input id="a-kind" name="kind" placeholder="프로필 · 졸업 · 앨범 자켓 · 콘셉트 화보 등"></div>
+        <div class="af" data-for="p"><label for="a-kind">어떤 촬영</label><input id="a-kind" name="kind" placeholder="잡지 화보 · 야외 스냅 · 커플 등"></div>
         <div class="af" data-for="p"><label for="a-who">성함 · 인스타그램 아이디</label><input id="a-who" name="who" placeholder="예) 김메이 · @아이디" autocapitalize="off" autocorrect="off" spellcheck="false"></div>
         <div class="af" data-for="p"><label for="a-with">누구와</label><input id="a-with" name="with" placeholder="혼자 · 둘(커플 · 친구) · 여럿"></div>
         <div class="af" data-for="p"><label for="a-where">어디서</label><input id="a-where" name="where" placeholder="스튜디오 · 야외 · 해외"></div>
@@ -905,37 +1069,19 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
         <textarea class="aout" readonly hidden></textarea>
       </form>
     </div>
-  </div>
-</section>
+  </div></section>
 
-<section class="sec" id="consult">
-  <svg class="fc" viewBox="0 0 40 40" aria-hidden="true"><use href="#clv"/></svg>
-  <div class="wrap">
-    <div class="cc">
-      <h2 class="t2">사람을 먼저 보고,<br>촬영은 그다음에 그려요.</h2>
-      <p class="sub">어떤 사진을 남기고 싶은지 아직 막연해도 괜찮아요.</p>
-      <div class="body">
+<section class="sec" id="consult"><div class="wrap lay"><figure class="solo">
+        <a class="sw wipe" data-sw="DebbbMKGIuB" data-seq="2,4" data-mode="hover" data-touch="auto"></a>
+        <figcaption class="cap" data-titlefor="DebbbMKGIuB"></figcaption>
+      </figure><div class="cc"><h2 class="t2">사람을 먼저 보고,<br>촬영은 그다음에 그려요.</h2><p class="sub">어떤 사진을 남기고 싶은지 아직 막연해도 괜찮아요.</p><div class="body">
         <p>좋아하는 색이나 옷, 요즘의 기분처럼 작은 이야기부터 시작해도 좋으니까요.</p>
         <p>촬영마다 원하는 모습도, 필요한 준비도 다르기에 이야기를 나눈 뒤 <b>컨셉과 장소</b>를 함께 그려요. 그에 맞는 <b>촬영 시간과 결과물 구성</b>은 제가 정리해 안내드려요.</p>
         <p>비용도 그 내용을 바탕으로 미리 자세히 안내드릴게요.</p>
-      </div>
-    </div>
-    <div class="cw">
-      <figure class="solo">
-        <a class="sw wipe" data-sw="DebbbMKGIuB" data-seq="2,4" data-mode="hover" data-touch="auto"></a>
-        <figcaption class="cap" data-titlefor="DebbbMKGIuB"></figcaption>
-      </figure>
-      <div class="cq">
-        <p class="cp t2"><span class="nb">어떤 사진을</span> <span class="nb">남기고 싶은지,</span><br><span class="plum">먼저 들려주세요.</span></p>
-        <div class="act">
+      </div><div class="cq"><p class="cp t2"><span class="nb">어떤 사진을</span> <span class="nb">남기고 싶은지,</span><br><span class="plum">먼저 들려주세요.</span></p><div class="act">
           <a class="btn" href="#apply">촬영 상담 신청하기</a>
           <a class="lnk go" href="https://maydly.github.io/maydly-hub/word-journey/" target="_blank" rel="noopener">단어 여정 먼저 해보기</a>
-        </div>
-        <p class="cnote cap">단어 여정에서 고른 다섯 단어는, 상담의 첫 재료가 돼요.<br>이를테면 ‘다정한 · 꾸밈없는 · 고요히 머무는’이 모이면, 무리해 웃는 얼굴보다 편한 호흡이 남는 장면부터 그려 볼게요.</p>
-      </div>
-    </div>
-  </div>
-</section>
+        </div><p class="cnote cap">단어 여정에서 고른 다섯 단어는, 상담의 첫 재료가 돼요.<br>이를테면 ‘다정한 · 꾸밈없는 · 고요히 머무는’이 모이면, 무리해 웃는 얼굴보다 편한 호흡이 남는 장면부터 그려 볼게요.</p></div></div></div></section>
 
 <section class="sec" id="faq" style="padding-top:0">
   <div class="wrap lay">
@@ -945,7 +1091,7 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">01</span><span>촬영이 처음인데 괜찮을까요?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>그럼요. 오히려 경험이 많지 않을수록, 꾸미지 않은 솔직한 분위기에서 가장 좋은 사진이 나오는 경우가 많아요. 처음이신 분을 위해 ‘단어 여정’도 준비했고요. 카메라 앞이 어색한 그 마음까지도 사실은 가장 당신다운 모습이에요.</p></div></div>
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">02</span><span>실제 촬영은 어떻게 진행되나요?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>문의부터 사진을 받는 날까지의 흐름과 실제 촬영 장면을 <span class="nw">「촬영 미리보기」에</span> 모아 두었어요. 어떤 장면까지 가능한지도 함께 둘러보실 수 있어요. <a class="lnk" href="preview.html">촬영 미리보기로 가기</a></p></div></div>
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">03</span><span>촬영 금액과 시간은 어떻게 되나요?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>상담에서 어떤 촬영이 될지 정한 뒤에 금액과 시간을 안내드려요. 촬영마다 성격도, 들이는 품도 달라서 정해진 가격표를 두지 않거든요. 금액을 말씀드릴 때, 무엇이 포함되는지도 함께 알려드릴게요.</p></div></div>
-      <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">04</span><span>무료 촬영이나 상호 무페이 촬영도 하나요?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>처음 뵙는 분과 1:1로 하는 개인 간 무료 촬영이나 상호 무페이 촬영은 진행하지 않아요. 노쇼처럼 약속이 지켜지지 않는 일이 반복돼, 준비한 시간과 공간을 지키기 위해 정한 기준이에요. 다만 새로운 시도가 담긴 촬영이라면 일정과 준비가 맞는 선에서 열어 두고 있어요. 이런 제안이나 <span class="nw">브랜드 · 협업</span> 제안은 <span class="nw">「브랜드 · 협업 문의」로</span> 남겨 주세요.</p></div></div>
+      <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">04</span><span>무료 촬영이나 상호 무페이 촬영도 하나요?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>처음 뵙는 분과 1:1로 하는 개인 간 무료 촬영이나 상호 무페이 촬영은 진행하지 않아요. 노쇼처럼 약속이 지켜지지 않는 일이 반복돼, 준비한 시간과 공간을 지키기 위해 정한 기준이에요. 다만 새로운 시도가 담긴 촬영이라면 일정과 준비가 맞는 선에서 열어 두고 있어요. 이런 제안은 <span class="nw">「개인 촬영 상담 신청」에,</span> 브랜드 제안은 <span class="nw">「브랜드 문의」에</span> 남겨 주세요.</p></div></div>
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">05</span><span>스튜디오는 어디인가요?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>서울 <b>둔촌동 호리존 스튜디오</b>를 기본으로 고정 대여해 진행해요. 같은 공간에서 꾸준히 촬영하며 사진의 일관성과 완성도를 높이고 있어요. 컨셉에 따라 다른 스튜디오를 대관해 진행하기도 해요.</p></div></div>
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">06</span><span>보정은 어떻게 되나요?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>피부·몸 라인·얼굴형·어깨 라인 등을 자연스럽게 보정해드려요. 과하게 손대서 정작 ‘나’가 사라지는 사진은 지양해요. 보정본은 촬영 후 <b class="nw">한 달 이내</b>에 전달드립니다.</p></div></div>
       <div class="qa"><button class="q" type="button" aria-expanded="false"><span class="num">07</span><span>단어 여정은 꼭 해야 하나요?</span><span class="pm" aria-hidden="true"></span></button><div class="a"><p>필수는 아니에요. 다만 막막하시면 큰 도움이 돼요. <span class="nw">2–3분이면</span> 충분하고, 정답도 없어요.</p></div></div>
@@ -954,53 +1100,26 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
   </div>
 </section>
 
-<section class="sec band" id="brand">
-  <div class="wrap">
-    <div class="lay">
-      <figure class="fb" id="fbpics">
-        <a class="p big pic rv" data-code="DaAbT3HGGEJ" data-n="5" data-alt="maydly 스튜디오 촬영 — 분홍 원피스에 투명한 굽 샌들, 발끝 아래 작은 두 사람" aria-label="분홍 원피스에 투명한 굽 샌들, 발끝 아래 작은 두 사람 — 크게 보기"></a>
-        <a class="p s1 print pic rv" data-code="Da-cL6WmGT1" data-n="4" data-small data-alt="maydly 스튜디오 촬영 — 붉은 배경 앞, 검은 고양이 그림 티셔츠" aria-label="붉은 배경 앞, 검은 고양이 그림 티셔츠 — 크게 보기"></a>
-        <a class="p s2 print pic rv" data-code="DaFbJ3WGB4W" data-n="4" data-small data-alt="maydly 스튜디오 촬영 — 검은 재킷에 넥타이, 신문을 펼쳐 든 전신" aria-label="검은 재킷에 넥타이, 신문을 펼쳐 든 전신 — 크게 보기"></a>
-        <figcaption class="cap"><span class="fca">브랜드와 함께 만들 수 있는 장면</span> <span class="fcb">maydly 콘셉트 · 패션 작업에서</span></figcaption>
-      </figure>
-      <div class="hd">
-        <h2 class="t2">브랜드 · 협업 문의</h2>
-        <p class="sub">브랜드 촬영과 협업은 목적과 규모에 맞춰 따로 이야기해요.<br>진행 조건과 일정은 문의 후 개별로 안내드려요.</p>
-        <p class="see"><a class="lnk go" href="gallery.html#kind=scene,location,lookbook">장면 연출 · 야외 화보 · 룩북·스타일링 작업 보기</a></p>
-      </div>
-    </div>
-    <div class="bt">
-      <div><span class="no">commercial</span><h3>브랜드를 위한 촬영</h3><p class="mtg">패션 룩북 · 모델과 제품이 함께하는 화보</p><p>목적과 제작 규모에 맞춰 함께 설계해요.</p></div>
-      <div><span class="no">collaboration</span><h3>함께 만드는 작업</h3><p class="mtg">제품 협찬 · 스타일링 협업 · 공동 창작 프로젝트</p><p>maydly의 촬영과 기획에 브랜드의 제품과 아이디어를 더해요.</p></div>
-    </div>
-    <div class="bform-wrap">
-      <div class="areply"><p>남겨 주신 내용을 확인한 뒤 안내드려요. 항목 없이 인사만 남겨 주시면 답변드리기 어려워요.</p><p>읽지 않은 알림을 그냥 넘기지 못하는 성격이라 가능한 한 빨리 답해요. 다만 촬영 중에는 휴대폰을 보기 어려워 조금 늦을 수 있어요.</p></div>
-      <div>
-        <p class="cap bpick">어떤 문의인지 골라 주세요</p>
-        <div class="atabs" id="btabs" role="tablist"><button type="button" class="on" data-t="b">브랜드 견적 문의</button><button type="button" data-t="c">협업 제안</button></div>
-        <form class="aform" id="bform" onsubmit="return false">
-          <div class="af" data-for="b c"><label for="b-brand">브랜드 · 담당자</label><input id="b-brand" name="brand" placeholder="브랜드 이름과 담당하시는 분"></div>
-          <div class="af" data-for="b c"><label for="b-contact">연락받을 곳</label><input id="b-contact" name="contact" placeholder="인스타그램 아이디나 이메일" autocapitalize="off" autocorrect="off" spellcheck="false"></div>
-          <div class="af" data-for="b"><label for="b-goal">촬영 목적</label><input id="b-goal" name="goal" placeholder="패션 룩북 · 모델과 제품 화보 등"></div>
-          <div class="af" data-for="b"><label for="b-use">결과물 쓰임</label><input id="b-use" name="use" placeholder="어디에 어떻게 쓰실지(웹 · SNS · 인쇄 등)"></div>
-          <div class="af" data-for="c"><label for="b-idea">제안 내용</label><input id="b-idea" name="idea" placeholder="제품 협찬 · 스타일링 협업 · 공동 창작 등"></div>
-          <div class="af" data-for="b c"><label for="b-ref">참고 자료</label><input id="b-ref" name="ref" placeholder="브랜드 소개 · 레퍼런스 링크"></div>
-          <div class="af" data-for="b c"><label for="b-date">희망 일정</label><input id="b-date" name="date" placeholder="예) 다음 달 중"></div>
-          <div class="af" data-for="b c"><label for="b-route">maydly를 알게 된 경로</label><input id="b-route" name="route"></div>
-          <button type="button" class="btn asend">내용 복사하고 카카오톡 열기</button>
-          <p class="anote" hidden></p>
-          <textarea class="aout" readonly hidden></textarea>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="sec" id="brand"><i id="brand-top" aria-hidden="true"></i><div class="wrap">
+<div class="bh"><h2 class="t1">브랜드 문의</h2><div><p class="bl">옷과 제품이 주인공인 장면을 만들어요.</p><p>브랜드 촬영은 목적과 규모에 맞춰 따로 이야기해요.<br>진행 조건과 일정은 문의 후 개별로 안내드려요.</p><p class="ba"><a class="btn" href="#b-ask">브랜드 견적 문의</a><a class="lnk go" href="gallery.html#studio&kind=lookbook">룩북·스타일링 작업 보기</a></p></div></div>
+<div class="lb"><figure class="l1"><a class="pic rv " data-code="x17988133307652904" data-n="2"></a><figcaption class="cap">전신</figcaption></figure><figure class="l2"><a class="pic rv " data-code="x18043277132160554" data-n="3"></a><figcaption class="cap">재킷과 타이</figcaption></figure><figure class="l3"><a class="pic rv " data-code="x17861125491390581" data-n="6"></a><figcaption class="cap">안경</figcaption></figure><figure class="l4"><a class="pic rv " data-code="x17988133307652904" data-n="5"></a><figcaption class="cap">둘이 함께</figcaption></figure><figure class="l5"><a class="pic rv " data-code="x18043277132160554" data-n="1"></a><figcaption class="cap">셔츠와 벨트</figcaption></figure></div>
+<p class="lbn">maydly가 직접 기획한 콘셉트 작업이에요. 수트 한 세트로 전신부터 타이와 안경까지, 쓰임이 다른 컷을 담았어요.</p>
+<div class="bw" id="fbpics"><h3 class="t3 bw0">이런 촬영을 맡기실 수 있어요</h3>
+<div><div class="pr2"><a class="p big pic rv" data-code="Dgcdi1ZGFu0" data-n="6"></a><a class="p s1 pic rv" data-code="x17911266909206560" data-n="1"></a></div><h4>패션 룩북</h4><p>옷과 코디가 주인공인 촬영이에요. 목적과 제작 규모에 맞춰 함께 설계해요.</p></div>
+<div><div class="pr2"><a class="pic rv " data-code="x18394888837045194" data-n="2"></a><a class="pic rv " data-code="Da-cL6WmGT1" data-n="4"></a></div><h4>모델과 제품이 함께하는 화보</h4><p>제품을 쓰는 사람의 표정과 손짓까지 한 장면에 담아요.</p></div>
+<p class="co"><b>제품 협찬이나 공동 창작을 제안하고 싶다면</b> maydly의 촬영과 기획에 브랜드의 제품과 아이디어를 더해요. 스타일링 협업도 같은 칸으로 보내 주세요.</p></div>
+<div class="bs"><h3 class="t3">문의부터 전달까지</h3><ol><li><b>문의</b><span>무엇을 찍고 어디에 쓰실지 적어 보내 주세요.</span></li><li><b>방향</b><span>참고 자료를 보며 장면과 구성을 함께 잡아요.</span></li><li><b>견적</b><span>구성과 조건을 정리해 견적으로 보내드려요.</span></li><li><b>촬영</b><span>정한 구성대로 찍고, 컷을 함께 골라요.</span></li><li><b>전달</b><span>보정을 마친 사진을 쓰실 곳에 맞춰 전달해요.</span></li></ol></div>
+</div>
+<div class="bq" id="b-ask"><div class="wrap"><div class="ql"><h3 class="t2">브랜드 견적 문의</h3><p>적어 주신 내용으로 구성과 견적을 준비해요. 아직 정해지지 않은 칸은 비워 두셔도 괜찮아요.</p>
+<div class="us"><p class="ut">사진을 쓰는 범위는 촬영 전에 함께 정해요</p><dl><dt>쓰는 곳</dt><dd>웹, SNS, 인쇄물, 광고</dd><dt>쓰는 기간</dt><dd>언제까지 쓰실지</dd><dt>고쳐 쓰기</dt><dd>자르거나 글을 얹으실지</dd><dt>이름 표기</dt><dd>찍은 사람을 어떻게 적을지</dd></dl></div></div>
+<div class="qr"><form class="aform" id="bform" onsubmit="return false"><div class="af" data-for="b"><label for="b-brand">브랜드 · 담당자</label><input id="b-brand" name="brand" placeholder="브랜드 이름과 담당하시는 분"></div><div class="af" data-for="b"><label for="b-contact">연락받을 곳</label><input id="b-contact" name="contact" placeholder="이메일이나 인스타그램 아이디" autocapitalize="off" autocorrect="off" spellcheck="false"></div><div class="af" data-for="b"><label for="b-goal">촬영 목적</label><input id="b-goal" name="goal" placeholder="패션 룩북 · 모델과 제품 화보 · 협찬 제안 등"></div><div class="af" data-for="b"><label for="b-item">찍을 제품과 수량</label><input id="b-item" name="item" placeholder="예) 재킷 4벌, 가방 2종"></div><div class="af" data-for="b"><label for="b-use">결과물 쓰임</label><input id="b-use" name="use" placeholder="어디에 어떻게 쓰실지(웹 · SNS · 인쇄 등)"></div><div class="af" data-for="b"><label for="b-date">희망 일정</label><input id="b-date" name="date" placeholder="예) 다음 달 중"></div><div class="af" data-for="b"><label for="b-ref">참고 자료</label><input id="b-ref" name="ref" placeholder="브랜드 소개 · 기획안 · 레퍼런스 링크"></div><div class="af" data-for="b"><label for="b-route">maydly를 알게 된 경로</label><input id="b-route" name="route"></div>
+<button type="button" class="btn asend">내용 복사하고 카카오톡 열기</button><p class="anote" hidden></p><textarea class="aout" readonly hidden></textarea></form><div class="areply"><p>남겨 주신 내용을 확인한 뒤 안내드려요. 항목 없이 인사만 남겨 주시면 답변드리기 어려워요.</p><p>읽지 않은 알림을 그냥 넘기지 못하는 성격이라 가능한 한 빨리 답해요. 다만 촬영 중에는 휴대폰을 보기 어려워 조금 늦을 수 있어요.</p></div></div></div></div></section>
 
 <section class="sec" id="policy">
   <div class="wrap">
     <div class="hd">
       <h2 class="t2">예약 전에 꼭 읽어주세요</h2>
-      <p class="sub">개인 촬영에 공통으로 적용되는 기본 규정이에요. <span class="nw">브랜드 · 협업은</span> 진행 조건을 따로 안내드려요.</p>
+      <p class="sub">개인 촬영에 공통으로 적용되는 기본 규정이에요. <span class="nw">브랜드 촬영은</span> 진행 조건을 따로 안내드려요.</p>
     </div>
     <div class="pt">
       <div class="row"><h3>사전 준비</h3><ul><li>의상과 착용 사진, 시안 등 준비 내용은 <b>촬영일 5일 전까지</b> 함께 확인해요</li><li>기한 안에 확인되지 않으면 정상 진행이 어려울 수 있어요</li><li>준비 미확인으로 촬영이 어려운 경우 <b>당일 취소와 같은 기준</b>이 적용돼요</li></ul></div>
@@ -1031,8 +1150,9 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
     </div>
     <div class="cols">
       <div><span class="h">둘러보기</span><a href="#work">작업</a><a href="#process">촬영 과정</a><a href="preview.html">촬영 미리보기</a><a href="#signature">단어 여정</a><a href="#menu">촬영 안내</a><a href="#consult">촬영 상담</a></div>
-      <div><span class="h">연결</span><a href="#apply">촬영 상담 신청</a><a href="#brand">브랜드 · 협업 문의</a><a href="#faq">FAQ</a><a href="#policy">예약 전 안내</a></div>
+      <div><span class="h">연결</span><a href="#apply">촬영 상담 신청</a><a href="#brand">브랜드 문의</a><a href="#faq">FAQ</a><a href="#policy">예약 전 안내</a></div>
       <div><span class="h">Instagram</span><a href="https://instagram.com/maydly_u" target="_blank" rel="noopener">@maydly_u · 작가 계정</a><a href="https://instagram.com/maydly_s" target="_blank" rel="noopener">@maydly_s · 스튜디오</a><a href="https://instagram.com/maydly_f" target="_blank" rel="noopener">@maydly_f · 야외</a></div>
+      <div><span class="h">Language</span><a href="./" hreflang="ko" lang="ko" data-lg="ko">한국어</a><a href="en/" hreflang="en" lang="en" data-lg="en">English</a><a href="ja/" hreflang="ja" lang="ja" data-lg="ja">日本語</a></div>
     </div>
   </div>
   <div class="btm">maydly · MyoungJin Kim</div>
@@ -1078,8 +1198,8 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
     {k:'pv1', el:q('.pv .st .p:nth-child(1)'), f:function(x){ return port(x) && x.top === 'studio'; }},
     {k:'pv2', el:q('.pv .st .p:nth-child(2)'), f:function(x){ return port(x) && x.top === 'studio'; }},
     {k:'pv3', el:q('.pv .st .p.l'), f:land},
-    {k:'bBig', el:q('#fbpics .big'), f:port, pref:function(x){ return x.sub === 'lookbook' || x.sub === 'scene'; }},
-    {k:'bS1', el:q('#fbpics .s1'), f:port, pref:function(x){ return x.sub === 'scene' || x.sub === 'mood'; }},
+    {k:'bBig', el:q('#fbpics .big'), f:function(x){ return port(x) && x.sub === 'lookbook'; }},
+    {k:'bS1', el:q('#fbpics .s1'), f:function(x){ return port(x) && x.sub === 'lookbook'; }},
     {k:'bS2', el:q('#fbpics .s2'), f:port, pref:function(x){ return x.top === 'outdoor' || x.sub === 'lookbook'; }}
   ].filter(function(s){ return s.el; });
   var by = {}; SL.forEach(function(s){ by[s.k] = s; });
@@ -1089,9 +1209,10 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
   if (by.hBig) put('hBig', first(ok, by.hBig.f));
   if (by.hA) put('hA', first(ok, function(x){ return by.hA.f(x) && (!lead.hBig || x.sub !== lead.hBig.sub); }) || first(ok, by.hA.f));
   if (by.hB) put('hB', first(ok, function(x){ return by.hB.f(x) && [lead.hBig, lead.hA].every(function(y){ return !y || x.sub !== y.sub; }); }) || first(ok, by.hB.f));
-  var fixed = {}, work = [];
-  for (var i = 0; i < all.length && work.length < 3; i++) if (!used[all[i].c]){ work.push(all[i].c); used[all[i].c] = 1; fixed[all[i].c] = 1; }
-  G.landing = work;
+  var fixed = {}, WALL = {};
+  ["DYMOzpZGDX3", "DYzVrxamA9h", "DZ9450umC1-", "Da-cL6WmGT1", "DaAbT3HGGEJ", "De6aP2jGP1f", "DeJgwL9GBaQ", "DebbbMKGIuB", "DeeAPpwGHnt", "Dge0EphmGDT", "x17855944155477596", "x17859314706509397", "x17861125491390581", "x17871945993406126", "x17896933940759051", "x17918327012992691", "x17922451233215620", "x17967900323959747", "x17970277979991820", "x17988133307652904", "x18003523955296826", "x18003557363701963", "x18010420726978787", "x18012787352326911", "x180163132275628984", "x18022253708752396", "x18035228783274098", "x18039674243475727", "x18043277132160554", "x18044390587767453", "x18050544941555398", "x18058934158573089", "x18068542456480010", "x18068737228388802", "x18087048604989318", "x18095698486435708", "x18113064184462618", "x18129025873469915", "x18394888837045194"].forEach(function(c){ used[c] = 1; fixed[c] = 1; });
+  [['scene',0],['mood',0],['now',0],['lookbook',0],['location',0],['daytrip',1],['together',1]].forEach(function(a){ var x = first(ok, function(y){ return y.sub === a[0] && y.land === !!a[1]; }) || first(ok, function(y){ return y.sub === a[0]; }); if (x){ WALL[a[0]] = x; used[x.c] = 1; fixed[x.c] = 1; } });
+  G.landing = []; window.MAYDLY_WALL = WALL;
   var cs = q('[data-cs]'), seqs = all.filter(function(x){ return x.hq && !used[x.c]; });
   if (cs && seqs.length){
     var tot = 0, r, pick = seqs[0];
@@ -1160,7 +1281,7 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
       show(first);
     }
     setup('aform', null, {p:'개인 촬영 신청'}, 'p');
-    setup('bform', 'btabs', {b:'브랜드 견적 문의', c:'협업 제안'}, 'b');
+    setup('bform', null, {b:'브랜드 견적 문의'}, 'b');
     (function(){
       var form = document.getElementById('bform'), tabs = document.getElementById('btabs'); if (!form || !tabs) return;
       var bs = [].slice.call(tabs.querySelectorAll('button'));
@@ -1188,6 +1309,7 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
   });
 })();
 </script>
+<script>(function(){var W=window.MAYDLY_WALL||{},by={};((window.MAYDLY_IG||{}).posts||[]).forEach(function(p){by[p.code]=p});[].forEach.call(document.querySelectorAll('[data-wall]'),function(f){var x=W[f.getAttribute('data-wall')],p=x&&by[x.c],a=f.querySelector('.sw');if(!p){f.hidden=true;return}var s=[x.n];p.slides.forEach(function(q,i){if(q&&q.src&&i+1!==x.n&&s.length<6)s.push(i+1)});a.setAttribute('data-sw',x.c);a.setAttribute('data-seq',s.join(','));a.setAttribute('data-mode','hover');f.querySelector('[data-ti]').setAttribute('data-titlefor',x.c)})})();</script>
 <script>
 (function(){
   'use strict';
@@ -1544,5 +1666,41 @@ a.sw:hover .ph img.on{transform:scale(1.02);}
   setInterval(tick, 1000);
 })();
 </script>
+<script>
+(function(){
+  var bar = document.querySelector('#nav .pgl'), tick = 0;
+  var links = [].slice.call(document.querySelectorAll('#navlinks a[href^="#"]'));
+  var secs = [].slice.call(document.querySelectorAll('section[id], #apply'));   // 신청 칸은 「촬영 안내」 안에 있어서 따로 본다
+  var stop = [];   // 칸마다 메뉴로 갔을 때 멈추는 자리가 다르다(촬영 과정 · FAQ · 신청 칸)
+  function top(e){ return e.getBoundingClientRect().top; }
+  function measure(){ stop = secs.map(function(s){ return Math.max(140, (parseFloat(getComputedStyle(s).scrollMarginTop) || 0) + 48); }); }
+  function here(){ var id = ''; secs.forEach(function(s, i){ if (top(s) <= stop[i]) id = s.id; }); return id; }
+  function upd(){ tick = 0;
+    var cur = '#' + here(), end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    links.forEach(function(a){ var on = a.getAttribute('href') === cur; if (a.classList.contains('on') !== on){ a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); } });
+    var H = document.documentElement.scrollHeight - innerHeight;
+    if (bar) bar.style.transform = 'scaleX(' + (end ? 1 : H > 0 ? Math.min(1, Math.max(0, scrollY / H)) : 0) + ')'; }
+  function ask(){ if (!tick) tick = requestAnimationFrame(upd); }
+  addEventListener('scroll', ask, {passive:true}); addEventListener('resize', function(){ measure(); ask(); }); addEventListener('load', function(){ measure(); ask(); });
+  if (window.ResizeObserver) new ResizeObserver(ask).observe(document.body);
+  measure(); upd();
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[data-lg]'); if (!a) return;
+    var id = here(); if (id === 'brand') id = 'brand-top';   // #brand 는 문의 칸까지 펼치는 주소라 따로 둔 표식으로
+    a.href = a.getAttribute('href').split('#')[0] + (scrollY > 200 && id ? '#' + id : '');
+  }, true);
+})();
+</script>
+<script>(function(){
+var A = 'site_assets/', GAL = 'gallery.html';
+var W=window.MAYDLY_WORDS||[],box=document.getElementById('wpic'),cap=document.getElementById('wcap'),bs=[].slice.call(document.querySelectorAll('#words button')),cur=0;
+function link(k){box.href=GAL+'#p='+encodeURIComponent(W[k].c)+(W[k].n>1?'&s='+W[k].n:'')}link(0);
+function load(k){var q=box.querySelector('[data-k="'+k+'"]');if(q||!k)return q||box.querySelector('img');q=new Image();q.dataset.k=k;q.alt='';q.decoding='async';q.src=A+W[k].s;box.appendChild(q);return q}
+function go(k){if(k===cur)return;cur=k;bs.forEach(function(b,i){b.setAttribute('aria-pressed',i===k?'true':'false')});var im=load(k);function on(){if(cur!==k)return;[].forEach.call(box.querySelectorAll('img'),function(e){e.classList.toggle('on',e===im)});cap.textContent=bs[k].textContent;link(k)}if(im.complete&&im.naturalWidth)requestAnimationFrame(function(){requestAnimationFrame(on)});else im.onload=on}
+bs.forEach(function(b,i){b.addEventListener('click',function(){go(i)});b.addEventListener('mouseenter',function(){load(i)})});
+var wide=matchMedia('(min-width:861px)'),gb=[].slice.call(document.querySelectorAll('#guide .gb'));
+function open(k,t){gb.forEach(function(b,i){var o=i===k&&!(t&&!wide.matches&&b.getAttribute('aria-expanded')==='true');b.setAttribute('aria-expanded',o?'true':'false');document.getElementById('gp'+i).hidden=!o})}
+gb.forEach(function(b,i){b.addEventListener('click',function(){open(i,true)})});
+})();</script>
 </body>
 </html>
